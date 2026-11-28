@@ -7,6 +7,41 @@
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>Jinghan by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-800.png</image:loc>
+      <image:title>Leo by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lawrence-mother-and-baby-drawing-vicente-gabriel-flores-800.png</image:loc>
+      <image:title>Lawrence by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:title>Abuela by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/canary-ship-sketch-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>Santísima Trinidad y Nuestra Señora del Rosario by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-villa-exterior-art-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>La Villa by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/manifest-ship-sketch-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>La Villa engineering sheet by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 <url>
     <loc>https://vicentegabrielflores.com/the-harness-makers-son.html</loc>
@@ -293,7 +328,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/artifacts.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
