@@ -232,6 +232,8 @@ html.zoom-lock{overflow:hidden}
 .ev-verified{color:#f3cf86;border-style:solid;border-color:#e0b45c;background:rgba(224,180,92,0.1)}
 .ev-catalog{color:#adc5da;border-style:dashed;border-color:#7f9bb3;background:rgba(127,155,179,0.09)}
 .ev-family{color:#e8aa94;border-style:dotted;border-color:#c98a73;background:rgba(201,138,115,0.09)}
+.ev-past{color:#8fd0c6;border-style:double;border-width:3px;border-color:#2f7f76;background:rgba(47,127,118,0.16)}
+.ev-future{color:#e4c6ff;border-style:double;border-width:3px;border-color:#7a45b0;background:rgba(122,69,176,0.16)}
 @media (min-width:720px){.ev .ev-es{display:inline}.ev .ev-es::before{content:'· '}}
 .card-top{display:flex;flex-wrap:wrap;gap:0.4rem 0.6rem;align-items:center;margin:0 0 0.5rem}
 .card-top + .date{margin-top:0}
@@ -241,7 +243,8 @@ html.zoom-lock{overflow:hidden}
   color:var(--gold);margin:0 0 0.7rem;
 }
 .legend ul{list-style:none;margin:0;padding:0}
-.legend li{display:grid;grid-template-columns:minmax(0,15.5rem) 1fr;gap:0.35rem 1rem;align-items:start;margin:0 0 0.8rem}
+.legend li{display:grid;grid-template-columns:minmax(0,26rem) 1fr;gap:0.35rem 1rem;align-items:start;margin:0 0 0.8rem}
+.legend .ev{flex-wrap:wrap;max-width:26rem}
 .legend li .ev{justify-self:start}
 .legend .legend-es{font-style:italic;color:var(--parchment-dim)}
 .legend .legend-text{font-size:1rem;line-height:1.6}
@@ -323,6 +326,12 @@ html.zoom-lock{overflow:hidden}
 .tl-panel .tl-m{display:flex;align-items:center;gap:0.5rem;font-family:'Cinzel',serif;font-size:0.54rem;letter-spacing:0.14em;color:var(--parchment-dim);white-space:nowrap}
 .tl-panel .tl-m svg{width:0.95rem;height:0.95rem}
 .tl-panel .m-verified{color:#f3cf86}.tl-panel .m-catalog{color:#adc5da}.tl-panel .m-family{color:#e8aa94}
+.tl-panel .m-past{color:#8fd0c6}.tl-panel .m-future{color:#e4c6ff}
+.tl-strip .tl-far a{color:#e4c6ff}
+.tl-strip .tl-far .tl-sec{color:#c9a4ea}
+.art-thumb{display:inline-block;max-width:17.5rem;margin:0.75rem 0 0.35rem;line-height:0}
+.art-thumb img{display:block;width:100%;height:auto;border:1px solid rgba(224,180,92,0.28)}
+.art-thumb:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media (max-width:640px){
   .zoom-tools{width:100%}
   .zoom-bar{padding:0.4rem 0.5rem}
@@ -1044,6 +1053,44 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
               }
             }
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "item": {
+            "@type": "VisualArtwork",
+            "@id": "https://vicentegabrielflores.com/artifacts.html#canary-ship-sketch",
+            "name": "Santísima Trinidad y Nuestra Señora del Rosario, 1730",
+            "artform": "drawing",
+            "description": "A reconstruction, not a surviving plan. The frigate that carried Canary Islander families from Santa Cruz de Tenerife toward Veracruz in 1730, drawn in 2026 from period naval architecture, proportion and physics.",
+            "url": "https://vicentegabrielflores.com/art/canary-ship-sketch.html",
+            "image": "https://vicentegabrielflores.com/assets/art/canary-ship-sketch-vicente-gabriel-flores-800.jpg",
+            "creator": {
+              "@type": "Person",
+              "name": "Vicente Gabriel Flores"
+            },
+            "creditText": "Vicente Gabriel Flores",
+            "copyrightNotice": "© 2026 Vicente Gabriel Flores. All rights reserved."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "item": {
+            "@type": "VisualArtwork",
+            "@id": "https://vicentegabrielflores.com/artifacts.html#la-villa-manifest",
+            "name": "La Villa, The Manifest",
+            "artform": "drawing",
+            "description": "An imagining, not a record. The generation ship of The Manifest, a town for five thousand crossing between stars, drawn to the laws of known physics. Hull colour and the star's name are design choices.",
+            "url": "https://vicentegabrielflores.com/art/la-villa-exterior-art.html",
+            "image": "https://vicentegabrielflores.com/assets/art/la-villa-exterior-art-vicente-gabriel-flores-800.jpg",
+            "creator": {
+              "@type": "Person",
+              "name": "Vicente Gabriel Flores"
+            },
+            "creditText": "Vicente Gabriel Flores",
+            "copyrightNotice": "© 2026 Vicente Gabriel Flores. All rights reserved."
+          }
         }
       ]
     }
@@ -1138,6 +1185,7 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
         <li><a href="/art/jinghan.html">Jinghan</a></li>
         <li><a href="/art/lawrence.html">Lawrence</a></li>
         <li><a href="/art/leo.html">Leo</a></li>
+        <li><a href="/art.html#two-ships">Two Ships / Dos naves</a></li>
       </ul>
     </li>
     <li class="nav-group"><a class="nav-direct" href="/whats-in-the-air.html">The Air</a></li>
@@ -1206,6 +1254,8 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
         <li><span class="ev ev-verified"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 8.3l2.2 2.2L11.2 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Verified record</span></span><span class="legend-text"><span class="legend-es" lang="es">Registro verificado.</span> An original or an official text that has been read, or a printed official copy of a statute or deed.</span></li>
         <li><span class="ev ev-catalog"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="2" width="11" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5h6M5 8h6M5 10.5h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Catalog record</span></span><span class="legend-text"><span class="legend-es" lang="es">Registro de catálogo.</span> A finding aid names the item. The instrument itself has not been read, and nothing inside it is quoted.</span></li>
         <li><span class="ev ev-family"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Family narrative</span></span><span class="legend-text"><span class="legend-es" lang="es">Narrativa familiar.</span> What the Chronicles and family memory say, and what the family account says. It stays labeled as that. It is kept, and it is not dressed up as a certificate.</span></li>
+        <li><span class="ev ev-past"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.2 12.8L8 3.2l4.8 9.6H3.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.4 9.3h5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Past · Reconstruction</span> <span class="ev-es" lang="es">Pasado · Reconstrucción</span></span><span class="legend-text"><span class="legend-es" lang="es">Pasado · Reconstrucción.</span> A drawing of an earlier ship, made later from period naval architecture, proportion and physics. It is not a surviving plan.</span></li>
+        <li><span class="ev ev-future"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.8l1.35 3.05 3.35.35-2.5 2.25.75 3.3L8 9.15 5.05 10.75l.75-3.3-2.5-2.25 3.35-.35z" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/></svg><span>Future · Imagination</span> <span class="ev-es" lang="es">Futuro · Imaginación</span></span><span class="legend-text"><span class="legend-es" lang="es">Futuro · Imaginación.</span> A drawing of something that has not happened. It is not a record.</span></li>
       </ul>
     </div>
 </header>
@@ -1216,7 +1266,7 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
     <span class="tl-label" aria-hidden="true">Time<span class="tl-es" lang="es">Tiempo</span></span>
     <div class="tl-strip-wrap">
       <ol class="tl-strip" id="tlStrip" aria-label="Jump to a year · Ir a un año">
-        <li><a href="#travieso-curbelo-marriage" data-year="1730"><span class="tl-y">1730</span><span class="tl-sec" aria-hidden="true">I</span><span class="vh">, 1 entry, section I</span></a></li>
+        <li><a href="#travieso-curbelo-marriage" data-year="1730"><span class="tl-y">1730</span><span class="tl-sec" aria-hidden="true">I</span><span class="vh">, 2 entries, section I</span></a></li>
         <li><a href="#conflict-edicts" data-year="1734"><span class="tl-y">1734</span><span class="tl-sec" aria-hidden="true">V</span><span class="vh">, 2 entries, section V</span></a></li>
         <li><a href="#conflict-anzures" data-year="1735"><span class="tl-y">1735</span><span class="tl-sec" aria-hidden="true">V</span><span class="vh">, 1 entry, section V</span></a></li>
         <li><a href="#conflict-sandoval" data-year="1736"><span class="tl-y">1736</span><span class="tl-sec" aria-hidden="true">V</span><span class="vh">, 1 entry, section V</span></a></li>
@@ -1240,17 +1290,19 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
         <li><a href="#jose-jesus-death" data-year="1939"><span class="tl-y">1939</span><span class="tl-sec" aria-hidden="true">IV</span><span class="vh">, 1 entry, section IV</span></a></li>
         <li><a href="#carlos-flores" data-year="1942"><span class="tl-y">1942</span><span class="tl-sec" aria-hidden="true">IV</span><span class="vh">, 1 entry, section IV</span></a></li>
         <li><a href="#author-letter-2026" data-year="2026"><span class="tl-y">2026</span><span class="tl-sec" aria-hidden="true">L</span><span class="vh">, 1 entry, section L</span></a></li>
+        <li class="tl-far"><a href="#la-villa-manifest" data-year="far"><span class="tl-y">The far future</span><span class="tl-sec" lang="es">El futuro lejano</span></a></li>
       </ol>
     </div>
     <details class="tl-all" id="tlAll">
       <summary>Index<span class="tl-es" lang="es">Índice</span><span class="vh">: all entries in date order</span></summary>
       <div class="tl-panel">
         <div class="tl-panel-inner">
-          <div class="tl-key" aria-hidden="true"><span class="ev ev-verified"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 8.3l2.2 2.2L11.2 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Verified record</span></span><span class="ev ev-catalog"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="2" width="11" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5h6M5 8h6M5 10.5h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Catalog record</span></span><span class="ev ev-family"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Family narrative</span></span></div>
+          <div class="tl-key" aria-hidden="true"><span class="ev ev-verified"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 8.3l2.2 2.2L11.2 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Verified record</span></span><span class="ev ev-catalog"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="2" width="11" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5h6M5 8h6M5 10.5h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Catalog record</span></span><span class="ev ev-family"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Family narrative</span></span><span class="ev ev-past"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.2 12.8L8 3.2l4.8 9.6H3.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.4 9.3h5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Past · Reconstruction</span> <span class="ev-es" lang="es">Pasado · Reconstrucción</span></span><span class="ev ev-future"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.8l1.35 3.05 3.35.35-2.5 2.25.75 3.3L8 9.15 5.05 10.75l.75-3.3-2.5-2.25 3.35-.35z" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/></svg><span>Future · Imagination</span> <span class="ev-es" lang="es">Futuro · Imaginación</span></span></div>
           <p class="tl-d" style="margin:0 0 0.2rem">Every entry in date order, across the six sections. The roman numeral is the section. <span lang="es">Cada papel por fecha, a través de las seis secciones.</span></p>
           <h3>Dated entries <span lang="es">· Con fecha</span></h3>
           <ol>
             <li><a href="#travieso-curbelo-marriage"><span class="tl-y">1730</span><span class="tl-t">Marriage of Vicente Álvarez Travieso and Ana María Ramírez Curbelo<span class="tl-d">15 October 1730, Pueblo de Cuautitlán</span></span><span class="tl-m"><span class="m-verified" title="Verified record"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 8.3l2.2 2.2L11.2 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>I</span></span></a></li>
+            <li><a href="#canary-ship-sketch"><span class="tl-y">1730</span><span class="tl-t">Santísima Trinidad y Nuestra Señora del Rosario, 1730<span class="tl-d">A reconstruction, not a surviving plan.</span></span><span class="tl-m"><span class="m-past" title="Past · Reconstruction"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.2 12.8L8 3.2l4.8 9.6H3.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.4 9.3h5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>I</span></span></a></li>
             <li><a href="#conflict-edicts"><span class="tl-y">1734</span><span class="tl-t">Settlers’ letters to the viceroy, with copies of royal edicts<span class="tl-d">Principal papers 2 November 1734. Index span 1719 to 2 February 1735.</span></span><span class="tl-m"><span class="m-catalog" title="Catalog record"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="2" width="11" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5h6M5 8h6M5 10.5h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>V</span></span></a></li>
             <li><a href="#conflict-medical"><span class="tl-y">1734</span><span class="tl-t">Travieso’s petitions to travel for medical care<span class="tl-d">2–4 November 1734. Certified 5 March 1735.</span></span><span class="tl-m"><span class="m-catalog" title="Catalog record"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="2" width="11" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5h6M5 8h6M5 10.5h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>V</span></span></a></li>
             <li><a href="#conflict-anzures"><span class="tl-y">1735</span><span class="tl-t">Anzures and the viceroy: settlers’ land and water<span class="tl-d">13 October 1735</span></span><span class="tl-m"><span class="m-catalog" title="Catalog record"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="2.5" y="2" width="11" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 5.5h6M5 8h6M5 10.5h3.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span><span>V</span></span></a></li>
@@ -1296,6 +1348,10 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
             <li><a href="#carlos-flores-baby-portrait"><span class="tl-y">—</span><span class="tl-t">Carlos Francisco Flores, baby portrait<span class="tl-d">The album hand gives the birth as 10 October 1903, the date on the 1942 draft card. The photograph itself is not dated.</span></span><span class="tl-m"><span class="m-family" title="Family narrative"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span><span>IV</span></span></a></li>
             <li><a href="#habs-palacio-gobernador"><span class="tl-y">—</span><span class="tl-t">Palacio del Gobernador / Comandancia de Béxar<span class="tl-d">Historic American Buildings Survey, twentieth century</span></span><span class="tl-m"><span class="m-verified" title="Verified record"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 8.3l2.2 2.2L11.2 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>VI</span></span></a></li>
           </ol>
+          <h3>The far future <span lang="es">/ El futuro lejano</span></h3>
+          <ol>
+            <li><a href="#la-villa-manifest"><span class="tl-y">—</span><span class="tl-t">La Villa, The Manifest<span class="tl-d">An imagining, not a record.</span></span><span class="tl-m"><span class="m-future" title="Future · Imagination"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.8l1.35 3.05 3.35.35-2.5 2.25.75 3.3L8 9.15 5.05 10.75l.75-3.3-2.5-2.25 3.35-.35z" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/></svg></span></span></a></li>
+          </ol>
         </div>
       </div>
     </details>
@@ -1326,6 +1382,19 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
     <p>The San Buenaventura marriage register records that on 15 October 1730, in the Pueblo de Cuautitlán, Vicente Álvarez Travieso and Ana María Ramírez Curbelo were married, and that they were “naturales de las Islas Canarias, vagos, viandantes” — natives of the Canary Islands, wanderers, travelers. The entry does not use the word isleños. Later family telling has given other days in September; this page follows the date on this register and does not rewrite the novel.</p>
     <p class="bridge">This is the Cuautitlán marriage the Second Chronicle turns on: Vicente and Ana María Ramírez Curbelo, recorded as natives of the Canary Islands, on the road to Béxar.</p>
     <p class="meta">Citation: <a href="https://www.familysearch.org/ark:/61903/3:1:939X-QBHQ-H?cc=1837908">FamilySearch, San Buenaventura, Cuautitlán, Matrimonios, the 15 October 1730 entry</a> (ark 3:1:939X-QBHQ-H). Credit: the parish register. Image: FamilySearch, shared by the author.</p>
+  </article>
+
+  <article class="card" id="canary-ship-sketch" data-year="1730">
+    <div class="card-top"><span class="ev ev-past"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.2 12.8L8 3.2l4.8 9.6H3.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M5.4 9.3h5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg><span>Past · Reconstruction</span> <span class="ev-es" lang="es">Pasado · Reconstrucción</span></span></div>
+    <p class="date">1730</p>
+    <h3>Santísima Trinidad y Nuestra Señora del Rosario, 1730</h3>
+    <a class="art-thumb" href="/art/canary-ship-sketch.html">
+      <img loading="lazy" decoding="async" src="/assets/art/canary-ship-sketch-vicente-gabriel-flores-800.jpg" width="800" height="622" alt="Reconstruction drawing by Vicente Gabriel Flores of the frigate Santísima Trinidad y Nuestra Señora del Rosario, the ship that carried Canary Islander families in 1730. Not a surviving plan.">
+    </a>
+    <p>A reconstruction, not a surviving plan. The frigate that carried Canary Islander families from Santa Cruz de Tenerife toward Veracruz in 1730, drawn in 2026 from period naval architecture, proportion and physics.</p>
+    <p lang="es">Una reconstrucción, no un plano conservado. La fragata que llevó a familias canarias de Santa Cruz de Tenerife hacia Veracruz en 1730, dibujada en 2026 a partir de la arquitectura naval de la época, sus proporciones y su física.</p>
+    <p class="bridge">Two towns in transit, three centuries apart. / <span lang="es">Dos pueblos en tránsito, a tres siglos de distancia.</span></p>
+    <p class="meta">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
   </article>
 
   <article class="card" id="travieso-will" data-year="1779">
@@ -2071,6 +2140,22 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
     <div class="labels">
       <span class="pill">Public domain</span>
     </div>
+  </article>
+</section>
+
+<section class="section" id="far-future">
+  <h2>The far future</h2>
+  <p class="section-es" lang="es">El futuro lejano</p>
+  <article class="card" id="la-villa-manifest" data-year="far">
+    <div class="card-top"><span class="ev ev-future"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 1.8l1.35 3.05 3.35.35-2.5 2.25.75 3.3L8 9.15 5.05 10.75l.75-3.3-2.5-2.25 3.35-.35z" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/></svg><span>Future · Imagination</span> <span class="ev-es" lang="es">Futuro · Imaginación</span></span></div>
+    <h3>La Villa, The Manifest</h3>
+    <a class="art-thumb" href="/art/la-villa-exterior-art.html">
+      <img loading="lazy" decoding="async" src="/assets/art/la-villa-exterior-art-vicente-gabriel-flores-800.jpg" width="800" height="578" alt="An imagining by Vicente Gabriel Flores of La Villa, the generation ship of The Manifest. Not a record.">
+    </a>
+    <p>An imagining, not a record. The generation ship of The Manifest, a town for five thousand crossing between stars, drawn to the laws of known physics. Hull colour and the star's name are design choices.</p>
+    <p lang="es">Una imaginación, no un registro. La nave generacional de The Manifest, un pueblo para cinco mil que cruza entre estrellas, dibujada según las leyes de la física conocida. El color del casco y el nombre de la estrella son decisiones de diseño.</p>
+    <p class="bridge">Two towns in transit, three centuries apart. / <span lang="es">Dos pueblos en tránsito, a tres siglos de distancia.</span></p>
+    <p class="meta">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
   </article>
 </section>
 
