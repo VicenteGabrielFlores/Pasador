@@ -120,6 +120,16 @@
       <image:title>La Villa</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-1600.jpg</image:loc>
+      <image:title>The Ground and the Climb</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg</image:loc>
+      <image:title>Bread from Light</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
@@ -691,6 +701,31 @@
     </image:image>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/art/the-ground-and-the-climb.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-1600.jpg</image:loc>
+      <image:title>The Ground and the Climb</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/bread-from-light.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg</image:loc>
+      <image:title>Bread from Light</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
     <lastmod>2026-11-23</lastmod>
   </url>
@@ -718,6 +753,15 @@
     <loc>https://vicentegabrielflores.com/es-ES/art/la-villa-exterior-art.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/the-ground-and-the-climb.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/bread-from-light.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
@@ -747,6 +791,15 @@
     <loc>https://vicentegabrielflores.com/es-MX/art/la-villa-exterior-art.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/the-ground-and-the-climb.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/bread-from-light.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 
 <url>
     <loc>https://vicentegabrielflores.com/ja/art.html</loc>
@@ -776,4 +829,13 @@
     <loc>https://vicentegabrielflores.com/ja/art/la-villa-exterior-art.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/ja/art/the-ground-and-the-climb.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/ja/art/bread-from-light.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 </urlset>
