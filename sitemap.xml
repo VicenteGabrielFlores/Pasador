@@ -130,6 +130,11 @@
       <image:title>Bread from Light</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/fire-below-light-above-vicente-gabriel-flores-1600.jpg</image:loc>
+      <image:title>Fire Below, Light Above</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
@@ -724,6 +729,19 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/fire-below-light-above.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/fire-below-light-above-vicente-gabriel-flores-1600.jpg</image:loc>
+      <image:title>Fire Below, Light Above</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
@@ -761,6 +779,11 @@
     <loc>https://vicentegabrielflores.com/es-ES/art/bread-from-light.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/fire-below-light-above.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 
 
 <url>
@@ -799,6 +822,11 @@
     <loc>https://vicentegabrielflores.com/es-MX/art/bread-from-light.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/fire-below-light-above.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 
 
 <url>
@@ -837,5 +865,10 @@
     <loc>https://vicentegabrielflores.com/ja/art/bread-from-light.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/ja/art/fire-below-light-above.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 
 </urlset>
