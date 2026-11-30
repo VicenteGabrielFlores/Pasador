@@ -4,7 +4,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,18 +13,23 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-800.png</image:loc>
-      <image:title>Leo by Vicente Gabriel Flores</image:title>
-      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
-    </image:image>
-    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/lawrence-mother-and-baby-drawing-vicente-gabriel-flores-800.png</image:loc>
       <image:title>Lawrence by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-800.png</image:loc>
+      <image:title>Leo by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
       <image:title>Abuela by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-800.webp</image:loc>
+      <image:title>Lucius by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -35,6 +40,21 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/la-villa-exterior-art-vicente-gabriel-flores-800.jpg</image:loc>
       <image:title>La Villa by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>The Ground and the Climb by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>Bread from Light by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/fire-below-light-above-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>Fire Below, Light Above by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -781,6 +801,16 @@
   </url>
 
 <url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/lucio.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
+      <image:title>Lucio</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/es-ES/art/canary-ship-sketch.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
@@ -821,6 +851,16 @@
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/leo.html</loc>
     <lastmod>2026-11-23</lastmod>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/lucio.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
+      <image:title>Lucio</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
