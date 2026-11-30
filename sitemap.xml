@@ -86,7 +86,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -108,6 +108,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
       <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
+      <image:title>Lucius</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -678,6 +683,18 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
       <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/lucius.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
+      <image:title>Lucius</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
