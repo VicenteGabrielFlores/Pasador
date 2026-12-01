@@ -33,6 +33,11 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-640.webp</image:loc>
+      <image:title>Ulysses by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/canary-ship-sketch-vicente-gabriel-flores-800.jpg</image:loc>
       <image:title>Santísima Trinidad y Nuestra Señora del Rosario by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
@@ -99,7 +104,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/poems.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -133,6 +138,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
       <image:title>Lucius</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.png</image:loc>
+      <image:title>Ulysses</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -279,6 +289,18 @@
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/poems/ulysses-at-fourteen.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>Ulysses</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
@@ -719,6 +741,18 @@
     </image:image>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/art/ulysses.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.png</image:loc>
+      <image:title>Ulysses</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
     <loc>https://vicentegabrielflores.com/art/canary-ship-sketch.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -782,7 +816,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
 
 <url>
@@ -806,6 +840,16 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
       <image:title>Lucio</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/ulises.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.png</image:loc>
+      <image:title>Ulises</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -835,7 +879,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
 
 <url>
@@ -859,6 +903,16 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png</image:loc>
       <image:title>Lucio</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/ulises.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.png</image:loc>
+      <image:title>Ulises</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
