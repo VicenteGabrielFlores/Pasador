@@ -842,6 +842,16 @@
   </url>
 
 <url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/abuela.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/es-ES/art/lucio.html</loc>
     <lastmod>2026-11-30</lastmod>
     <image:image>
@@ -902,6 +912,16 @@
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/leo.html</loc>
     <lastmod>2026-11-23</lastmod>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/abuela.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
