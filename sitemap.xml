@@ -4,7 +4,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -35,6 +35,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-640.webp</image:loc>
       <image:title>Ulysses by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-640.webp</image:loc>
+      <image:title>EarthLine by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -111,7 +116,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -143,6 +148,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.png</image:loc>
       <image:title>Ulysses</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -759,6 +769,18 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+  <url>
+    <loc>https://vicentegabrielflores.com/art/earthline.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 <url>
     <loc>https://vicentegabrielflores.com/art/canary-ship-sketch.html</loc>
     <lastmod>2026-11-28</lastmod>
@@ -823,7 +845,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
 <url>
@@ -860,6 +882,15 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+  <url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/earthline.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/canary-ship-sketch.html</loc>
@@ -886,7 +917,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
 <url>
@@ -920,6 +951,15 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/ulysses-digital-vicente-gabriel-flores-864.png</image:loc>
       <image:title>Ulises</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/earthline.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
