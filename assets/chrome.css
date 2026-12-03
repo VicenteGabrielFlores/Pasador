@@ -111,7 +111,20 @@ body a{
 }
 
 .audio-slot:not(:has(audio[src])){display:none}
-.companion-poem{
+.companion-poem.source-poem{
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+}
+.art-viewer-poem .companion-poem,
+.art-viewer-poem .source-poem{
+  position:static;
+  width:auto;
+  height:auto;
+  overflow:visible;
+  clip:auto;
   margin-top:0.8rem;
   font-family:"EB Garamond",Georgia,serif;
   font-size:1.05rem;
@@ -120,4 +133,5 @@ body a{
   letter-spacing:0;
   color:#f2ede2;
 }
-.companion-poem p{margin:0 0 0.7rem}
+.art-viewer-poem .companion-poem p,
+.art-viewer-poem .face-line{margin:0 0 0.35rem}
