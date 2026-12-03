@@ -67,7 +67,8 @@
       if (!dragging || root.classList.contains("is-unlocked")) return;
       var dx = event.clientX - startX;
       moved = Math.max(moved, Math.abs(dx));
-      var x = Math.max(-52, Math.min(18, -52 + dx));
+      var rest = -bolt.offsetWidth / 2;
+      var x = Math.max(rest, Math.min(rest + 70, rest + dx));
       bolt.style.transform = "translate(" + x + "px, -50%)";
       if (dx > 40) {
         dragging = false;
