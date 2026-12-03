@@ -231,7 +231,7 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
 .hit.ring{fill:none;stroke:transparent;stroke-width:36;pointer-events:stroke}
 .hit.ribbon{fill:none;stroke:transparent;stroke-width:42;pointer-events:stroke}
 .hit.is-hot{fill:rgba(229,193,88,0.22);filter:drop-shadow(0 0 14px rgba(229,193,88,0.55))}
-.hit.ring.is-hot,.hit.ribbon.is-hot{fill:none;stroke:rgba(229,193,88,0.72)}
+.hit.ring.is-hot,.hit.ribbon.is-hot{fill:none;stroke:rgba(229,193,88,0.14);filter:drop-shadow(0 0 14px rgba(229,193,88,0.55))}
 .hit-link{outline:none}
 .hit-link:focus-visible .hit{stroke:var(--leaf);stroke-width:3}
 

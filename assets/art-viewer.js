@@ -108,7 +108,7 @@
       return;
     }
     article.querySelectorAll(".companion-poem").forEach(function (node) {
-      poemEl.appendChild(node.cloneNode(true));
+      var copy = node.cloneNode(true); copy.removeAttribute("aria-hidden"); copy.querySelectorAll("h1").forEach(function (h) { var p = document.createElement("p"); p.className = h.className; p.lang = h.lang; p.innerHTML = h.innerHTML; h.replaceWith(p); }); poemEl.appendChild(copy);
     });
     article.querySelectorAll(".work-caption").forEach(function (node) {
       var p = document.createElement("p");
@@ -117,11 +117,14 @@
       captionEl.appendChild(p);
     });
     var poems = article.querySelectorAll('.work-related a[href*="/poems/"]');
+    var poemText = article.querySelector(".companion-poem .poem-body, .companion-poem .face-line");
     if (poems.length) {
-      var label = document.createElement("p");
-      label.className = "art-viewer-poem-label";
-      label.textContent = poemLabel;
-      poemEl.appendChild(label);
+      if (poemText) {
+        var label = document.createElement("p");
+        label.className = "art-viewer-poem-label";
+        label.textContent = poemLabel;
+        poemEl.appendChild(label);
+      }
       poems.forEach(function (source) {
         var link = document.createElement("a");
         link.href = source.getAttribute("href");

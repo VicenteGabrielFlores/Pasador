@@ -106,13 +106,13 @@
     novels: {
       kicker: "The novels",
       title: "The prose novels",
-      copy: "The book underneath the others.",
+      copy: "",
       links: [["The Harness-Maker’s Son", "/the-harness-makers-son.html"], ["PASADOR", "/pasador.html"], ["CONCORDIA", "/concordia.html"]]
     },
     plays: {
       kicker: "The plays",
       title: "The dramatic cycle",
-      copy: "A Tejano family saga told as five plays in the bilingual register of the border.",
+      copy: "",
       links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["Belmont Road", "/belmont-road.html"]]
     },
     manifest: {
@@ -164,6 +164,8 @@
       showCard(key);
     }
     link.addEventListener("pointerenter", light);
+    link.addEventListener("pointerleave", clearHot);
+    link.addEventListener("blur", clearHot);
     link.addEventListener("focus", light);
     link.addEventListener("click", function (event) {
       event.preventDefault();
