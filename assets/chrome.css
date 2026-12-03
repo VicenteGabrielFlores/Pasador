@@ -55,6 +55,7 @@ html[data-view="gallery"] .tl-m > span:not([class]){
   .canvas-drawer{top:3.6rem;left:0.5rem}
   .canvas-drawer summary{font-size:0.66rem;padding:0.3rem 0.5rem}
 }
+@media (max-width:370px){ .canvas-drawer summary{font-size:0.6rem;padding:0.3rem 0.4rem;letter-spacing:0.04em} .view-toggle button{padding:0.35rem 0.5rem;letter-spacing:0.04em} }
 body a{
   color:#f0d48a;
 }
