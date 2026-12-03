@@ -77,11 +77,11 @@
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#e0b45c;--sep:#1e1208}
+:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#f0d48a;--sep:#1e1208}
 body{background:var(--bg);color:var(--parchment);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.8}
 main{padding:6.5rem 0 3rem}
 .hero{max-width:40rem;margin:0 auto;padding:0 1.5rem 1.2rem}
-.hero-eyebrow{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.hero-eyebrow{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.16em;text-transform:uppercase;color:#f0d48a}
 h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(3rem,8vw,5.4rem);line-height:.92;margin:.4rem 0}
 .intro{border-left:1px solid var(--gold);padding-left:1.1rem;margin-top:1rem}
 .work{padding:2rem 0 2.6rem;border-top:1px solid var(--sep)}
@@ -91,7 +91,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clam
 .work-body{max-width:36rem;margin:1.4rem auto 0;padding:0 1.5rem;text-align:center}
 .work-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(2rem,4vw,2.8rem)}
 .work-title a{color:inherit;text-decoration:none}
-.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:.8rem}
+.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:#f0d48a;margin-top:.8rem}
 .work-caption{font-family:'EB Garamond',Georgia,serif;font-size:1.05rem;line-height:1.55;text-transform:none;letter-spacing:0;color:var(--parchment);margin-top:.7rem}
 .work-related a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
 .note{max-width:36rem;margin:0 auto;padding:1.2rem 1.5rem 2rem;color:var(--parchment-dim)}
@@ -99,9 +99,9 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
 footer a{color:inherit}
 </style>
 </head>
-<body data-viewer-hint="Pellizque o use la rueda del ratón para ampliar. Pulse Esc para cerrar." data-viewer-close="Cerrar">
+<body data-zoom-in="Acercar" data-zoom-out="Alejar" data-zoom-reset="Restablecer" data-zoom-full="Pantalla completa" data-poem-label="Poema" data-viewer-hint="Pellizque o use la rueda del ratón para ampliar. Pulse Esc para cerrar." data-viewer-close="Cerrar">
 <nav id="navbar" aria-label="Principal">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir el menú" data-label-open="Abrir el menú" data-label-close="Cerrar el menú">
     <span></span><span></span><span></span>
   </button>
@@ -169,7 +169,8 @@ footer a{color:inherit}
         <img src="/assets/art/leo-drawing-vicente-gabriel-flores-800.png?v=sig1" srcset="/assets/art/leo-drawing-vicente-gabriel-flores-800.png?v=sig1 800w, /assets/art/leo-drawing-vicente-gabriel-flores-1024.png?v=sig1 1024w" sizes="(max-width:768px) 100vw, 640px" width="1024" height="1024" alt="Leo, dibujo de Vicente Gabriel Flores: pincelada de oro sobre negro; una figura de pie sobre un suelo inclinado, un ojo alzado hacia una luna y unas estrellas, el brazo extendido.">
       </picture>
       </a>
-    </figure>
+    <figcaption class="under-credit">· Vicente Gabriel Flores, © 2026</figcaption>
+</figure>
     <div class="work-body">
       <h1 class="work-title">Leo</h1>
       <p class="work-meta">Añadida el <time datetime="2026-11-13">13 de noviembre de 2026</time> · Vicente Gabriel Flores, © 2026</p>

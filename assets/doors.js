@@ -96,41 +96,35 @@
   if (lock) lock.addEventListener("click", lockDoors);
 
   var regions = {
-    record: {
-      kicker: "The double ring",
-      title: "Las Crónicas and Los Papeles",
-      copy: "Primary documentary evidence and the verified family chronicles. Past, present, and future in one ring.",
-      links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"], ["La Familia", "/familia.html"]]
+    writing: {
+      kicker: "Writing",
+      title: "Writing",
+      copy: "Poems, stories, plays, and novels.",
+      links: [["Poems", "/poems.html"], ["Stories", "/stories/index.html"], ["PASADOR", "/pasador.html"]]
     },
-    novels: {
-      kicker: "The lower gold-leaf spine",
-      title: "The prose novels",
-      copy: "Dramatized literature. Book One is listed first.",
-      links: [["The Harness-Maker’s Son", "/the-harness-makers-son.html"], ["PASADOR", "/pasador.html"], ["CONCORDIA: la heredera", "/concordia.html"]]
+    art: {
+      kicker: "Art",
+      title: "Art",
+      copy: "The gallery.",
+      links: [["Art", "/art.html"]]
     },
-    plays: {
-      kicker: "The upper-left gold leaf",
-      title: "The plays",
-      copy: "The dramatic stage, including the epic play cycle.",
-      links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["From Ship to Ship", "/from-ship-to-ship.html"], ["Belmont Road", "/belmont-road.html"], ["The epic play cycle", "/pasador.html"]]
-    },
-    manifest: {
-      kicker: "The upper-right gold leaf",
-      title: "The Manifest",
-      copy: "The far horizon. The family cycle six centuries forward among the stars.",
-      links: [["The Manifest", "/the-manifest.html"]]
-    },
-    poems: {
-      kicker: "The stream and the stars",
-      title: "What’s in the Air and the poems",
-      copy: "The living current across centuries.",
+    air: {
+      kicker: "The Air",
+      title: "The Air",
+      copy: "What’s in the Air.",
       links: [["What’s in the Air", "/whats-in-the-air.html"], ["The Poems", "/poems.html"]]
     },
-    studio: {
-      kicker: "The signature",
-      title: "Author and studio",
-      copy: "The maker. Biography, the gallery, articles, and rights.",
-      links: [["Author", "/author.html"], ["Art", "/art.html"], ["Articles", "/articles.html"], ["Rights", "/rights.html"]]
+    cronicas: {
+      kicker: "Las Crónicas",
+      title: "Las Crónicas",
+      copy: "The verified family chronicles.",
+      links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"], ["La Familia", "/familia.html"]]
+    },
+    author: {
+      kicker: "Author",
+      title: "Author",
+      copy: "Biography and rights.",
+      links: [["Author", "/author.html"], ["Rights", "/rights.html"]]
     }
   };
 
@@ -163,8 +157,7 @@
     }
     link.addEventListener("pointerenter", light);
     link.addEventListener("focus", light);
-    link.addEventListener("click", function (event) {
-      event.preventDefault();
+    link.addEventListener("click", function () {
       light();
     });
   });

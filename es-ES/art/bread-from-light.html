@@ -79,7 +79,7 @@
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#e0b45c;--sep:#1e1208}
+:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#f0d48a;--sep:#1e1208}
 body{background:var(--bg);color:var(--parchment);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.8}
 main{padding:6.5rem 0 3rem}
 .work-frame{margin:0 auto}
@@ -88,7 +88,7 @@ main{padding:6.5rem 0 3rem}
 .work-body{max-width:40rem;margin:1.5rem auto 0;padding:0 1.5rem;text-align:center}
 .work-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(2rem,4vw,2.8rem);line-height:1.15}
 .work-caption{font-family:'EB Garamond',Georgia,serif;font-size:1.12rem;line-height:1.6;margin-top:.8rem}
-.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:.85rem}
+.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:#f0d48a;margin-top:.85rem}
 .rights-note{font-family:'EB Garamond',Georgia,serif;font-size:1.05rem;line-height:1.45;text-transform:none;letter-spacing:.01em}
 .work-related a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
 .intro{margin-top:1rem;color:var(--parchment-dim)}
@@ -96,9 +96,9 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
 footer a{color:inherit}
 </style>
 </head>
-<body data-viewer-hint="Pellizque o use la rueda del ratón para ampliar. Pulse Esc para cerrar." data-viewer-close="Cerrar">
+<body data-zoom-in="Acercar" data-zoom-out="Alejar" data-zoom-reset="Restablecer" data-zoom-full="Pantalla completa" data-poem-label="Poema" data-viewer-hint="Pellizque o use la rueda del ratón para ampliar. Pulse Esc para cerrar." data-viewer-close="Cerrar">
 <nav id="navbar" aria-label="Principal">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir el menú" data-label-open="Abrir el menú" data-label-close="Cerrar el menú">
     <span></span><span></span><span></span>
   </button>
@@ -163,7 +163,8 @@ footer a{color:inherit}
       <a class="art-zoom" href="/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="Ampliar Bread from Light">
         <img src="/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1" srcset="/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg?v=sig1 800w, /assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1 1600w" sizes="(max-width:768px) 100vw, 720px" width="1600" height="1156" alt="Lámina técnica en negro y oro titulada “Bread from Light”, con la etiqueta Futuro · Imaginación. Los paneles muestran: una cadena de círculos dorados que convierte 2.800 kilocalorías en fotones, metros cuadrados y kilovatios; barras que comparan el oxígeno que respira una persona con el que liberan sus cultivos; un diagrama circular del ciclo del agua con notas sobre nitrógeno, sal y fósforo; una tabla de proteína de algas, grillos y peces; una curva del riesgo de pérdida de cosechas según el número de sectores sellados; y una lista de programas actuales de la NASA y de Europa. Con el crédito de Vicente Gabriel Flores, © 2026, en el cuadro de título." decoding="async">
       </a>
-    </figure>
+    <figcaption class="under-credit">· Vicente Gabriel Flores, © 2026</figcaption>
+</figure>
     <div class="work-body">
       <h1 class="work-title">Bread from Light</h1>
       <p class="work-caption" lang="en">How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.</p>

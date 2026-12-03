@@ -4,7 +4,7 @@
 :root{
   --iron:#070709;
   --iron-2:#11100e;
-  --leaf:#e5c158;
+  --leaf:#f0d48a;
   --brass:#9e7e2e;
   --type:#f2ede2;
   --type-soft:#e6d9c4;
@@ -265,14 +265,14 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
 .reading-card p{margin:0 0 0.45rem}
 .card-kicker{
   font-family:"Cinzel",serif;
-  font-size:0.62rem;
-  letter-spacing:0.2em;
+  font-size:0.84rem;
+  letter-spacing:0.14em;
   text-transform:uppercase;
   color:var(--leaf);
 }
 .card-title{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.55rem;line-height:1.15}
 .card-copy{color:var(--type);font-size:1.02rem}
-.card-links{font-family:"Cinzel",serif;font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase}
+.card-links{font-family:"Cinzel",serif;font-size:0.84rem;letter-spacing:0.06em;text-transform:uppercase}
 .card-links a{white-space:nowrap}
 .card-links .sep{color:var(--brass);margin:0 0.45rem}
 
@@ -315,8 +315,8 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
 .boundary h2{
   margin:0;
   font-family:"Cinzel",serif;
-  font-size:0.78rem;
-  letter-spacing:0.18em;
+  font-size:0.9rem;
+  letter-spacing:0.14em;
   text-transform:uppercase;
   color:var(--leaf);
   font-weight:500;
@@ -332,13 +332,13 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
 .era{
   margin:0 0 0.4rem;
   font-family:"Cinzel",serif;
-  font-size:0.66rem;
-  letter-spacing:0.16em;
+  font-size:0.84rem;
+  letter-spacing:0.12em;
   text-transform:uppercase;
   color:var(--leaf);
 }
 .work p{margin:0.35rem 0;color:var(--type)}
-.work .more{font-family:"Cinzel",serif;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase}
+.work .more{font-family:"Cinzel",serif;font-size:0.84rem;letter-spacing:0.08em;text-transform:uppercase}
 .band{padding:3rem 1.3rem;max-width:980px;margin:0 auto;border-top:1px solid rgba(229,193,88,0.28)}
 .band h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:2.2rem;margin:0 0 0.6rem}
 .author-news{
@@ -405,7 +405,81 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
 @media (min-width:900px){
   .art-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem 1rem}
 }
-.footer-note{padding:2rem 1.3rem 3rem;text-align:center;color:var(--type-soft);font-size:0.95rem}
+.footer-note{display:block;padding:2rem 1.3rem 3rem;text-align:center;color:var(--type-soft);font-size:1rem}
+.visually-hidden{
+  position:absolute;
+  width:1px;height:1px;
+  padding:0;margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+.start-here{
+  max-width:40rem;
+  margin:0 auto;
+  padding:1.6rem 1.3rem 0.4rem;
+}
+.start-here h2{
+  margin:0 0 0.7rem;
+  font-family:"Cinzel",serif;
+  font-size:0.9rem;
+  font-weight:500;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--leaf);
+}
+.start-here ol{
+  margin:0;
+  padding:0;
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.55rem 1.1rem;
+}
+.start-here a{
+  font-family:"Cinzel",serif;
+  font-size:0.84rem;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  text-decoration:none;
+  border-bottom:1px solid rgba(240,212,138,0.55);
+}
+.start-work{margin:0.85rem 0 0}
+.pull{
+  margin:1.35rem 0 0;
+  padding-left:1rem;
+  border-left:1px solid var(--leaf);
+}
+.pull blockquote{margin:0}
+.pull p{
+  margin:0;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(1.35rem,2.4vw,1.85rem);
+  font-style:italic;
+  line-height:1.35;
+  color:var(--type);
+}
+.pull figcaption{
+  margin-top:0.55rem;
+  font-family:"Cinzel",serif;
+  font-size:0.84rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+}
+.gallery-label{
+  margin:1.6rem 0 0;
+  font-family:"Cinzel",serif;
+  font-size:0.9rem;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--leaf);
+}
+.art-grid .art-lead{
+  grid-column:1 / -1;
+  justify-self:center;
+  width:min(100%,42rem);
+}
 .footer-note a{color:var(--leaf)}
 
 @media (max-width:767px){

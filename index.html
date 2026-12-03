@@ -356,7 +356,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
 <body class="home">
 
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
@@ -385,8 +385,16 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
         <li><a href="/art/jinghan.html">Jinghan</a></li>
         <li><a href="/art/lawrence.html">Lawrence</a></li>
         <li><a href="/art/leo.html">Leo</a></li>
-        <li><a href="/art.html#two-ships">Two Ships / Dos naves</a></li>
-        <li><a href="/art.html#world-building">The Manifest · World-building</a></li>
+        <li><a href="/art/ulysses.html">Ulysses</a></li>
+        <li><a href="/art/lucius.html">Lucius</a></li>
+        <li><a href="/art/abuela.html">Abuela</a></li>
+        <li><a href="/art/earthline.html">EarthLine</a></li>
+        <li><a href="/art/canary-ship-sketch.html">Santísima Trinidad y Nuestra Señora del Rosario</a></li>
+        <li><a href="/art/la-villa-exterior-art.html">La Villa</a></li>
+        <li><a href="/art/fire-below-light-above.html">Fire Below, Light Above</a></li>
+        <li><a href="/art/the-ground-and-the-climb.html">The Ground and the Climb</a></li>
+        <li><a href="/art/bread-from-light.html">Bread from Light</a></li>
+        <li><a href="/art.html#world-building">World-building</a></li>
       </ul>
     </li>
     <li class="nav-group"><a class="nav-direct" href="/whats-in-the-air.html">The Air</a></li>
@@ -413,14 +421,15 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
   </ul>
 </nav>
 
-<div class="doors" id="doors" aria-hidden="false">
+<div class="doors" id="doors" role="region" aria-label="PASADOR">
   <div class="door door-left" id="doorLeft">
     <div class="staple" aria-hidden="true"></div>
   </div>
   <div class="door door-right" id="doorRight">
     <div class="housing" aria-hidden="true"></div>
-    <button type="button" class="bolt" id="bolt" aria-label="Slide the bolt right to open the doors. A tap also opens them.">
+      <button type="button" class="bolt" id="bolt" aria-describedby="boltHelp">
       <span class="etch">1706 · 1731 · 1836 · 1858 · 1913 · 2026 · ∞</span>
+      <span id="boltHelp" class="visually-hidden">Slide the bolt right to open the doors. A tap also opens them.</span>
       <span class="knob" aria-hidden="true"></span>
     </button>
   </div>
@@ -429,15 +438,15 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
     <p class="door-word">PASADOR</p>
     <p class="door-sub">A King’s Promise · Vicente Gabriel Flores</p>
   </div>
-  <a class="bypass" id="enterDirect" href="#catalog">Enter Archive Directly</a>
+  <a class="bypass" id="enterDirect" href="#start-here">Enter directly</a>
 </div>
 
 <main>
 <section class="stage" aria-label="Jinghan">
   <div class="jinghan-frame">
     <img src="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-1584.jpg?v=sig1" width="1584" height="672" alt="Jinghan, gold-leaf painting by Vicente Gabriel Flores. Gold brushwork, a double ring, a flowing stream, stars, and a handwritten signature on black.">
-    <svg viewBox="0 0 1584 672" role="img" aria-label="Six regions of Jinghan">
-      <a class="hit-link" href="#catalog-poems" data-region="poems">
+    <svg viewBox="0 0 1584 672" role="group" aria-label="Rooms">
+      <a class="hit-link" href="/whats-in-the-air.html" data-region="air" aria-label="The Air">
         <path class="hit ribbon" d="M20 530 C 180 590, 360 560, 640 490 C 920 410, 1120 340, 1560 250"/>
         <path class="hit" d="M47 461 L149 516 L276 553 L374 568 L527 554 L681 488 L618 499 L624 486 L537 531 L460 551 L365 553 L245 531 L192 522 Z"/>
         <path class="hit" d="M1457 224 L1420 227 L1336 249 L1315 215 L1234 261 L1193 317 L1118 352 L1101 371 L1248 346 L1385 280 L1453 238 Z"/>
@@ -451,33 +460,50 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
         <circle class="hit" cx="419" cy="464" r="16"/>
         <circle class="hit" cx="578" cy="476" r="12"/>
       </a>
-      <a class="hit-link" href="#catalog-record" data-region="record">
+      <a class="hit-link" href="/historia.html" data-region="cronicas" aria-label="Las Crónicas">
         <circle class="hit ring" cx="802" cy="330" r="279"/>
       </a>
-      <a class="hit-link" href="#catalog-plays" data-region="plays">
+      <a class="hit-link" href="/poems.html" data-region="writing" aria-label="Writing">
         <path class="hit" d="M760 220 L736 214 L703 223 L602 276 L574 279 L444 272 L422 279 L410 291 L469 314 L600 323 L655 299 Z"/>
       </a>
-      <a class="hit-link" href="#catalog-manifest" data-region="manifest">
+      <a class="hit-link" href="/art.html" data-region="art" aria-label="Art">
         <path class="hit" d="M833 298 L992 331 L1072 335 L1136 316 L1233 269 L1205 261 L1040 291 L963 279 L1022 216 L1026 203 L981 210 L848 276 Z"/>
       </a>
-      <a class="hit-link" href="#catalog-novels" data-region="novels">
+      <a class="hit-link" href="/poems.html" data-region="writing" aria-label="Writing">
         <path class="hit" d="M1091 358 L998 380 L946 378 L734 404 L787 297 L783 272 L657 397 L464 386 L415 400 L555 444 L749 458 L983 425 L1078 380 Z"/>
       </a>
-      <a class="hit-link" href="#catalog-studio" data-region="studio">
+      <a class="hit-link" href="/author.html" data-region="author" aria-label="Author">
         <ellipse class="hit" cx="1462" cy="596" rx="86" ry="44"/>
       </a>
     </svg>
   </div>
   <div class="reading-card" id="readingCard"></div>
-  <nav class="section-pills" aria-label="Archive sections">
-    <a href="#catalog-evidence">Artifacts</a>
-    <a href="#catalog-chronicles">Las Crónicas</a>
-    <a href="#catalog-novels">Novels</a>
-    <a href="#catalog-plays">Plays</a>
-    <a href="#catalog-manifest">The Manifest</a>
-    <a href="#catalog-poems">Poems</a>
-    <a href="#catalog-studio">Author</a>
+  <nav class="section-pills" aria-label="Rooms">
+    <a href="/poems.html">Writing</a>
+    <a href="/art.html">Art</a>
+    <a href="/whats-in-the-air.html">The Air</a>
+    <a href="/historia.html">Las Crónicas</a>
+    <a href="/author.html">Author</a>
   </nav>
+</section>
+
+<section class="start-here" id="start-here" aria-labelledby="start-title">
+  <h2 id="start-title">Start here</h2>
+  <ol>
+    <li><a href="/poems.html">Writing</a></li>
+    <li><a href="/art.html">Art</a></li>
+    <li><a href="/whats-in-the-air.html">The Air</a></li>
+    <li><a href="/historia.html">Las Crónicas</a></li>
+    <li><a href="/author.html">Author</a></li>
+  </ol>
+  <p class="start-work"><a href="/pasador.html">PASADOR</a></p>
+  <figure class="pull">
+    <blockquote cite="https://vicentegabrielflores.com/poems/it-feels-me.html">
+      <p><em>I am not water,</em> says the river.<br>
+      <em>I am the floor of the world, falling.</em></p>
+    </blockquote>
+    <figcaption><a href="/poems/it-feels-me.html">It Feels Me</a></figcaption>
+  </figure>
 </section>
 
 <section class="catalog" id="catalog" aria-label="Archive catalog">
@@ -605,8 +631,8 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
     </article>
     <article class="work">
       <h3><a href="/art.html">Visual art</a></h3>
-      <p class="era">Jinghan · Lawrence · Leo</p>
-      <p>The gallery. <a href="/art/jinghan.html">Jinghan</a>, the gold-leaf painting on this page. <a href="/art/lawrence.html">Lawrence</a>. <a href="/art/leo.html">Leo</a>.</p>
+      <p class="era">Jinghan · Lawrence · Leo · Ulysses · Lucius · Abuela · EarthLine · Santísima Trinidad y Nuestra Señora del Rosario · La Villa · Fire Below, Light Above · The Ground and the Climb · Bread from Light</p>
+      <p>The gallery. <a href="/art/jinghan.html">Jinghan</a>, the gold-leaf painting on this page. <a href="/art/lawrence.html">Lawrence</a>. <a href="/art/leo.html">Leo</a>. <a href="/art/ulysses.html">Ulysses</a>. <a href="/art/lucius.html">Lucius</a>. <a href="/art/abuela.html">Abuela</a>. <a href="/art/earthline.html">EarthLine</a>. <a href="/art/canary-ship-sketch.html">Santísima Trinidad y Nuestra Señora del Rosario</a>. <a href="/art/la-villa-exterior-art.html">La Villa</a>. <a href="/art/fire-below-light-above.html">Fire Below, Light Above</a>. <a href="/art/the-ground-and-the-climb.html">The Ground and the Climb</a>. <a href="/art/bread-from-light.html">Bread from Light</a>.</p>
     </article>
     <article class="work">
       <h3><a href="/articles.html">Articles</a></h3>
@@ -619,80 +645,87 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
 
 <section class="band art-gallery" id="art-gallery" aria-labelledby="art-gallery-title">
   <h2 id="art-gallery-title">Art / Arte</h2>
+  <h3 class="gallery-label">Family portraits</h3>
   <ul class="art-grid">
-    <li>
+<li class="art-lead">
       <a href="/art/jinghan.html">
         <span class="art-thumb"><img src="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="339" alt="Jinghan, gold-leaf painting by Vicente Gabriel Flores."></span>
         <span>Jinghan</span>
       </a>
     </li>
-    <li>
+<li>
       <a href="/art/lawrence.html">
         <span class="art-thumb"><img src="/assets/art/lawrence-mother-and-baby-drawing-vicente-gabriel-flores-800.png?v=sig1" width="800" height="812" alt="Lawrence, mother-and-baby drawing by Vicente Gabriel Flores." loading="lazy"></span>
         <span>Lawrence</span>
       </a>
     </li>
-    <li>
+<li>
       <a href="/art/leo.html">
         <span class="art-thumb"><img src="/assets/art/leo-drawing-vicente-gabriel-flores-800.png?v=sig1" width="800" height="800" alt="Leo, drawing by Vicente Gabriel Flores." loading="lazy"></span>
         <span>Leo</span>
       </a>
     </li>
-    <li>
-      <a href="/art/abuela.html">
-        <span class="art-thumb"><img src="/assets/poems/abuela-rose.png?v=sig1" width="1170" height="1460" alt="Abuela, painting by Vicente Gabriel Flores." loading="lazy"></span>
-        <span>Abuela</span>
-      </a>
-    </li>
-    <li class="art-wide">
-      <a href="/art/lucius.html">
-        <span class="art-thumb"><img src="/assets/art/lucius-digital-vicente-gabriel-flores-800.webp?v=6" width="800" height="529" alt="Lucius, digital work by Vicente Gabriel Flores." loading="lazy"></span>
-        <span>Lucius</span>
-      </a>
-    </li>
-    <li>
+<li>
       <a href="/art/ulysses.html">
         <span class="art-thumb"><img src="/assets/art/ulysses-digital-vicente-gabriel-flores-640.webp?v=sig1" width="640" height="853" alt="Ulysses, digital work by Vicente Gabriel Flores." loading="lazy"></span>
         <span>Ulysses</span>
       </a>
     </li>
-    <li>
+<li class="art-wide">
+      <a href="/art/lucius.html">
+        <span class="art-thumb"><img src="/assets/art/lucius-digital-vicente-gabriel-flores-800.webp?v=6" width="800" height="529" alt="Lucius, digital work by Vicente Gabriel Flores." loading="lazy"></span>
+        <span>Lucius</span>
+      </a>
+    </li>
+<li>
+      <a href="/art/abuela.html">
+        <span class="art-thumb"><img src="/assets/poems/abuela-rose.png?v=sig1" width="1170" height="1460" alt="Abuela, painting by Vicente Gabriel Flores." loading="lazy"></span>
+        <span>Abuela</span>
+      </a>
+    </li>
+<li>
       <a href="/art/earthline.html">
         <span class="art-thumb"><img src="/assets/art/earthline-vicente-gabriel-flores-640.webp?v=sig1" width="640" height="853" alt="EarthLine, painting by Vicente Gabriel Flores." loading="lazy"></span>
         <span>EarthLine</span>
       </a>
     </li>
-    <li>
+  </ul>
+  <h3 class="gallery-label">Santísima Trinidad and La Villa</h3>
+  <ul class="art-grid">
+<li>
       <a href="/art/canary-ship-sketch.html">
         <span class="art-thumb"><img src="/assets/art/canary-ship-sketch-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="622" alt="Santísima Trinidad y Nuestra Señora del Rosario, the 1730 frigate, by Vicente Gabriel Flores." loading="lazy"></span>
         <span>Santísima Trinidad y Nuestra Señora del Rosario</span>
       </a>
     </li>
-    <li>
+<li>
       <a href="/art/la-villa-exterior-art.html">
         <span class="art-thumb"><img src="/assets/art/la-villa-exterior-art-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="La Villa exterior, the generation ship, by Vicente Gabriel Flores." loading="lazy"></span>
         <span>La Villa</span>
       </a>
     </li>
-    <li>
-      <a href="/art/the-ground-and-the-climb.html">
-        <span class="art-thumb"><img src="/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="The Ground and the Climb, technical sheet by Vicente Gabriel Flores." loading="lazy"></span>
-        <span>The Ground and the Climb</span>
-      </a>
-    </li>
-    <li>
-      <a href="/art/bread-from-light.html">
-        <span class="art-thumb"><img src="/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Bread from Light, technical sheet by Vicente Gabriel Flores." loading="lazy"></span>
-        <span>Bread from Light</span>
-      </a>
-    </li>
-    <li>
+  </ul>
+  <h3 class="gallery-label">World-building</h3>
+  <ul class="art-grid">
+<li>
       <a href="/art/fire-below-light-above.html">
         <span class="art-thumb"><img src="/assets/art/fire-below-light-above-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Fire Below, Light Above, technical sheet by Vicente Gabriel Flores." loading="lazy"></span>
         <span>Fire Below, Light Above</span>
       </a>
     </li>
-    <li>
+<li>
+      <a href="/art/the-ground-and-the-climb.html">
+        <span class="art-thumb"><img src="/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="The Ground and the Climb, technical sheet by Vicente Gabriel Flores." loading="lazy"></span>
+        <span>The Ground and the Climb</span>
+      </a>
+    </li>
+<li>
+      <a href="/art/bread-from-light.html">
+        <span class="art-thumb"><img src="/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Bread from Light, technical sheet by Vicente Gabriel Flores." loading="lazy"></span>
+        <span>Bread from Light</span>
+      </a>
+    </li>
+<li>
       <a href="/the-manifest.html#engineering-sheets">
         <span class="art-thumb"><img src="/assets/art/manifest-ship-sketch-gold-vicente-gabriel-flores-800.jpg" width="800" height="717" alt="Engineering sheet of La Villa by Vicente Gabriel Flores." loading="lazy"></span>
         <span>Engineering sheets</span>
@@ -719,7 +752,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
 </section>
 </main>
 
-<p class="footer-note">PASADOR · Vicente Gabriel Flores · 2026 · <a href="https://x.com/pasadornovel">@pasadornovel</a><br>© 2026 Vicente Gabriel Flores. All rights reserved.</p>
+<footer class="footer-note">Vicente Gabriel Flores · A King’s Promise · 2026 · <a href="https://x.com/pasadornovel">@pasadornovel</a><br>© 2026 Vicente Gabriel Flores. All rights reserved.</footer>
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/doors.js" defer></script>
 </body>

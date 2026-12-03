@@ -21,10 +21,10 @@
 }
 .work-label dt{
   font-family:'Cinzel',serif;
-  font-size:0.62rem;
-  letter-spacing:0.2em;
+  font-size:0.84rem;
+  letter-spacing:0.14em;
   text-transform:uppercase;
-  color:#e0b45c;
+  color:#f0d48a;
 }
 .work-label dd{
   font-family:'Cormorant Garamond',Georgia,serif;
@@ -48,15 +48,85 @@
   color:#f2ede2;
 }
 .art-viewer::backdrop{background:rgba(0,0,0,0.94)}
-.art-viewer-stage{
+.art-viewer-layout{
+  display:flex;
   width:100%;
+  height:100%;
+}
+.art-viewer-stage{
+  position:relative;
+  flex:1 1 auto;
+  min-width:0;
   height:100%;
   overflow:hidden;
   touch-action:none;
-  display:flex;
-  align-items:center;
-  justify-content:center;
   cursor:grab;
+}
+.art-viewer-side{
+  flex:0 0 min(22rem,34vw);
+  overflow:auto;
+  padding:1.15rem 1.15rem 5.6rem;
+  border-left:1px solid rgba(240,212,138,0.45);
+  background:#100e0c;
+}
+.art-viewer-side[hidden]{display:none}
+.art-viewer-caption p,
+.art-viewer-poem p{
+  font-family:'EB Garamond',Georgia,serif;
+  font-size:1.08rem;
+  line-height:1.55;
+  letter-spacing:0;
+  text-transform:none;
+  color:#f2ede2;
+  margin:0 0 0.85rem;
+}
+.art-viewer-poem-label{
+  font-family:'Cinzel',serif;
+  font-size:0.84rem;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:#f0d48a;
+}
+.art-viewer-poem a{
+  color:#f0d48a;
+  font-family:'EB Garamond',Georgia,serif;
+  font-size:1.08rem;
+  letter-spacing:0;
+  text-transform:none;
+}
+.art-viewer-tools{
+  position:absolute;
+  left:0.85rem;
+  bottom:0.85rem;
+  z-index:3;
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.4rem;
+  max-width:calc(100% - 1.7rem);
+}
+.art-viewer-tools button{
+  min-width:2.75rem;
+  min-height:2.75rem;
+  padding:0.4rem 0.75rem;
+  font-family:'Cinzel',serif;
+  font-size:0.84rem;
+  letter-spacing:0.06em;
+  color:#f0d48a;
+  background:#100e0c;
+  border:1px solid rgba(240,212,138,0.75);
+  cursor:pointer;
+}
+.art-viewer-tools button:focus-visible{outline:2px solid #f2ede2;outline-offset:2px}
+@media (max-width:800px){
+  .art-viewer-layout{flex-direction:column}
+  .art-viewer-stage{height:58%}
+  .art-viewer-side{
+    flex:1 1 auto;
+    width:auto;
+    border-left:0;
+    border-top:1px solid rgba(240,212,138,0.45);
+    padding:0.85rem 1rem 5.4rem;
+  }
 }
 .art-viewer-stage.is-panning{cursor:grabbing}
 .art-viewer-stage img{
@@ -69,34 +139,22 @@
   user-select:none;
   -webkit-user-drag:none;
 }
-.art-viewer-close,
-.art-viewer-hint{
+.art-viewer-close{
   font-family:'Cinzel',serif;
-  letter-spacing:0.14em;
+  letter-spacing:0.08em;
   text-transform:uppercase;
 }
 .art-viewer-close{
-  position:absolute;
-  top:0.85rem;
-  right:0.85rem;
-  z-index:2;
-  background:transparent;
-  color:#e0b45c;
-  border:1px solid rgba(224,180,92,0.55);
-  padding:0.55rem 0.85rem;
-  font-size:0.66rem;
+  background:#100e0c;
+  color:#f0d48a;
+  border:1px solid rgba(240,212,138,0.75);
   cursor:pointer;
 }
 .art-viewer-hint{
-  position:absolute;
-  left:0.85rem;
-  right:6rem;
-  bottom:0.85rem;
-  z-index:2;
-  margin:0;
-  font-size:0.58rem;
-  color:#e6d9c4;
-  pointer-events:none;
+  margin:0.4rem 0 0;
+  font-size:0.84rem;
+  letter-spacing:0.08em;
+  color:#f2ede2;
 }
 .art-viewer-close:focus-visible{outline:1px solid #e0b45c;outline-offset:3px}
 
@@ -108,10 +166,10 @@
 }
 .art-band-kicker{
   font-family:'Cinzel',serif;
-  font-size:0.72rem;
-  letter-spacing:0.35em;
+  font-size:0.84rem;
+  letter-spacing:0.22em;
   text-transform:uppercase;
-  color:#e0b45c;
+  color:#f0d48a;
   margin:0 0 0.35rem;
 }
 .art-band-es{
@@ -139,11 +197,11 @@
 .art-band-links{
   margin:0.85rem 0 0;
   font-family:'Cinzel',serif;
-  font-size:0.66rem;
-  letter-spacing:0.16em;
+  font-size:0.84rem;
+  letter-spacing:0.12em;
   text-transform:uppercase;
 }
-.art-band-links a{color:#e0b45c;text-decoration:none}
+.art-band-links a{color:#f0d48a;text-decoration:none}
 .art-band-links a:hover,
 .art-band-links a:focus-visible{color:#f2ede2}
 .art-band-links .sep{color:#e0b45c;opacity:0.55;margin:0 0.7rem}
