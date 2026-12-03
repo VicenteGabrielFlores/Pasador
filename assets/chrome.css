@@ -51,6 +51,9 @@ html[data-view="gallery"] .tl-m > span:not([class]){
   z-index:450;
   text-align:left;
 }
+@media (max-width:480px){
+  .canvas-drawer{top:7.4rem}
+}
 body a{
   color:#f0d48a;
 }
