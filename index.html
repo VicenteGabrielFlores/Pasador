@@ -366,7 +366,8 @@ html:not(.is-unlocked) body.home{overflow:hidden}
 .staple-left{right:calc(0.4vw + min(440px, 86vw) / 2 - 14px)}
 .staple-right{left:calc(0.4vw + min(440px, 86vw) / 2 - 14px)}
 .door-mark{position:absolute;left:50%;top:calc(50% - 58px);transform:translate(-50%,-100%);text-align:center;width:min(920px,94vw)}
-.door-word{margin:0;font-family:Georgia,serif;font-size:clamp(2.2rem,7vw,4.8rem);letter-spacing:0.28em;color:#f0d48a}
+.door-word{margin:0;font-family:Georgia,serif;font-size:clamp(1.85rem,4.4vw,3.05rem);letter-spacing:0.12em;text-indent:0.12em;line-height:1.2;color:#f0d48a}
+@media (max-width:480px){.door-word{max-width:8.4em;margin-left:auto;margin-right:auto;text-indent:0;line-height:1.25}}
 .door-sub{margin:0.4rem 0 0;font-family:Georgia,serif;font-style:italic;color:#f2ede2}
 .bypass{position:absolute;left:50%;top:calc(50% + 62px);transform:translateX(-50%);color:#e6d9c4}
 .jinghan-frame img{display:block;width:100%;height:auto}
@@ -468,7 +469,7 @@ html:not(.is-unlocked) body.home{overflow:hidden}
 </details>
 
 
-<div class="doors" id="doors" role="region" aria-label="PASADOR">
+<div class="doors" id="doors" role="region" aria-label="A King’s Promise">
   <div class="door door-left" id="doorLeft">
     <div class="staple staple-left" aria-hidden="true"></div>
   </div>
@@ -482,8 +483,8 @@ html:not(.is-unlocked) body.home{overflow:hidden}
   </div>
   <div class="seam" aria-hidden="true"></div>
   <div class="door-mark">
-    <p class="door-word">PASADOR</p>
-    <p class="door-sub">A King’s Promise · Vicente Gabriel Flores</p>
+    <p class="door-word">A King’s Promise</p>
+    <p class="door-sub">Vicente Gabriel Flores</p>
   </div>
   <a class="bypass" id="enterDirect" href="#start-here">Enter Archive Directly</a>
 </div>
