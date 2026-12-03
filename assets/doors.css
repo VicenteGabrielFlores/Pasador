@@ -204,7 +204,7 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
 }
 
 /* ── Jinghan ── */
-.stage{position:relative;background:#070709;min-height:100dvh;padding:4.5rem 0 1rem;display:flex;flex-direction:column;justify-content:center}
+.stage{position:relative;background:#070709;min-height:100dvh;padding:4.5rem 0 1rem;display:flex;flex-direction:column;justify-content:flex-start}
 .catalog [id],.band{scroll-margin-top:4.5rem}
 .jinghan-frame{
   position:relative;

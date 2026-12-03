@@ -110,7 +110,6 @@ body a{
   margin:0.8rem 0 0;
 }
 
-.audio-slot:not(:has(audio[src])){display:none}
 .companion-poem.source-poem{
   position:absolute;
   width:1px;
@@ -136,4 +135,13 @@ body a{
 .art-viewer-poem .companion-poem p,
 .art-viewer-poem .face-line{margin:0 0 0.35rem;padding-left:1.2em;text-indent:-1.2em}
 .art-viewer-poem .face-gap{height:0.9rem}
-.art-viewer-poem .face-title{font-size:1.4rem;margin:0.4rem 0}
+.art-viewer-poem .face-title{font-size:1.4rem;margin:0.4rem 0;padding-left:0;text-indent:0}
+.air-signup{margin:1.2rem 0 0;padding:1rem 0 0;border-top:1px solid rgba(229,193,88,0.35)}
+.air-signup h2,.air-signup h3,.air-signup-label{font-family:"Cinzel",serif;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:#f0d48a;font-weight:500}
+.air-signup p{margin:0.45rem 0}
+.air-signup-status{color:#f2ede2}
+.air-signup form{display:flex;flex-wrap:wrap;gap:0.6rem;align-items:flex-end;margin-top:0.8rem}
+.air-signup label{font-family:"Cinzel",serif;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:#f0d48a}
+.air-signup input{font-family:"EB Garamond",Georgia,serif;font-size:1.05rem;color:#f2ede2;background:#100e0c;border:1px solid rgba(240,212,138,0.75);padding:0.45rem 0.6rem;min-height:2.75rem;min-width:16rem}
+.air-signup button{font-family:"Cinzel",serif;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;color:#f0d48a;background:#100e0c;border:1px solid rgba(240,212,138,0.75);min-height:2.75rem;padding:0.4rem 0.9rem;cursor:pointer}
+.air-signup button:disabled,.air-signup input:disabled{opacity:0.7;cursor:not-allowed}
