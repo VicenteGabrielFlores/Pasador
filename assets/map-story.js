@@ -14,6 +14,17 @@
     return value[lang] || value.en || "";
   }
 
+  function norm(value) {
+    return (value || "").replace(/\s+/g, " ").trim().toLowerCase().replace(/[“”"'’]/g, "");
+  }
+
+  function visible(title, blurb) {
+    var a = norm(title);
+    var b = norm(blurb);
+    if (!blurb || b === a || b.indexOf(a) === 0) return { link: blurb && b.indexOf(a) === 0 ? blurb : title, note: "" };
+    return { link: title, note: blurb };
+  }
+
   function hrefOf(value) {
     if (!value) return "";
     if (typeof value === "string") return value;
@@ -44,12 +55,17 @@
       group.links.forEach(function (link) {
         var item = document.createElement("li");
         var anchor = document.createElement("a");
+        var title = text(link.title);
+        var blurb = text(link.blurb);
+        var shown = visible(title, blurb);
         anchor.href = hrefOf(link.href);
-        anchor.textContent = text(link.title);
+        anchor.textContent = shown.link;
         item.appendChild(anchor);
-        var note = document.createElement("span");
-        note.textContent = " " + text(link.blurb);
-        item.appendChild(note);
+        if (shown.note) {
+          var note = document.createElement("span");
+          note.textContent = " " + shown.note;
+          item.appendChild(note);
+        }
         list.appendChild(item);
       });
       body.appendChild(list);

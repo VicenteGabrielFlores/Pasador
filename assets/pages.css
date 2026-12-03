@@ -28,7 +28,7 @@
 .place-list h4{font-family:"Cinzel",serif;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:#f0d48a;margin:0.8rem 0 0.25rem}
 .place-list ul{list-style:none;padding:0;margin:0}
 .place-list li{padding:0.35rem 0}
-.place-dialog{box-sizing:border-box;width:min(40rem,calc(100vw - 2rem));max-width:calc(100vw - 1.5rem);max-height:85dvh;overflow:auto;background:#070709;color:#f2ede2;border:1px solid rgba(229,193,88,0.55);padding:1.1rem 1.2rem 1.4rem;margin:auto}
+.place-dialog{box-sizing:border-box;width:min(40rem,calc(100vw - 2rem));max-width:calc(100vw - 1.5rem);max-height:70dvh;overflow-y:auto;background:#070709;color:#f2ede2;border:1px solid rgba(229,193,88,0.55);padding:1.1rem 1.2rem 1.6rem;margin:auto}
 .place-dialog::backdrop{background:rgba(0,0,0,0.72)}
 .place-dialog h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:2rem;letter-spacing:0;text-transform:none;color:#f2ede2;margin:0 0 0.4rem;padding-right:6.5rem}
 .place-dialog h3{font-family:"Cinzel",serif;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;color:#f0d48a;margin:1rem 0 0.3rem}
