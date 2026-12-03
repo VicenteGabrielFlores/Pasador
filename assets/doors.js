@@ -100,7 +100,9 @@
     record: {
       kicker: "Las Crónicas",
       title: "Las Crónicas and the papers",
-      copy: "The historical record of one family, from the harness-maker’s son in Tenerife to the grandson writing in Austin.",
+      copy: "The record of one family, from the harness-maker’s son of family memory in Tenerife to the grandson writing in Austin.",
+      copyEs: "El registro de una familia, del hijo del talabartero, según la memoria familiar, en Tenerife, al nieto que escribe en Austin.",
+      copyMx: "El registro de una familia, del hijo del talabartero, como lo recuerda la familia, en Tenerife, al nieto que escribe en Austin.",
       links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"]]
     },
     novels: {
@@ -151,7 +153,10 @@
       var cls = index === 0 ? ' class="portal"' : "";
       return "<a" + cls + ' href="' + pair[1] + '">' + pair[0] + "</a>";
     }).join('<span class="sep">·</span>');
-    card.innerHTML = '<p class="card-kicker">' + data.kicker + '</p><p class="card-title">' + data.title + '</p><p class="card-copy">' + data.copy + '</p><p class="card-links">' + links + "</p>";
+    var more = "";
+    if (data.copyEs) more += '<p class="card-copy" lang="es-ES">' + data.copyEs + "</p>";
+    if (data.copyMx) more += '<p class="card-copy" lang="es-MX">' + data.copyMx + "</p>";
+    card.innerHTML = '<p class="card-kicker">' + data.kicker + '</p><p class="card-title">' + data.title + '</p><p class="card-copy">' + data.copy + "</p>" + more + '<p class="card-links">' + links + "</p>";
     card.classList.add("is-on");
   }
 
