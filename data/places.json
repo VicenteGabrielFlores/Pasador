@@ -1,0 +1,1158 @@
+{
+  "places": [
+    {
+      "id": "tenerife",
+      "pins": [
+        1,
+        3
+      ],
+      "label": {
+        "en": "Tenerife / Garachico and the crossing",
+        "es-ES": "Tenerife / Garachico y la travesía",
+        "es-MX": "Tenerife / Garachico y la travesía"
+      },
+      "blurb": {
+        "en": "In 1706 a mountain comes down on the harbor of Garachico.",
+        "es-ES": "En 1706 una montaña cae sobre el puerto de Garachico.",
+        "es-MX": "En 1706 una montaña se viene encima del puerto de Garachico."
+      },
+      "groups": [
+        {
+          "id": "records",
+          "label": {
+            "en": "Records",
+            "es-ES": "Registros",
+            "es-MX": "Registros"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Santísima Trinidad y Nuestra Señora del Rosario, 1730",
+                "es-ES": "Santísima Trinidad y Nuestra Señora del Rosario, 1730",
+                "es-MX": "Santísima Trinidad y Nuestra Señora del Rosario, 1730"
+              },
+              "href": {
+                "en": "/artifacts.html#canary-ship-sketch",
+                "es-ES": "/artifacts.html#canary-ship-sketch",
+                "es-MX": "/artifacts.html#canary-ship-sketch"
+              },
+              "blurb": {
+                "en": "The frigate that carried Canary Islander families from Santa Cruz de Tenerife toward Veracruz in 1730.",
+                "es-ES": "La fragata que llevó a familias canarias de Santa Cruz de Tenerife hacia Veracruz en 1730.",
+                "es-MX": "La fragata que llevó a familias canarias de Santa Cruz de Tenerife hacia Veracruz en 1730."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chronicles",
+          "label": {
+            "en": "Chronicles",
+            "es-ES": "Crónicas",
+            "es-MX": "Crónicas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Before the Voyage",
+                "es-ES": "Antes del viaje",
+                "es-MX": "Antes del viaje"
+              },
+              "href": {
+                "en": "/historia.html#part-i",
+                "es-ES": "/historia.html#part-i",
+                "es-MX": "/historia.html#part-i"
+              },
+              "blurb": {
+                "en": "Before the Voyage. ~1700–1730.",
+                "es-ES": "Antes del viaje. ~1700–1730.",
+                "es-MX": "Antes del viaje. ~1700–1730."
+              }
+            },
+            {
+              "title": {
+                "en": "The Crossing",
+                "es-ES": "La travesía",
+                "es-MX": "La travesía"
+              },
+              "href": {
+                "en": "/historia.html#part-ii",
+                "es-ES": "/historia.html#part-ii",
+                "es-MX": "/historia.html#part-ii"
+              },
+              "blurb": {
+                "en": "The Crossing. 1730–1731.",
+                "es-ES": "La travesía. 1730–1731.",
+                "es-MX": "La travesía. 1730–1731."
+              }
+            }
+          ]
+        },
+        {
+          "id": "literature",
+          "label": {
+            "en": "Literature",
+            "es-ES": "Literatura",
+            "es-MX": "Literatura"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Harness-Maker’s Son",
+                "es-ES": "The Harness-Maker’s Son",
+                "es-MX": "The Harness-Maker’s Son"
+              },
+              "href": {
+                "en": "/the-harness-makers-son.html",
+                "es-ES": "/the-harness-makers-son.html",
+                "es-MX": "/the-harness-makers-son.html"
+              },
+              "blurb": {
+                "en": "The Harness-Maker’s Son, 1706–1731: Garachico, the crossing, and the founding of the villa of San Fernando at San Antonio.",
+                "es-ES": "The Harness-Maker’s Son, 1706–1731: Garachico, la travesía y la fundación de la villa de San Fernando en San Antonio.",
+                "es-MX": "The Harness-Maker’s Son, 1706–1731: Garachico, la travesía y la fundación de la villa de San Fernando en San Antonio."
+              }
+            },
+            {
+              "title": {
+                "en": "From Ship to Ship",
+                "es-ES": "De navío a navío",
+                "es-MX": "De navío a navío"
+              },
+              "href": {
+                "en": "/from-ship-to-ship.html",
+                "es-ES": "/from-ship-to-ship.html",
+                "es-MX": "/from-ship-to-ship.html"
+              },
+              "blurb": {
+                "en": "A monthly play following the Canary Islander families of the 1730–31 crossing, from Tenerife to San Antonio and onward, ship to ship.",
+                "es-ES": "Una obra mensual que sigue a las familias canarias de la travesía de 1730–31, de Tenerife a San Antonio y más allá, de barco en barco.",
+                "es-MX": "Una obra mensual que sigue a las familias canarias de la travesía de 1730–31, de Tenerife a San Antonio y más allá, de barco en barco."
+              }
+            },
+            {
+              "title": {
+                "en": "Play I — Laetare",
+                "es-ES": "Obra I — Laetare",
+                "es-MX": "Obra I — Laetare"
+              },
+              "href": {
+                "en": "/from-ship-to-ship-01-laetare.html",
+                "es-ES": "/from-ship-to-ship-01-laetare.html",
+                "es-MX": "/from-ship-to-ship-01-laetare.html"
+              },
+              "blurb": {
+                "en": "Play I, Laetare. Tenerife, the fourth Sunday of Lent, March 19, 1730.",
+                "es-ES": "Obra I, Laetare. Tenerife, el cuarto domingo de Cuaresma, 19 de marzo de 1730.",
+                "es-MX": "Obra I, Laetare. Tenerife, el cuarto domingo de Cuaresma, 19 de marzo de 1730."
+              }
+            },
+            {
+              "title": {
+                "en": "The Buried Port",
+                "es-ES": "El puerto enterrado",
+                "es-MX": "El puerto enterrado"
+              },
+              "href": {
+                "en": "/stories/the-buried-port.html",
+                "es-ES": "/stories/the-buried-port.html",
+                "es-MX": "/stories/the-buried-port.html"
+              },
+              "blurb": {
+                "en": "In May 1706 the volcano above Garachico, on Tenerife, sent its lava into the town's harbor while the people walked uphill to Icod.",
+                "es-ES": "En mayo de 1706 el volcán sobre Garachico, en Tenerife, echó su lava en el puerto del pueblo mientras la gente subía a Icod.",
+                "es-MX": "En mayo de 1706 el volcán sobre Garachico, en Tenerife, echó su lava en el puerto del pueblo mientras la gente subía a Icod."
+              }
+            },
+            {
+              "title": {
+                "en": "Salt Water",
+                "es-ES": "Agua salada",
+                "es-MX": "Agua salada"
+              },
+              "href": {
+                "en": "/stories/salt-water.html",
+                "es-ES": "/stories/salt-water.html",
+                "es-MX": "/stories/salt-water.html"
+              },
+              "blurb": {
+                "en": "In 1730 the Isleño families sailed from the Canary Islands for New Spain aboard the España.",
+                "es-ES": "En 1730 las familias isleñas zarparon de las Islas Canarias hacia Nueva España a bordo del España.",
+                "es-MX": "En 1730 las familias isleñas zarparon de las Islas Canarias hacia Nueva España a bordo del España."
+              }
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "label": {
+            "en": "Art",
+            "es-ES": "Arte",
+            "es-MX": "Arte"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Santísima Trinidad y Nuestra Señora del Rosario",
+                "es-ES": "Santísima Trinidad y Nuestra Señora del Rosario",
+                "es-MX": "Santísima Trinidad y Nuestra Señora del Rosario"
+              },
+              "href": {
+                "en": "/art/canary-ship-sketch.html",
+                "es-ES": "/es-ES/art/canary-ship-sketch.html",
+                "es-MX": "/es-MX/art/canary-ship-sketch.html"
+              },
+              "blurb": {
+                "en": "The 1730 Canary Islander frigate Santísima Trinidad y Nuestra Señora del Rosario, gold pen-and-brush on black.",
+                "es-ES": "La fragata de los isleños canarios de 1730, Santísima Trinidad y Nuestra Señora del Rosario, a pluma y pincel en oro sobre negro.",
+                "es-MX": "La fragata de los isleños canarios de 1730, Santísima Trinidad y Nuestra Señora del Rosario, a pluma y pincel en oro sobre negro."
+              }
+            }
+          ]
+        },
+        {
+          "id": "poems",
+          "label": {
+            "en": "Poems",
+            "es-ES": "Poemas",
+            "es-MX": "Poemas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Years Between",
+                "es-ES": "Los años de en medio",
+                "es-MX": "Los años de en medio"
+              },
+              "href": {
+                "en": "/poems/the-years-between.html",
+                "es-ES": "/poems/the-years-between.html",
+                "es-MX": "/poems/the-years-between.html"
+              },
+              "blurb": {
+                "en": "1706 — 1730 · The slow decline of Garachico.",
+                "es-ES": "1706 — 1730 · El lento declive de Garachico.",
+                "es-MX": "1706 — 1730 · El lento declive de Garachico."
+              }
+            },
+            {
+              "title": {
+                "en": "The Year the Island Burned",
+                "es-ES": "El año en que ardió la isla",
+                "es-MX": "El año en que ardió la isla"
+              },
+              "href": {
+                "en": "/poems/the-year-the-island-burned.html",
+                "es-ES": "/poems/the-year-the-island-burned.html",
+                "es-MX": "/poems/the-year-the-island-burned.html"
+              },
+              "blurb": {
+                "en": "1730 · The Atlantic crossing.",
+                "es-ES": "1730 · La travesía del Atlántico.",
+                "es-MX": "1730 · La travesía del Atlántico."
+              }
+            },
+            {
+              "title": {
+                "en": "The Invocation",
+                "es-ES": "La invocación",
+                "es-MX": "La invocación"
+              },
+              "href": {
+                "en": "/poems/the-invocation.html",
+                "es-ES": "/poems/the-invocation.html",
+                "es-MX": "/poems/the-invocation.html"
+              },
+              "blurb": {
+                "en": "In seventeen-thirty, from Tenerife.",
+                "es-ES": "En mil setecientos treinta, desde Tenerife.",
+                "es-MX": "En mil setecientos treinta, desde Tenerife."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuautitlan",
+      "pins": [],
+      "label": {
+        "en": "Cuautitlán",
+        "es-ES": "Cuautitlán",
+        "es-MX": "Cuautitlán"
+      },
+      "blurb": {
+        "en": "The San Buenaventura marriage register records that on 15 October 1730, in the Pueblo de Cuautitlán, Vicente Álvarez Travieso and Ana María Ramírez Curbelo were married.",
+        "es-ES": "El registro de matrimonios de San Buenaventura asienta que el 15 de octubre de 1730, en el Pueblo de Cuautitlán, se casaron Vicente Álvarez Travieso y Ana María Ramírez Curbelo.",
+        "es-MX": "El registro de matrimonios de San Buenaventura asienta que el 15 de octubre de 1730, en el Pueblo de Cuautitlán, se casaron Vicente Álvarez Travieso y Ana María Ramírez Curbelo."
+      },
+      "groups": [
+        {
+          "id": "records",
+          "label": {
+            "en": "Records",
+            "es-ES": "Registros",
+            "es-MX": "Registros"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Marriage of Vicente Álvarez Travieso and Ana María Ramírez Curbelo",
+                "es-ES": "Matrimonio de Vicente Álvarez Travieso y Ana María Ramírez Curbelo",
+                "es-MX": "Matrimonio de Vicente Álvarez Travieso y Ana María Ramírez Curbelo"
+              },
+              "href": {
+                "en": "/artifacts.html#travieso-curbelo-marriage",
+                "es-ES": "/artifacts.html#travieso-curbelo-marriage",
+                "es-MX": "/artifacts.html#travieso-curbelo-marriage"
+              },
+              "blurb": {
+                "en": "15 October 1730, Pueblo de Cuautitlán.",
+                "es-ES": "15 de octubre de 1730, Pueblo de Cuautitlán.",
+                "es-MX": "15 de octubre de 1730, Pueblo de Cuautitlán."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chronicles",
+          "label": {
+            "en": "Chronicles",
+            "es-ES": "Crónicas",
+            "es-MX": "Crónicas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Crossing",
+                "es-ES": "La travesía",
+                "es-MX": "La travesía"
+              },
+              "href": {
+                "en": "/historia.html#part-ii",
+                "es-ES": "/historia.html#part-ii",
+                "es-MX": "/historia.html#part-ii"
+              },
+              "blurb": {
+                "en": "The Crossing. 1730–1731.",
+                "es-ES": "La travesía. 1730–1731.",
+                "es-MX": "La travesía. 1730–1731."
+              }
+            }
+          ]
+        },
+        {
+          "id": "literature",
+          "label": {
+            "en": "Literature",
+            "es-ES": "Literatura",
+            "es-MX": "Literatura"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Play I — Laetare",
+                "es-ES": "Obra I — Laetare",
+                "es-MX": "Obra I — Laetare"
+              },
+              "href": {
+                "en": "/from-ship-to-ship-01-laetare.html",
+                "es-ES": "/from-ship-to-ship-01-laetare.html",
+                "es-MX": "/from-ship-to-ship-01-laetare.html"
+              },
+              "blurb": {
+                "en": "Joined the 1730 Canary Islander migration and married at Cuautitlán that autumn.",
+                "es-ES": "Se unió a la migración canaria de 1730 y se casó en Cuautitlán aquel otoño.",
+                "es-MX": "Se unió a la migración canaria de 1730 y se casó en Cuautitlán aquel otoño."
+              }
+            }
+          ]
+        },
+        {
+          "id": "poems",
+          "label": {
+            "en": "Poems",
+            "es-ES": "Poemas",
+            "es-MX": "Poemas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Year of the Long Road",
+                "es-ES": "El año del largo camino",
+                "es-MX": "El año del largo camino"
+              },
+              "href": {
+                "en": "/poems/the-year-of-the-long-road.html",
+                "es-ES": "/poems/the-year-of-the-long-road.html",
+                "es-MX": "/poems/the-year-of-the-long-road.html"
+              },
+              "blurb": {
+                "en": "At Cuautitlán they rested.",
+                "es-ES": "En Cuautitlán descansaron.",
+                "es-MX": "En Cuautitlán descansaron."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "san-antonio",
+      "pins": [
+        2,
+        4,
+        5
+      ],
+      "label": {
+        "en": "San Antonio / Béxar / the Alamo",
+        "es-ES": "San Antonio / Béxar / el Álamo",
+        "es-MX": "San Antonio / Béxar / el Álamo"
+      },
+      "blurb": {
+        "en": "San Antonio de Béxar dates from 1718.",
+        "es-ES": "San Antonio de Béxar data de 1718.",
+        "es-MX": "San Antonio de Béxar data de 1718."
+      },
+      "groups": [
+        {
+          "id": "records",
+          "label": {
+            "en": "Records",
+            "es-ES": "Registros",
+            "es-MX": "Registros"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Flores of San Antonio",
+                "es-ES": "Flores de San Antonio",
+                "es-MX": "Flores de San Antonio"
+              },
+              "href": {
+                "en": "/artifacts.html#flores-sa",
+                "es-ES": "/artifacts.html#flores-sa",
+                "es-MX": "/artifacts.html#flores-sa"
+              },
+              "blurb": {
+                "en": "In the Fourth Chronicle, Gaspar is the political voice of the Bexareños in Mexican Texas.",
+                "es-ES": "En la Cuarta Crónica, Gaspar es la voz política de los bexareños en el Tejas mexicano.",
+                "es-MX": "En la Cuarta Crónica, Gaspar es la voz política de los bexareños en el Tejas mexicano."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chronicles",
+          "label": {
+            "en": "Chronicles",
+            "es-ES": "Crónicas",
+            "es-MX": "Crónicas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Spanish Colonial Texas",
+                "es-ES": "Tejas colonial española",
+                "es-MX": "Tejas colonial española"
+              },
+              "href": {
+                "en": "/historia.html#part-iii",
+                "es-ES": "/historia.html#part-iii",
+                "es-MX": "/historia.html#part-iii"
+              },
+              "blurb": {
+                "en": "Spanish Colonial Texas. 1731–1821.",
+                "es-ES": "Tejas colonial española. 1731–1821.",
+                "es-MX": "Tejas colonial española. 1731–1821."
+              }
+            },
+            {
+              "title": {
+                "en": "Mexican Texas and the Revolution",
+                "es-ES": "El Tejas mexicano y la Revolución",
+                "es-MX": "El Tejas mexicano y la Revolución"
+              },
+              "href": {
+                "en": "/historia.html#part-iv",
+                "es-ES": "/historia.html#part-iv",
+                "es-MX": "/historia.html#part-iv"
+              },
+              "blurb": {
+                "en": "Mexican Texas and the Revolution. 1821–1836.",
+                "es-ES": "El Tejas mexicano y la Revolución. 1821–1836.",
+                "es-MX": "El Tejas mexicano y la Revolución. 1821–1836."
+              }
+            }
+          ]
+        },
+        {
+          "id": "literature",
+          "label": {
+            "en": "Literature",
+            "es-ES": "Literatura",
+            "es-MX": "Literatura"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "San Antonio, 1731",
+                "es-ES": "San Antonio, 1731",
+                "es-MX": "San Antonio, 1731"
+              },
+              "href": {
+                "en": "/san-antonio-1731.html",
+                "es-ES": "/san-antonio-1731.html",
+                "es-MX": "/san-antonio-1731.html"
+              },
+              "blurb": {
+                "en": "The Canary Islanders who founded San Fernando de Béxar, San Antonio’s first civil town, in 1731.",
+                "es-ES": "Los isleños canarios que fundaron San Fernando de Béxar, el primer pueblo civil de San Antonio, en 1731.",
+                "es-MX": "Los isleños canarios que fundaron San Fernando de Béxar, el primer pueblo civil de San Antonio, en 1731."
+              }
+            },
+            {
+              "title": {
+                "en": "The Alamo",
+                "es-ES": "El Álamo",
+                "es-MX": "El Álamo"
+              },
+              "href": {
+                "en": "/alamo.html",
+                "es-ES": "/alamo.html",
+                "es-MX": "/alamo.html"
+              },
+              "blurb": {
+                "en": "Tejano San Antonio from the Battle of Medina in 1813 to the Alamo and the Runaway Scrape of 1836.",
+                "es-ES": "El San Antonio tejano, de la batalla de Medina en 1813 al Álamo y la Huida de 1836.",
+                "es-MX": "El San Antonio tejano, de la batalla de Medina en 1813 al Álamo y la Huida de 1836."
+              }
+            },
+            {
+              "title": {
+                "en": "Texas to the Stars",
+                "es-ES": "Texas to the Stars",
+                "es-MX": "Texas to the Stars"
+              },
+              "href": {
+                "en": "/texas-to-the-stars.html",
+                "es-ES": "/texas-to-the-stars.html",
+                "es-MX": "/texas-to-the-stars.html"
+              },
+              "blurb": {
+                "en": "On the morning of the ninth of March of seventeen hundred and thirty-one the families were at the presidio of San Antonio de Béxar.",
+                "es-ES": "En la mañana del nueve de marzo de mil setecientos treinta y uno las familias estaban en el presidio de San Antonio de Béxar.",
+                "es-MX": "En la mañana del nueve de marzo de mil setecientos treinta y uno las familias estaban en el presidio de San Antonio de Béxar."
+              }
+            },
+            {
+              "title": {
+                "en": "The Harness-Maker’s Son",
+                "es-ES": "The Harness-Maker’s Son",
+                "es-MX": "The Harness-Maker’s Son"
+              },
+              "href": {
+                "en": "/the-harness-makers-son.html",
+                "es-ES": "/the-harness-makers-son.html",
+                "es-MX": "/the-harness-makers-son.html"
+              },
+              "blurb": {
+                "en": "Twenty-five years later, at the fork of two rivers in Texas, the villa of San Fernando is founded, the first regularly organized civil government in Texas.",
+                "es-ES": "Veinticinco años después, en la junta de dos ríos en Texas, se funda la villa de San Fernando, el primer gobierno civil organizado con regularidad en Texas.",
+                "es-MX": "Veinticinco años después, en la junta de dos ríos en Texas, se funda la villa de San Fernando, el primer gobierno civil organizado con regularidad en Texas."
+              }
+            },
+            {
+              "title": {
+                "en": "PASADOR",
+                "es-ES": "PASADOR",
+                "es-MX": "PASADOR"
+              },
+              "href": {
+                "en": "/pasador.html",
+                "es-ES": "/pasador.html",
+                "es-MX": "/pasador.html"
+              },
+              "blurb": {
+                "en": "Five plays, from 1731 Béxar through the Alamo and Gonzales to 1913 Juárez and El Paso.",
+                "es-ES": "Cinco obras, del Béxar de 1731, por el Álamo y Gonzales, hasta Juárez y El Paso en 1913.",
+                "es-MX": "Cinco obras, del Béxar de 1731, por el Álamo y Gonzales, hasta Juárez y El Paso en 1913."
+              }
+            }
+          ]
+        },
+        {
+          "id": "poems",
+          "label": {
+            "en": "Poems",
+            "es-ES": "Poemas",
+            "es-MX": "Poemas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Year of the Founding",
+                "es-ES": "El año de la fundación",
+                "es-MX": "El año de la fundación"
+              },
+              "href": {
+                "en": "/poems/the-year-of-the-founding.html",
+                "es-ES": "/poems/the-year-of-the-founding.html",
+                "es-MX": "/poems/the-year-of-the-founding.html"
+              },
+              "blurb": {
+                "en": "1731 · San Antonio de Béxar.",
+                "es-ES": "1731 · San Antonio de Béxar.",
+                "es-MX": "1731 · San Antonio de Béxar."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-paso",
+      "pins": [
+        6,
+        7,
+        8
+      ],
+      "label": {
+        "en": "El Paso / Juárez / Concordia",
+        "es-ES": "El Paso / Juárez / Concordia",
+        "es-MX": "El Paso / Juárez / Concordia"
+      },
+      "blurb": {
+        "en": "Carlos F. Flores crossed the International Bridge from Ciudad Juárez into El Paso in November 1913.",
+        "es-ES": "Carlos F. Flores cruzó el Puente Internacional desde Ciudad Juárez hasta El Paso en noviembre de 1913.",
+        "es-MX": "Carlos F. Flores cruzó el Puente Internacional desde Ciudad Juárez hacia El Paso en noviembre de 1913."
+      },
+      "groups": [
+        {
+          "id": "records",
+          "label": {
+            "en": "Records",
+            "es-ES": "Registros",
+            "es-MX": "Registros"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Stephenson / Azcárate of El Paso",
+                "es-ES": "Stephenson · Azcárate de El Paso",
+                "es-MX": "Stephenson · Azcárate de El Paso"
+              },
+              "href": {
+                "en": "/artifacts.html#stephenson",
+                "es-ES": "/artifacts.html#stephenson",
+                "es-MX": "/artifacts.html#stephenson"
+              },
+              "blurb": {
+                "en": "The Ysleta pueblo grant and El Rancho de Ascarete are both printed statutes.",
+                "es-ES": "La merced del pueblo de Ysleta y El Rancho de Ascarete son los dos estatutos impresos.",
+                "es-MX": "La merced del pueblo de Ysleta y El Rancho de Ascarete son los dos estatutos impresos."
+              }
+            },
+            {
+              "title": {
+                "en": "Flores of Juárez / El Paso",
+                "es-ES": "Flores de Juárez y El Paso",
+                "es-MX": "Flores de Juárez y El Paso"
+              },
+              "href": {
+                "en": "/artifacts.html#juarez",
+                "es-ES": "/artifacts.html#juarez",
+                "es-MX": "/artifacts.html#juarez"
+              },
+              "blurb": {
+                "en": "Flores of Juárez / El Paso.",
+                "es-ES": "Flores de Juárez y El Paso.",
+                "es-MX": "Flores de Juárez y El Paso."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chronicles",
+          "label": {
+            "en": "Chronicles",
+            "es-ES": "Crónicas",
+            "es-MX": "Crónicas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Border Reshaped",
+                "es-ES": "La frontera rehecha",
+                "es-MX": "La frontera rehecha"
+              },
+              "href": {
+                "en": "/historia.html#part-v",
+                "es-ES": "/historia.html#part-v",
+                "es-MX": "/historia.html#part-v"
+              },
+              "blurb": {
+                "en": "The Border Reshaped. 1836–1856.",
+                "es-ES": "La frontera rehecha. 1836–1856.",
+                "es-MX": "La frontera rehecha. 1836–1856."
+              }
+            },
+            {
+              "title": {
+                "en": "The Mine and the War",
+                "es-ES": "La mina y la guerra",
+                "es-MX": "La mina y la guerra"
+              },
+              "href": {
+                "en": "/historia.html#part-vi",
+                "es-ES": "/historia.html#part-vi",
+                "es-MX": "/historia.html#part-vi"
+              },
+              "blurb": {
+                "en": "The Mine and the War. 1856–1870.",
+                "es-ES": "La mina y la guerra. 1856–1870.",
+                "es-MX": "La mina y la guerra. 1856–1870."
+              }
+            },
+            {
+              "title": {
+                "en": "The Border Consolidates",
+                "es-ES": "La frontera se consolida",
+                "es-MX": "La frontera se consolida"
+              },
+              "href": {
+                "en": "/historia.html#part-vii",
+                "es-ES": "/historia.html#part-vii",
+                "es-MX": "/historia.html#part-vii"
+              },
+              "blurb": {
+                "en": "The Border Consolidates. 1870–1910.",
+                "es-ES": "La frontera se consolida. 1870–1910.",
+                "es-MX": "La frontera se consolida. 1870–1910."
+              }
+            },
+            {
+              "title": {
+                "en": "Revolution and Crossing",
+                "es-ES": "La Revolución y el cruce",
+                "es-MX": "La Revolución y el cruce"
+              },
+              "href": {
+                "en": "/historia.html#part-viii",
+                "es-ES": "/historia.html#part-viii",
+                "es-MX": "/historia.html#part-viii"
+              },
+              "blurb": {
+                "en": "Revolution and Crossing. 1910–1913.",
+                "es-ES": "La Revolución y el cruce. 1910–1913.",
+                "es-MX": "La Revolución y el cruce. 1910–1913."
+              }
+            },
+            {
+              "title": {
+                "en": "El Paso, Florence Street",
+                "es-ES": "El Paso, la calle Florence",
+                "es-MX": "El Paso, la calle Florence"
+              },
+              "href": {
+                "en": "/historia.html#part-ix",
+                "es-ES": "/historia.html#part-ix",
+                "es-MX": "/historia.html#part-ix"
+              },
+              "blurb": {
+                "en": "El Paso, Florence Street. 1913–1988.",
+                "es-ES": "El Paso, la calle Florence. 1913–1988.",
+                "es-MX": "El Paso, la calle Florence. 1913–1988."
+              }
+            }
+          ]
+        },
+        {
+          "id": "literature",
+          "label": {
+            "en": "Literature",
+            "es-ES": "Literatura",
+            "es-MX": "Literatura"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "El Paso and Juárez",
+                "es-ES": "El Paso and Juárez",
+                "es-MX": "El Paso and Juárez"
+              },
+              "href": {
+                "en": "/el-paso.html",
+                "es-ES": "/el-paso.html",
+                "es-MX": "/el-paso.html"
+              },
+              "blurb": {
+                "en": "Juana María Ascárate and Hugh Stephenson at Concordia Ranch, El Paso.",
+                "es-ES": "Juana María Ascárate y Hugh Stephenson en el rancho Concordia, El Paso.",
+                "es-MX": "Juana María Ascárate y Hugh Stephenson en el rancho Concordia, El Paso."
+              }
+            },
+            {
+              "title": {
+                "en": "CONCORDIA: la heredera",
+                "es-ES": "CONCORDIA: la heredera",
+                "es-MX": "CONCORDIA: la heredera"
+              },
+              "href": {
+                "en": "/concordia.html",
+                "es-ES": "/concordia.html",
+                "es-MX": "/concordia.html"
+              },
+              "blurb": {
+                "en": "Juana María Ascárate, 1828–1870. Dramatized literature, not the chronicle.",
+                "es-ES": "Juana María Ascárate, 1828–1870. Literatura dramatizada, no la crónica.",
+                "es-MX": "Juana María Ascárate, 1828–1870. Literatura dramatizada, no la crónica."
+              }
+            },
+            {
+              "title": {
+                "en": "PASADOR",
+                "es-ES": "PASADOR",
+                "es-MX": "PASADOR"
+              },
+              "href": {
+                "en": "/pasador.html",
+                "es-ES": "/pasador.html",
+                "es-MX": "/pasador.html"
+              },
+              "blurb": {
+                "en": "It opens on the night of November 15, 1913, when José Jesús Flores Stephenson presses a folded paper into his ten-year-old son Carlos’s hand and gives him one word: Sigue.",
+                "es-ES": "Se abre la noche del 15 de noviembre de 1913, cuando José Jesús Flores Stephenson pone un papel doblado en la mano de su hijo Carlos, de diez años.",
+                "es-MX": "Empieza la noche del 15 de noviembre de 1913, cuando José Jesús Flores Stephenson pone un papel doblado en la mano de su hijo Carlos, de diez años."
+              }
+            },
+            {
+              "title": {
+                "en": "LA TOMA",
+                "es-ES": "LA TOMA",
+                "es-MX": "LA TOMA"
+              },
+              "href": {
+                "en": "/la-toma.html",
+                "es-ES": "/la-toma.html",
+                "es-MX": "/la-toma.html"
+              },
+              "blurb": {
+                "en": "November 15, 1913, the night Pancho Villa took Ciudad Juárez.",
+                "es-ES": "15 de noviembre de 1913, la noche en que Pancho Villa tomó Ciudad Juárez.",
+                "es-MX": "15 de noviembre de 1913, la noche en que Pancho Villa tomó Ciudad Juárez."
+              }
+            },
+            {
+              "title": {
+                "en": "The Girl at Concordia",
+                "es-ES": "La niña de Concordia",
+                "es-MX": "La niña de Concordia"
+              },
+              "href": {
+                "en": "/stories/the-girl-at-concordia.html",
+                "es-ES": "/stories/the-girl-at-concordia.html",
+                "es-MX": "/stories/the-girl-at-concordia.html"
+              },
+              "blurb": {
+                "en": "Autumn 1848 at Concordia, near El Paso, the year the Treaty of Guadalupe Hidalgo moved the border to the river.",
+                "es-ES": "Otoño de 1848 en Concordia, cerca de El Paso, el año en que el Tratado de Guadalupe Hidalgo movió la frontera al río.",
+                "es-MX": "Otoño de 1848 en Concordia, cerca de El Paso, el año en que el Tratado de Guadalupe Hidalgo movió la frontera al río."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "austin",
+      "pins": [
+        9
+      ],
+      "label": {
+        "en": "Austin",
+        "es-ES": "Austin",
+        "es-MX": "Austin"
+      },
+      "blurb": {
+        "en": "Vicente Gabriel Flores is a Tejano writer and visual artist based in Austin, Texas.",
+        "es-ES": "Vicente Gabriel Flores es un escritor y artista visual tejano residente en Austin, Texas.",
+        "es-MX": "Vicente Gabriel Flores es un escritor y artista visual tejano que radica en Austin, Texas."
+      },
+      "groups": [
+        {
+          "id": "records",
+          "label": {
+            "en": "Records",
+            "es-ES": "Registros",
+            "es-MX": "Registros"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "Author",
+                "es-ES": "Autor",
+                "es-MX": "Autor"
+              },
+              "href": {
+                "en": "/author.html",
+                "es-ES": "/author.html",
+                "es-MX": "/author.html"
+              },
+              "blurb": {
+                "en": "Vicente Gabriel Flores is a Tejano writer and visual artist based in Austin, Texas.",
+                "es-ES": "Vicente Gabriel Flores es un escritor y artista visual tejano residente en Austin, Texas.",
+                "es-MX": "Vicente Gabriel Flores es un escritor y artista visual tejano que radica en Austin, Texas."
+              }
+            },
+            {
+              "title": {
+                "en": "La Familia",
+                "es-ES": "La Familia",
+                "es-MX": "La Familia"
+              },
+              "href": {
+                "en": "/familia.html",
+                "es-ES": "/familia.html",
+                "es-MX": "/familia.html"
+              },
+              "blurb": {
+                "en": "From a volcanic island at the edge of the Atlantic to an apartment in Austin where a grandson is writing this down.",
+                "es-ES": "De una isla volcánica al borde del Atlántico a un apartamento en Austin donde un nieto lo está escribiendo.",
+                "es-MX": "De una isla volcánica al borde del Atlántico a un apartamento en Austin donde un nieto lo está escribiendo."
+              }
+            },
+            {
+              "title": {
+                "en": "Press",
+                "es-ES": "Prensa",
+                "es-MX": "Prensa"
+              },
+              "href": {
+                "en": "/press.html",
+                "es-ES": "/es-ES/press.html",
+                "es-MX": "/es-MX/press.html"
+              },
+              "blurb": {
+                "en": "Vicente Gabriel Flores is the literary and artistic name of Gabriel Salcedo, a Tejano writer and visual artist based in Austin, Texas.",
+                "es-ES": "Vicente Gabriel Flores es el nombre literario y artístico de Gabriel Salcedo, escritor y artista visual tejano residente en Austin, Texas.",
+                "es-MX": "Vicente Gabriel Flores es el nombre literario y artístico de Gabriel Salcedo, escritor y artista visual tejano que radica en Austin, Texas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chronicles",
+          "label": {
+            "en": "Chronicles",
+            "es-ES": "Crónicas",
+            "es-MX": "Crónicas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Grandson Writes",
+                "es-ES": "El nieto escribe",
+                "es-MX": "El nieto escribe"
+              },
+              "href": {
+                "en": "/historia.html#part-x",
+                "es-ES": "/historia.html#part-x",
+                "es-MX": "/historia.html#part-x"
+              },
+              "blurb": {
+                "en": "The Grandson Writes. 1988–2026.",
+                "es-ES": "El nieto escribe. 1988–2026.",
+                "es-MX": "El nieto escribe. 1988–2026."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "pins": [
+        10,
+        11
+      ],
+      "imagination": true,
+      "note": {
+        "en": "Imagination, not the chronicle.",
+        "es-ES": "Imaginación, no la crónica.",
+        "es-MX": "Imaginación, no la crónica."
+      },
+      "label": {
+        "en": "Future · Imagination",
+        "es-ES": "Futuro · Imaginación",
+        "es-MX": "Futuro · Imaginación"
+      },
+      "blurb": {
+        "en": "The same Tejano family aboard a generation ship, braking toward the first living world.",
+        "es-ES": "La misma familia tejana a bordo de una nave generacional, frenando hacia el primer mundo vivo.",
+        "es-MX": "La misma familia tejana a bordo de una nave generacional, frenando hacia el primer mundo con vida."
+      },
+      "groups": [
+        {
+          "id": "records",
+          "label": {
+            "en": "Records",
+            "es-ES": "Registros",
+            "es-MX": "Registros"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The far future",
+                "es-ES": "El futuro lejano",
+                "es-MX": "El futuro lejano"
+              },
+              "href": {
+                "en": "/artifacts.html#far-future",
+                "es-ES": "/artifacts.html#far-future",
+                "es-MX": "/artifacts.html#far-future"
+              },
+              "blurb": {
+                "en": "Future · Imagination.",
+                "es-ES": "Futuro · Imaginación.",
+                "es-MX": "Futuro · Imaginación."
+              }
+            }
+          ]
+        },
+        {
+          "id": "literature",
+          "label": {
+            "en": "Literature",
+            "es-ES": "Literatura",
+            "es-MX": "Literatura"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "THE MANIFEST",
+                "es-ES": "THE MANIFEST",
+                "es-MX": "THE MANIFEST"
+              },
+              "href": {
+                "en": "/the-manifest.html",
+                "es-ES": "/the-manifest.html",
+                "es-MX": "/the-manifest.html"
+              },
+              "blurb": {
+                "en": "One Tejano family aboard a generation ship, braking toward the first living world.",
+                "es-ES": "Una familia tejana a bordo de una nave generacional, frenando hacia el primer mundo vivo.",
+                "es-MX": "Una familia tejana a bordo de una nave generacional, frenando hacia el primer mundo con vida."
+              }
+            }
+          ]
+        },
+        {
+          "id": "art",
+          "label": {
+            "en": "Art",
+            "es-ES": "Arte",
+            "es-MX": "Arte"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "La Villa",
+                "es-ES": "La Villa",
+                "es-MX": "La Villa"
+              },
+              "href": {
+                "en": "/art/la-villa-exterior-art.html",
+                "es-ES": "/es-ES/art/la-villa-exterior-art.html",
+                "es-MX": "/es-MX/art/la-villa-exterior-art.html"
+              },
+              "blurb": {
+                "en": "La Villa, the generation ship of The Manifest, gold pen-and-brush on black.",
+                "es-ES": "La Villa, la nave generacional de The Manifest, a pluma y pincel en oro sobre negro.",
+                "es-MX": "La Villa, la nave generacional de The Manifest, a pluma y pincel en oro sobre negro."
+              }
+            },
+            {
+              "title": {
+                "en": "Fire Below, Light Above",
+                "es-ES": "Fuego abajo, luz arriba",
+                "es-MX": "Fuego abajo, luz arriba"
+              },
+              "href": {
+                "en": "/art/fire-below-light-above.html",
+                "es-ES": "/es-ES/art/fire-below-light-above.html",
+                "es-MX": "/es-MX/art/fire-below-light-above.html"
+              },
+              "blurb": {
+                "en": "How a Mars town and a starship keep the lights on, worked in real numbers. A gold technical sheet, labelled Future · Imagination.",
+                "es-ES": "Cómo un pueblo de Marte y una nave estelar mantienen la luz encendida, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.",
+                "es-MX": "Cómo un pueblo de Marte y una nave estelar mantienen la luz encendida, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación."
+              }
+            },
+            {
+              "title": {
+                "en": "The Ground and the Climb",
+                "es-ES": "El suelo y la subida",
+                "es-MX": "El suelo y la subida"
+              },
+              "href": {
+                "en": "/art/the-ground-and-the-climb.html",
+                "es-ES": "/es-ES/art/the-ground-and-the-climb.html",
+                "es-MX": "/es-MX/art/the-ground-and-the-climb.html"
+              },
+              "blurb": {
+                "en": "How people would walk, drive, hop and climb on Mars and the Moon, worked in real numbers. A gold technical sheet, labelled Future · Imagination.",
+                "es-ES": "Cómo se caminaría, se conduciría, se saltaría y se subiría en Marte y en la Luna, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.",
+                "es-MX": "Cómo se caminaría, se conduciría, se saltaría y se subiría en Marte y en la Luna, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación."
+              }
+            },
+            {
+              "title": {
+                "en": "Bread from Light",
+                "es-ES": "Pan de la luz",
+                "es-MX": "Pan de la luz"
+              },
+              "href": {
+                "en": "/art/bread-from-light.html",
+                "es-ES": "/es-ES/art/bread-from-light.html",
+                "es-MX": "/es-MX/art/bread-from-light.html"
+              },
+              "blurb": {
+                "en": "How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.",
+                "es-ES": "Cómo un pueblo de 5.000 personas come, respira y bebe durante setenta años entre las estrellas, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.",
+                "es-MX": "Cómo un pueblo de 5.000 personas come, respira y bebe durante setenta años entre las estrellas, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación."
+              }
+            }
+          ]
+        },
+        {
+          "id": "poems",
+          "label": {
+            "en": "Poems",
+            "es-ES": "Poemas",
+            "es-MX": "Poemas"
+          },
+          "links": [
+            {
+              "title": {
+                "en": "The Far Crossing",
+                "es-ES": "La travesía lejana",
+                "es-MX": "La travesía lejana"
+              },
+              "href": {
+                "en": "/poems/the-far-crossing.html",
+                "es-ES": "/poems/the-far-crossing.html",
+                "es-MX": "/poems/the-far-crossing.html"
+              },
+              "blurb": {
+                "en": "The seventh world, under a sun that is not the Sun · long after the Settlement.",
+                "es-ES": "El séptimo mundo, bajo un sol que no es el Sol · mucho después del Asentamiento.",
+                "es-MX": "El séptimo mundo, bajo un sol que no es el Sol · mucho después del Asentamiento."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
