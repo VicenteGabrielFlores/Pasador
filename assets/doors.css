@@ -382,6 +382,14 @@ html.is-unlocked:not(.is-opening) .bypass{transition:none}
   height:100%;
   object-fit:contain;
 }
+/* A landscape work spans two columns so the full frame stays visible
+   and reads at about the height of a 4:5 tile, instead of a letterboxed strip. */
+.art-grid .art-wide{
+  grid-column:span 2;
+}
+.art-grid .art-wide .art-thumb{
+  aspect-ratio:1008 / 667;
+}
 .art-grid span{
   display:block;
   margin-top:0.45rem;
