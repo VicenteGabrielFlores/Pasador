@@ -1,6 +1,6 @@
 (function () {
   var root = document.documentElement;
-  var KEY = "doorUnlocked";
+  var KEY = "vgf_unlocked";
   var bolt = document.getElementById("bolt");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var boltMs = reduce ? 0 : 350;
@@ -14,7 +14,7 @@
 
   function persist(open) {
     try {
-      if (open) localStorage.setItem(KEY, "1");
+      if (open) localStorage.setItem(KEY, "true");
       else localStorage.removeItem(KEY);
     } catch (err) {}
   }
@@ -67,7 +67,8 @@
       if (!dragging || root.classList.contains("is-unlocked")) return;
       var dx = event.clientX - startX;
       moved = Math.max(moved, Math.abs(dx));
-      var x = Math.max(-52, Math.min(18, -52 + dx));
+      var rest = -bolt.offsetWidth / 2;
+      var x = Math.max(rest, Math.min(rest + 70, rest + dx));
       bolt.style.transform = "translate(" + x + "px, -50%)";
       if (dx > 40) {
         dragging = false;
@@ -97,40 +98,42 @@
 
   var regions = {
     record: {
-      kicker: "The double ring",
-      title: "Las Crónicas and Los Papeles",
-      copy: "Primary documentary evidence and the verified family chronicles. Past, present, and future in one ring.",
-      links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"], ["La Familia", "/familia.html"]]
+      kicker: "Las Crónicas",
+      title: "Las Crónicas and the papers",
+      copy: "The record of one family, from the harness-maker’s son in Tenerife, as the family remembers him, to the grandson writing in Austin.",
+      copyEs: "El registro de una familia, del hijo del talabartero en Tenerife, según la memoria familiar, al nieto que escribe en Austin.",
+      copyMx: "El registro de una familia, del hijo del talabartero en Tenerife, como lo recuerda la familia, al nieto que escribe en Austin.",
+      links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"]]
     },
     novels: {
-      kicker: "The lower gold-leaf spine",
+      kicker: "The novels",
       title: "The prose novels",
-      copy: "Dramatized literature. Book One is listed first.",
-      links: [["The Harness-Maker’s Son", "/the-harness-makers-son.html"], ["PASADOR", "/pasador.html"], ["CONCORDIA: la heredera", "/concordia.html"]]
+      copy: "",
+      links: [["The Harness-Maker’s Son", "/the-harness-makers-son.html"], ["PASADOR", "/pasador.html"], ["CONCORDIA", "/concordia.html"]]
     },
     plays: {
-      kicker: "The upper-left gold leaf",
-      title: "The plays",
-      copy: "The dramatic stage, including the epic play cycle.",
-      links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["From Ship to Ship", "/from-ship-to-ship.html"], ["Belmont Road", "/belmont-road.html"], ["The epic play cycle", "/pasador.html"]]
+      kicker: "The plays",
+      title: "The dramatic cycle",
+      copy: "",
+      links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["Belmont Road", "/belmont-road.html"]]
     },
     manifest: {
-      kicker: "The upper-right gold leaf",
+      kicker: "The Manifest",
       title: "The Manifest",
-      copy: "The far horizon. The family cycle six centuries forward among the stars.",
+      copy: "The same Tejano family aboard a generation ship, braking toward the first living world.",
       links: [["The Manifest", "/the-manifest.html"]]
     },
     poems: {
-      kicker: "The stream and the stars",
+      kicker: "The Air",
       title: "What’s in the Air and the poems",
-      copy: "The living current across centuries.",
+      copy: "Living poems, written while the moment is still warm.",
       links: [["What’s in the Air", "/whats-in-the-air.html"], ["The Poems", "/poems.html"]]
     },
     studio: {
-      kicker: "The signature",
-      title: "Author and studio",
-      copy: "The maker. Biography, the gallery, articles, and rights.",
-      links: [["Author", "/author.html"], ["Art", "/art.html"], ["Articles", "/articles.html"], ["Rights", "/rights.html"]]
+      kicker: "Art",
+      title: "Art and La Familia",
+      copy: "The gallery. Jinghan, the gold-leaf painting on this page.",
+      links: [["Art", "/art.html"], ["La Familia", "/familia.html"]]
     }
   };
 
@@ -146,8 +149,9 @@
   function showCard(key) {
     var data = regions[key];
     if (!card || !data) return;
-    var links = data.links.map(function (pair) {
-      return '<a href="' + pair[1] + '">' + pair[0] + "</a>";
+    var links = data.links.map(function (pair, index) {
+      var cls = index === 0 ? ' class="portal"' : "";
+      return "<a" + cls + ' href="' + pair[1] + '">' + pair[0] + "</a>";
     }).join('<span class="sep">·</span>');
     card.innerHTML = '<p class="card-kicker">' + data.kicker + '</p><p class="card-title">' + data.title + '</p><p class="card-copy">' + data.copy + '</p><p class="card-links">' + links + "</p>";
     card.classList.add("is-on");
@@ -162,6 +166,8 @@
       showCard(key);
     }
     link.addEventListener("pointerenter", light);
+    link.addEventListener("pointerleave", clearHot);
+    link.addEventListener("blur", clearHot);
     link.addEventListener("focus", light);
     link.addEventListener("click", function (event) {
       event.preventDefault();

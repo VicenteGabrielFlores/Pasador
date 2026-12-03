@@ -1,0 +1,33 @@
+.record-page{background:#070709;color:#f2ede2}
+.record-page main{max-width:52rem;margin:0 auto;padding:6.5rem 1.25rem 3rem}
+.record-page h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:clamp(2.4rem,6vw,3.8rem);line-height:1.05;margin:0 0 0.6rem}
+.record-page h2{font-family:"Cinzel",serif;font-weight:500;font-size:0.84rem;letter-spacing:0.14em;text-transform:uppercase;color:#f0d48a;margin:2rem 0 0.7rem}
+.record-page p,.record-page li{font-family:"EB Garamond",Georgia,serif;font-size:1.15rem;line-height:1.6}
+.record-page a{color:#f0d48a}
+.record-page .lede{font-size:1.3rem}
+.record-page .source{font-size:0.95rem;color:#e6d9c4}
+.record-page .future{font-family:"Cinzel",serif;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:#f0d48a}
+.record-page .portrait{width:min(280px,70vw);height:auto;display:block;margin:0 0 1.2rem}
+.record-page .kit{display:inline-block;margin:0.4rem 0 1rem;padding:0.55rem 0.9rem;border:1px solid rgba(240,212,138,0.75);min-height:2.75rem}
+.map-note{margin:0.4rem 0 1rem}
+.map-svg{width:100%;height:auto;background:#070709;border:1px solid rgba(229,193,88,0.35);display:block}
+.map-svg a:focus-visible{outline:2px solid #f2ede2;outline-offset:3px}
+.map-svg text{font-family:Georgia,serif;font-size:15px;fill:#f2ede2}
+.map-svg .future-box{fill:none;stroke:#f0d48a;stroke-dasharray:4 4}
+.timeline{list-style:decimal;padding:0 0 0 1.6rem;margin:0}
+.timeline li{border-top:1px solid rgba(229,193,88,0.28);padding:0.85rem 0}
+.timeline a{padding:0.2rem 0}
+.prints{list-style:none;padding:0;margin:0}
+.prints li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.6rem 1rem;align-items:baseline;border-top:1px solid rgba(229,193,88,0.28);padding:0.9rem 0}
+.prints a.inquire{font-family:"Cinzel",serif;font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;border:1px solid rgba(240,212,138,0.75);padding:0.45rem 0.75rem;min-height:2.75rem;text-decoration:none}
+.lang-note{margin-top:2rem}
+.record-page footer{max-width:52rem;margin:0 auto;padding:1rem 1.25rem 2.5rem;color:#e6d9c4;border-top:1px solid rgba(229,193,88,0.28)}
+.map-svg text.label{font-size:14px;font-weight:700;fill:#f0d48a}
+@media (max-width:480px){
+  .map-svg text.label{font-size:32px}
+  .map-svg circle[r="7"]{r:12px}
+  .map-svg text{font-size:28px}
+}
+@media (max-width:480px){
+  .record-page main{padding-top:11rem}
+}

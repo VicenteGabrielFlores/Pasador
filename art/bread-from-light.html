@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bread from Light — Vicente Gabriel Flores</title>
@@ -21,14 +22,14 @@
 <meta property="og:title" content="Bread from Light — Vicente Gabriel Flores">
 <meta property="og:description" content="How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.">
 <meta property="og:url" content="https://vicentegabrielflores.com/art/bread-from-light.html">
-<meta property="og:image" content="https://vicentegabrielflores.com/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg">
-<meta property="og:image:alt" content="Black-and-gold technical sheet titled “Bread from Light,” labelled Future · Imagination. Panels show: a chain of gold circles turning 2,800 kilocalories into photons, square metres and kilowatts; bars comparing the oxygen a person breathes with the oxygen their crops release; a ring diagram of the water loop with notes on nitrogen, salt and phosphorus; a table of protein from algae, crickets and fish; a curve of crop-failure risk against the number of sealed farm sectors; and a list of current NASA and European programs. Credit line in the title block: Vicente Gabriel Flores, © 2026.">
+<meta property="og:image" content="https://vicentegabrielflores.com/assets/og/bread.jpg">
+<meta property="og:image:alt" content="Bread from Light. Vicente Gabriel Flores, © 2026">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@pasadornovel">
 <meta name="twitter:title" content="Bread from Light — Vicente Gabriel Flores">
 <meta name="twitter:description" content="How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.">
-<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg">
+<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/bread.jpg">
 <meta name="twitter:image:alt" content="Black-and-gold technical sheet titled “Bread from Light,” labelled Future · Imagination. Panels show: a chain of gold circles turning 2,800 kilocalories into photons, square metres and kilowatts; bars comparing the oxygen a person breathes with the oxygen their crops release; a ring diagram of the water loop with notes on nitrogen, salt and phosphorus; a table of protein from algae, crickets and fish; a curve of crop-failure risk against the number of sealed farm sectors; and a list of current NASA and European programs. Credit line in the title block: Vicente Gabriel Flores, © 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,7 +80,7 @@
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#e0b45c;--sep:#1e1208}
+:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#f0d48a;--sep:#1e1208}
 body{background:var(--bg);color:var(--parchment);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.8}
 main{padding:6.5rem 0 3rem}
 .work-frame{margin:0 auto}
@@ -88,20 +89,22 @@ main{padding:6.5rem 0 3rem}
 .work-body{max-width:40rem;margin:1.5rem auto 0;padding:0 1.5rem;text-align:center}
 .work-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(2rem,4vw,2.8rem);line-height:1.15}
 .work-caption{font-family:'EB Garamond',Georgia,serif;font-size:1.12rem;line-height:1.6;margin-top:.8rem}
-.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:.85rem}
+.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:#f0d48a;margin-top:.85rem}
 .rights-note{font-family:'EB Garamond',Georgia,serif;font-size:1.05rem;line-height:1.45;text-transform:none;letter-spacing:.01em}
 .work-related a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
 .intro{margin-top:1rem;color:var(--parchment-dim)}
 footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:center;color:var(--parchment-dim);font-size:.95rem}
 footer a{color:inherit}
 </style>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body data-viewer-hint="Pinch or scroll to zoom. Escape closes." data-viewer-close="Close">
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -144,24 +147,42 @@ footer a{color:inherit}
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">Author</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">Author</a></li>
         <li><a href="/rights.html">Rights</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 <main>
   <article class="work" id="bread-from-light">
     <figure class="work-frame contained">
       <a class="art-zoom" href="/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="Enlarge Bread from Light">
         <img src="/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1" srcset="/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg?v=sig1 800w, /assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1 1600w" sizes="(max-width:768px) 100vw, 720px" width="1600" height="1156" alt="Black-and-gold technical sheet titled “Bread from Light,” labelled Future · Imagination. Panels show: a chain of gold circles turning 2,800 kilocalories into photons, square metres and kilowatts; bars comparing the oxygen a person breathes with the oxygen their crops release; a ring diagram of the water loop with notes on nitrogen, salt and phosphorus; a table of protein from algae, crickets and fish; a curve of crop-failure risk against the number of sealed farm sectors; and a list of current NASA and European programs. Credit line in the title block: Vicente Gabriel Flores, © 2026." decoding="async">
       </a>
-    </figure>
+    <figcaption class="under-credit">· Vicente Gabriel Flores, © 2026</figcaption>
+</figure>
     <div class="work-body">
       <h1 class="work-title">Bread from Light</h1>
       <p class="work-caption" lang="en">How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.</p>
@@ -170,12 +191,13 @@ footer a{color:inherit}
         <p class="work-meta rights-note">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
       <p class="work-related"><a href="/art.html#world-building">The Manifest · World-building</a> · <a href="/the-manifest.html">The Manifest</a> · <a href="/rights.html">Rights and licensing</a></p>
     </div>
-  </article>
+</article>
 </main>
 <footer>
   <span>© 2026 Vicente Gabriel Flores. <a href="/rights.html">Rights and licensing</a> · <a href="mailto:cronista@vicentegabrielflores.com">cronista@vicentegabrielflores.com</a></span>
 </footer>
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

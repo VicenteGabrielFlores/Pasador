@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vicente Gabriel Flores — Writer · Poet · Playwright · Visual Artist</title>
@@ -14,16 +15,16 @@
 <meta property="og:title" content="Vicente Gabriel Flores — Writer · Poet · Playwright · Visual Artist">
 <meta property="og:description" content="Vicente Gabriel Flores is a Tejano writer and visual artist based in Austin, Texas.">
 <meta property="og:url" content="https://vicentegabrielflores.com/author.html">
-<meta property="og:image" content="https://vicentegabrielflores.com/assets/author-portrait-dramatic-og.jpg">
+<meta property="og:image" content="https://vicentegabrielflores.com/assets/og/author.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Vicente Gabriel Flores, author portrait">
+<meta property="og:image:alt" content="Author. Vicente Gabriel Flores, © 2026">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@pasadornovel">
 <meta name="twitter:title" content="Vicente Gabriel Flores — Writer · Poet · Playwright · Visual Artist">
 <meta name="twitter:description" content="Vicente Gabriel Flores is a Tejano writer and visual artist based in Austin, Texas.">
-<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/author-portrait-dramatic-og.jpg">
+<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/author.jpg">
 <meta name="twitter:image:alt" content="Vicente Gabriel Flores, author portrait">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,8 +80,8 @@
   --parchment:#f2ede2;
   --parchment-dim:#e6d9c4;
   --parchment-faint:#d4c6aa;
-  --gold:#e0b45c;
-  --gold-dim:#c4963c;
+  --gold:#f0d48a;
+  --gold-dim:#f0d48a;
   --sep:#1e1208;
 }
 html{scroll-behavior:smooth}
@@ -269,13 +270,15 @@ footer{
 }
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body>
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -316,17 +319,34 @@ footer{
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">Author</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">Author</a></li>
         <li><a href="/rights.html">Rights</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 <main>
   <picture>
     <source type="image/webp" srcset="/assets/author-portrait-dramatic.webp">
@@ -361,7 +381,7 @@ footer{
   <h3>What's in the Air</h3>
   <p><a href="/whats-in-the-air.html">Archive</a> · <a href="/whats-in-the-air-2026-11-19.html">2026-11-19 — Half a League / Media legua</a> · <a href="/whats-in-the-air-2026-11-18.html">2026-11-18 — Half Past Seven / Las siete y media</a> · <a href="/whats-in-the-air-2026-11-17.html">2026-11-17 — In Full Light / A plena luz</a> · <a href="/whats-in-the-air-2026-11-16.html">2026-11-16 — The Arms / Los brazos</a> · <a href="/whats-in-the-air-2026-11-14.html">2026-11-14 — Put Me Back / Devuélveme a la piedra</a> · <a href="/whats-in-the-air-2026-11-13.html">2026-11-13 — What Comes Down / Lo que baja</a> · <a href="/whats-in-the-air-2026-11-12.html">2026-11-12 — The Hand That Doesn't Know / La mano que no sabe</a> · <a href="/whats-in-the-air-2026-11-11.html">2026-11-11 — Gold Letters / Letras de oro</a> · <a href="/whats-in-the-air-2026-11-10.html">2026-11-10 — Twenty-Nine / Veintinueve</a> · <a href="/whats-in-the-air-2026-11-09.html">2026-11-09 — The Stamp That Stayed Wet / El sello que siguió húmedo</a> · <a href="/whats-in-the-air-2026-11-08.html">2026-11-08 — What Passes Through / Lo que atraviesa</a> · <a href="/whats-in-the-air-2026-11-07.html">2026-11-07 — Open Tuning / Afinación abierta</a> · <a href="/whats-in-the-air-2026-11-06.html">2026-11-06 — The Unfinished Note / La nota inconclusa</a></p>
   <h3>The record</h3>
-  <p><a href="/historia.html">Las Crónicas</a> · <a href="/familia.html">La Familia</a> · <a href="/artifacts.html">Artifacts</a></p>
+  <p><a href="/historia.html">Las Crónicas</a> · <a href="/familia.html">La Familia</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
 </section>
 </main>
 <footer>
@@ -383,5 +403,6 @@ navToggle.addEventListener('click',()=>{
 });
 </script>
 <script src="/assets/site-nav.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

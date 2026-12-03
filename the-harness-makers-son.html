@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Harness-Maker’s Son — Book One · Vicente Gabriel Flores</title>
@@ -16,11 +17,15 @@
 <meta property="og:title" content="The Harness-Maker’s Son — Book One">
 <meta property="og:description" content="Book One, 1706–1731. A novel of the founding of San Antonio by Vicente Gabriel Flores.">
 <meta property="og:url" content="https://vicentegabrielflores.com/the-harness-makers-son.html">
-<meta property="og:image" content="https://vicentegabrielflores.com/og-image.jpg">
+<meta property="og:image" content="https://vicentegabrielflores.com/assets/og/harness.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Harness-Maker’s Son. Vicente Gabriel Flores, © 2026">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Harness-Maker’s Son — Book One">
 <meta name="twitter:description" content="Book One, 1706–1731. A novel of the founding of San Antonio by Vicente Gabriel Flores.">
-<meta name="twitter:image" content="https://vicentegabrielflores.com/og-image.jpg">
+<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/harness.jpg">
+<meta name="twitter:image:alt" content="The Harness-Maker’s Son. Vicente Gabriel Flores, © 2026">
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,13 +44,15 @@
   "description": "Book One of A King’s Promise. A novel of 1706 Garachico and the 1731 founding of the villa of San Fernando at San Antonio, told in dramatic-script form."
 }
 </script>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body>
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -86,21 +93,38 @@
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">Author</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">Author</a></li>
         <li><a href="/rights.html">Rights</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 <main>
   <p class="kicker">Dramatized literature · Book One · A King’s Promise</p>
   <h1>The Harness-Maker’s Son</h1>
-  <p class="era">1706–1731 · about 34,000 words</p>
+  <p class="era archivist-only">1706–1731 · about 34,000 words</p>
   <p class="author-byline"><a href="/author.html">Vicente Gabriel Flores</a></p>
   <p>The book underneath the others. Before the bridge at Juárez, before the porch on Florence Street, there was a harness-maker’s son on a burning island. In 1706 a mountain comes down on the harbor of Garachico. Twenty-five years later, at the fork of two rivers in Texas, the villa of San Fernando is founded, the first regularly organized civil government in Texas. San Antonio de Béxar dates from 1718.</p>
   <p>Told as a novel in dramatic-script form — scenes, voices, and choral poems — and framed by a descendant, home in 2018 on a pecan farm on the Texas–New Mexico line, who sets it all down. The Spanish is left untranslated. It does not look for a version of the founding in which the family was innocent: a family crossed the world for a life and built one, and the river it built on already carried an older name.</p>
@@ -129,5 +153,6 @@
 </main>
 <footer>© 2026 Vicente Gabriel Flores. <a href="/rights.html">Rights</a>.</footer>
 <script src="/assets/site-nav.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

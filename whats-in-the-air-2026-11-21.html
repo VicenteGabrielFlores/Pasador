@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Orchard Wall / La barda del huerto · What's in the Air, Nov 21, 2026</title>
@@ -104,8 +105,8 @@
   --parchment:#f2ede2;
   --parchment-dim:#e6d9c4;
   --parchment-faint:#d4c6aa;
-  --gold:#e0b45c;
-  --gold-dim:#c4963c;
+  --gold:#f0d48a;
+  --gold-dim:#f0d48a;
   --sep:#1e1208;
 }
 html{scroll-behavior:smooth}
@@ -386,15 +387,17 @@ footer{
 }
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body>
 <!-- Copy this file to whats-in-the-air-YYYY-MM-DD.html for the next edition. Follow WHATS-IN-THE-AIR.md. Review only: do not merge or deploy. -->
 <a class="skip-link" href="#edition">Skip to edition</a>
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -435,24 +438,41 @@ footer{
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">Author</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">Author</a></li>
         <li><a href="/rights.html">Rights</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 
 <main id="edition">
   <header id="hero">
     <p class="hero-eyebrow"><a href="/whats-in-the-air.html">What's in the Air</a> · <span lang="es">Lo que hay en el aire</span></p>
     <h1 class="hero-title">The Orchard Wall</h1>
     <p class="hero-subtitle" lang="es">La barda del huerto</p>
-    <p class="hero-meta"><time datetime="2026-11-21">Saturday · November 21, 2026</time> · America/Chicago</p>
+    <p class="hero-meta era"><time datetime="2026-11-21">Saturday · November 21, 2026</time> · America/Chicago</p>
     <p class="hero-author"><a href="/author.html">Vicente Gabriel Flores</a></p>
     <p class="x-follow"><a href="https://x.com/pasadornovel" target="_blank" rel="noopener">Follow on X / <span lang="es">Sígueme en X</span>: @pasadornovel</a></p>
     <p class="lang-jump">
@@ -460,6 +480,7 @@ footer{
       <a href="#espanol" lang="es">Español</a>
     </p>
   </header>
+<figure class="edition-art"></figure>
   <article>
     <section class="edition-section" id="english" lang="en">
       <h2 class="section-label">English</h2>
@@ -555,7 +576,7 @@ footer{
         <em>Ya estoy del otro lado.</em></p>
       </div>
     </section>
-  </article>
+</article>
   <p class="edition-byline"><a href="/author.html">Vicente Gabriel Flores</a></p>
   <figure class="edition-signature">
     <img src="/vicente-gabriel-flores-signature.png" alt="Handwritten signature of Vicente Gabriel Flores" width="900" height="506">
@@ -604,5 +625,6 @@ const obs=new IntersectionObserver((entries)=>{
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i*0.08)+'s';obs.observe(el)});
 </script>
 <script src="/assets/site-nav.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

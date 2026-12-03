@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>美術 · Vicente Gabriel Flores</title>
@@ -158,11 +159,11 @@
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#e0b45c;--sep:#1e1208}
+:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#f0d48a;--sep:#1e1208}
 body{background:var(--bg);color:var(--parchment);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.8}
 main{padding:6.5rem 0 3rem}
 .hero{max-width:40rem;margin:0 auto;padding:0 1.5rem 1.2rem}
-.hero-eyebrow{font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.hero-eyebrow{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.16em;text-transform:uppercase;color:#f0d48a}
 h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(3rem,8vw,5.4rem);line-height:.92;margin:.4rem 0}
 .intro{border-left:1px solid var(--gold);padding-left:1.1rem;margin-top:1rem}
 .work{padding:2rem 0 2.6rem;border-top:1px solid var(--sep)}
@@ -172,7 +173,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clam
 .work-body{max-width:36rem;margin:1.4rem auto 0;padding:0 1.5rem;text-align:center}
 .work-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(2rem,4vw,2.8rem)}
 .work-title a{color:inherit;text-decoration:none}
-.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:.8rem}
+.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:#f0d48a;margin-top:.8rem}
 .work-related a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
 .note{max-width:36rem;margin:0 auto;padding:1.2rem 1.5rem 2rem;color:var(--parchment-dim)}
 footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:center;color:var(--parchment-dim);font-size:.95rem}
@@ -194,13 +195,15 @@ footer a{color:inherit}
   .exhibit-grid{grid-template-columns:1fr;gap:2.4rem}
 }
 </style>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
-<body data-viewer-hint="ピンチまたはスクロールで拡大できます。Escキーで閉じます。" data-viewer-close="閉じる">
+<body data-zoom-in="拡大" data-zoom-out="縮小" data-zoom-reset="リセット" data-zoom-full="全画面" data-poem-label="詩" data-viewer-hint="ピンチまたはスクロールで拡大できます。Escキーで閉じます。" data-viewer-close="閉じる">
 <nav id="navbar" aria-label="メインメニュー">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="メニューを開く" data-label-open="メニューを開く" data-label-close="メニューを閉じる">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">文芸</button>
@@ -241,17 +244,34 @@ footer a{color:inherit}
         <li><a href="/texas-to-the-stars.html"><span lang="en">Texas to the Stars</span></a></li>
         <li><a href="/artifacts.html"><span lang="en">Artifacts</span></a></li>
         <li><a href="/familia.html"><span lang="es">La Familia</span></a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">作者</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">作者</a></li>
         <li><a href="/rights.html">権利・利用許諾</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 <main>
   <header class="hero">
     <p class="hero-eyebrow">Vicente Gabriel Flores</p>
@@ -349,38 +369,6 @@ footer a{color:inherit}
 <section class="exhibit" id="world-building" aria-labelledby="world-building-title">
   <h2 class="exhibit-title" id="world-building-title">The Manifest · World-building / Construcción del mundo</h2>
   <div class="exhibit-grid">
-    <article class="work" id="the-ground-and-the-climb">
-      <figure class="work-frame contained">
-        <a class="art-zoom" href="/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="The Ground and the Climbを拡大表示">
-          <img src="/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Black-and-gold technical sheet titled “The Ground and the Climb,” labelled Future · Imagination. Six panels: bar charts of walking speeds on Earth, Mars and the Moon; curves of braking distance; curves of hopper delta-v against range; a table turning Martian air into rocket fuel; light-delay bars from Phobos, the Moon and Mars; and a to-scale drawing of Mars with Phobos's orbit and a tether hanging from Phobos toward the surface. Credit line in the title block: Vicente Gabriel Flores, © 2026." decoding="async">
-        </a>
-      </figure>
-      <div class="work-body">
-        <h3 class="work-title"><a href="/ja/art/the-ground-and-the-climb.html">The Ground and the Climb</a></h3>
-        <p class="work-caption" lang="en">How people would walk, drive, hop and climb on Mars and the Moon, worked in real numbers. A gold technical sheet, labelled Future · Imagination.</p>
-        <p class="work-caption" lang="es">Cómo se caminaría, se conduciría, se saltaría y se subiría en Marte y en la Luna, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.</p>
-        <p class="work-meta">掲載日：<time datetime="2026-11-28">2026年11月28日</time></p>
-        <p class="work-meta">Future · Imagination · The Manifest · World-building, sheet 01</p>
-        <p class="work-meta rights-note">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
-        <p class="work-related">関連作品 · <a href="/the-manifest.html">The Manifest</a></p>
-      </div>
-    </article>
-    <article class="work" id="bread-from-light">
-      <figure class="work-frame contained">
-        <a class="art-zoom" href="/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="Bread from Lightを拡大表示">
-          <img src="/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Black-and-gold technical sheet titled “Bread from Light,” labelled Future · Imagination. Panels show: a chain of gold circles turning 2,800 kilocalories into photons, square metres and kilowatts; bars comparing the oxygen a person breathes with the oxygen their crops release; a ring diagram of the water loop with notes on nitrogen, salt and phosphorus; a table of protein from algae, crickets and fish; a curve of crop-failure risk against the number of sealed farm sectors; and a list of current NASA and European programs. Credit line in the title block: Vicente Gabriel Flores, © 2026." decoding="async">
-        </a>
-      </figure>
-      <div class="work-body">
-        <h3 class="work-title"><a href="/ja/art/bread-from-light.html">Bread from Light</a></h3>
-        <p class="work-caption" lang="en">How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.</p>
-        <p class="work-caption" lang="es">Cómo un pueblo de 5.000 personas come, respira y bebe durante setenta años entre las estrellas, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.</p>
-        <p class="work-meta">掲載日：<time datetime="2026-11-28">2026年11月28日</time></p>
-        <p class="work-meta">Future · Imagination · The Manifest · World-building, sheet 02</p>
-        <p class="work-meta rights-note">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
-        <p class="work-related">関連作品 · <a href="/the-manifest.html">The Manifest</a></p>
-      </div>
-    </article>
     <article class="work" id="fire-below-light-above">
       <figure class="work-frame contained">
         <a class="art-zoom" href="/assets/art/fire-below-light-above-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="Fire Below, Light Aboveを拡大表示">
@@ -397,6 +385,38 @@ footer a{color:inherit}
         <p class="work-related">関連作品 · <a href="/the-manifest.html">The Manifest</a></p>
       </div>
     </article>
+<article class="work" id="the-ground-and-the-climb">
+      <figure class="work-frame contained">
+        <a class="art-zoom" href="/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="The Ground and the Climbを拡大表示">
+          <img src="/assets/art/the-ground-and-the-climb-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Black-and-gold technical sheet titled “The Ground and the Climb,” labelled Future · Imagination. Six panels: bar charts of walking speeds on Earth, Mars and the Moon; curves of braking distance; curves of hopper delta-v against range; a table turning Martian air into rocket fuel; light-delay bars from Phobos, the Moon and Mars; and a to-scale drawing of Mars with Phobos's orbit and a tether hanging from Phobos toward the surface. Credit line in the title block: Vicente Gabriel Flores, © 2026." decoding="async">
+        </a>
+      </figure>
+      <div class="work-body">
+        <h3 class="work-title"><a href="/ja/art/the-ground-and-the-climb.html">The Ground and the Climb</a></h3>
+        <p class="work-caption" lang="en">How people would walk, drive, hop and climb on Mars and the Moon, worked in real numbers. A gold technical sheet, labelled Future · Imagination.</p>
+        <p class="work-caption" lang="es">Cómo se caminaría, se conduciría, se saltaría y se subiría en Marte y en la Luna, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.</p>
+        <p class="work-meta">掲載日：<time datetime="2026-11-28">2026年11月28日</time></p>
+        <p class="work-meta">Future · Imagination · The Manifest · World-building, sheet 01</p>
+        <p class="work-meta rights-note">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
+        <p class="work-related">関連作品 · <a href="/the-manifest.html">The Manifest</a></p>
+      </div>
+    </article>
+<article class="work" id="bread-from-light">
+      <figure class="work-frame contained">
+        <a class="art-zoom" href="/assets/art/bread-from-light-vicente-gabriel-flores-1600.jpg?v=sig1" aria-label="Bread from Lightを拡大表示">
+          <img src="/assets/art/bread-from-light-vicente-gabriel-flores-800.jpg?v=sig1" width="800" height="578" alt="Black-and-gold technical sheet titled “Bread from Light,” labelled Future · Imagination. Panels show: a chain of gold circles turning 2,800 kilocalories into photons, square metres and kilowatts; bars comparing the oxygen a person breathes with the oxygen their crops release; a ring diagram of the water loop with notes on nitrogen, salt and phosphorus; a table of protein from algae, crickets and fish; a curve of crop-failure risk against the number of sealed farm sectors; and a list of current NASA and European programs. Credit line in the title block: Vicente Gabriel Flores, © 2026." decoding="async">
+        </a>
+      </figure>
+      <div class="work-body">
+        <h3 class="work-title"><a href="/ja/art/bread-from-light.html">Bread from Light</a></h3>
+        <p class="work-caption" lang="en">How a town of 5,000 eats, breathes and drinks for seventy years between the stars, worked in real numbers. A gold technical sheet, labelled Future · Imagination.</p>
+        <p class="work-caption" lang="es">Cómo un pueblo de 5.000 personas come, respira y bebe durante setenta años entre las estrellas, calculado con números reales. Lámina técnica en oro, con la etiqueta Futuro · Imaginación.</p>
+        <p class="work-meta">掲載日：<time datetime="2026-11-28">2026年11月28日</time></p>
+        <p class="work-meta">Future · Imagination · The Manifest · World-building, sheet 02</p>
+        <p class="work-meta rights-note">© 2026 Vicente Gabriel Flores. All rights reserved.</p>
+        <p class="work-related">関連作品 · <a href="/the-manifest.html">The Manifest</a></p>
+      </div>
+    </article>
   </div>
 </section>
   <p class="note">関連する詩は英語とスペイン語で発表しており、日本語訳はありません。<a href="/art.html">サイト内の全ページ一覧（英語）</a></p>
@@ -406,5 +426,6 @@ footer a{color:inherit}
 </footer>
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

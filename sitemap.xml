@@ -4,7 +4,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -1049,4 +1049,49 @@
   </url>
 
 
+
+<url>
+  <loc>https://vicentegabrielflores.com/map.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/es-ES/map.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/es-MX/map.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/press.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/es-ES/press.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/es-MX/press.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/prints.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/es-ES/prints.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
+
+<url>
+  <loc>https://vicentegabrielflores.com/es-MX/prints.html</loc>
+  <lastmod>2026-12-03</lastmod>
+</url>
 </urlset>

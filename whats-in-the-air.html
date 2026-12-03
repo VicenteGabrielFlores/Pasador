@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>What's in the Air / Lo que hay en el aire · Vicente Gabriel Flores</title>
@@ -15,10 +16,10 @@
 <meta property="og:title" content="What&#39;s in the Air">
 <meta property="og:description" content="What's in the Air / Lo que hay en el aire. The murmurs of now, caught as they pass and written as poems by Vicente Gabriel Flores: art, history, politics, music, a poem, and the echo.">
 <meta property="og:url" content="https://vicentegabrielflores.com/whats-in-the-air.html">
-<meta property="og:image" content="https://vicentegabrielflores.com/og-image.jpg">
+<meta property="og:image" content="https://vicentegabrielflores.com/assets/og/air.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A King's Promise — a body of work by Vicente Gabriel Flores">
+<meta property="og:image:alt" content="What’s in the Air. Vicente Gabriel Flores, © 2026">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_US">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +27,7 @@
 <meta name="twitter:creator" content="@pasadornovel">
 <meta name="twitter:title" content="What&#39;s in the Air">
 <meta name="twitter:description" content="What's in the Air / Lo que hay en el aire. The murmurs of now, caught as they pass and written as poems by Vicente Gabriel Flores: art, history, politics, music, a poem, and the echo.">
-<meta name="twitter:image" content="https://vicentegabrielflores.com/og-image.jpg">
+<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/air.jpg">
 <meta name="twitter:image:alt" content="A King's Promise — a body of work by Vicente Gabriel Flores">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -579,8 +580,8 @@
   --parchment:#f2ede2;
   --parchment-dim:#e6d9c4;
   --parchment-faint:#d4c6aa;
-  --gold:#e0b45c;
-  --gold-dim:#c4963c;
+  --gold:#f0d48a;
+  --gold-dim:#f0d48a;
   --sep:#1e1208;
 }
 html{scroll-behavior:smooth}
@@ -803,8 +804,8 @@ footer{
 #hero{position:relative}
 .wang-air{position:absolute;right:4rem;top:8.5rem;width:260px;text-align:center;opacity:0;animation:fadeUp 1.6s .6s forwards}
 .wang-air svg{width:250px;height:250px;display:block;margin:0 auto}
-.wang-air p{font-family:'Cormorant Garamond',serif;font-style:italic;margin:.2rem 0 0;font-size:1rem;color:var(--parchment-dim)}
-.wang-air p[lang=es]{color:var(--gold-dim)}
+.wang-air p{font-family:'Cormorant Garamond',serif;font-style:italic;margin:.2rem 0 0;font-size:1rem;color:#f2ede2}
+.wang-air p[lang=es]{color:#f0d48a}
 .wang-air .art-credit{font-family:Cinzel,serif;font-size:.62rem;font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-dim);margin-top:.55rem}
 .wang-air .art-credit a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(196,151,61,.35)}
 .wang-air .art-credit a:hover{border-bottom-color:var(--gold)}
@@ -915,6 +916,7 @@ footer{
 }
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body>
 <!--
@@ -925,10 +927,11 @@ footer{
 -->
 <a class="skip-link" href="#editions">Skip to editions</a>
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -969,17 +972,34 @@ footer{
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">Author</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">Author</a></li>
         <li><a href="/rights.html">Rights</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 
 <main>
   <header id="hero">
@@ -1050,6 +1070,17 @@ footer{
       <p class="x-follow"><a href="https://x.com/pasadornovel" target="_blank" rel="noopener">Follow on X / <span lang="es">Sígueme en X</span>: @pasadornovel</a></p>
     </div>
   </header>
+  <div class="air-signup">
+  <p class="air-signup-label" id="air-email-archive-label">The list</p>
+  <p lang="en">A note when a new poem is in the air.</p>
+  <p lang="es">Un aviso cuando haya un poema nuevo en el aire.</p>
+    <p class="air-signup-status" id="air-email-archive-status" role="status">The list is not open yet. Nothing typed here is sent or saved. <span lang="es">La lista aún no está abierta. Nada de lo que se escriba aquí se envía ni se guarda.</span></p>
+  <form data-air-signup aria-describedby="air-email-archive-status">
+    <label for="air-email-archive">Email <span lang="es">/ Correo</span></label>
+    <input id="air-email-archive" name="email" type="email" autocomplete="email" required disabled>
+    <button type="submit" disabled>Sign up <span lang="es">/ Suscribirse</span></button>
+  </form>
+</div>
   <section id="editions" aria-labelledby="editions-label">
     <h2 class="list-label" id="editions-label">Newest first · <span lang="es">Lo más reciente primero</span></h2>
     <article class="edition-card reveal">
@@ -1291,5 +1322,7 @@ const obs=new IntersectionObserver((entries)=>{
 document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i*0.08)+'s';obs.observe(el)});
 </script>
 <script src="/assets/site-nav.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
+<script src="/assets/air-signup.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Artifacts — Los papeles, no la novela · Vicente Gabriel Flores</title>
@@ -14,7 +15,7 @@
 <meta property="og:title" content="Artifacts — Los papeles, no la novela · Vicente Gabriel Flores">
 <meta property="og:description" content="Records behind the Flores, Travieso, Stephenson, and Azcárate history in San Antonio and El Paso: statutes, deeds, letters, and certificates, each labeled as a verified record, a catalog entry, or family narrative.">
 <meta property="og:url" content="https://vicentegabrielflores.com/artifacts.html">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@pasadornovel">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,8 +36,8 @@
   --parchment-dim:#e6d9c4;
   --parchment-faint:#d4c6aa;
   --rust:#7a3020;
-  --gold:#e0b45c;
-  --gold-dim:#c4963c;
+  --gold:#f0d48a;
+  --gold-dim:#f0d48a;
   --sep:#1e1208;
 }
 html{scroll-behavior:smooth}
@@ -337,7 +338,7 @@ html.zoom-lock{overflow:hidden}
   .zoom-bar{padding:0.4rem 0.5rem}
   dialog.zoom .zoom-tools button{flex:1 1 14%;min-width:2.75rem}
   #zoomPrev,#zoomNext,#zoomOut,#zoomIn,#zoomClose{order:1}
-  #zoomFit,#zoomWidth,#zoomActual{order:2;flex:1 1 30%}
+  #zoomFit,#zoomWidth,#zoomActual,#zoomFull{order:2;flex:1 1 30%}
   #zoomClose{flex-basis:22%}
   .tl-inner{padding:0 0.4rem;gap:0.3rem}
   .tl-label .tl-es{display:none}
@@ -1210,14 +1211,31 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
 }
 </script>
 <link rel="stylesheet" href="/assets/site-nav.css">
+<link rel="stylesheet" href="/assets/chrome.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Artifacts",
+  "url": "https://vicentegabrielflores.com/artifacts.html",
+  "author": {"@id": "https://vicentegabrielflores.com/#author"}
+}
+</script>
+<meta property="og:image" content="https://vicentegabrielflores.com/assets/og/artifacts.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Artifacts. Vicente Gabriel Flores, © 2026">
+<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/artifacts.jpg">
+<meta name="twitter:image:alt" content="Artifacts. Vicente Gabriel Flores, © 2026">
 </head>
 <body id="page">
 
 <nav id="navbar" aria-label="Primary">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -1258,17 +1276,34 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/map.html">Map</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">Author</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">Author</a></li>
         <li><a href="/rights.html">Rights</a></li>
-      </ul>
+      
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/prints.html">Prints</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a> · <a href="/map.html">Map</a> · <a href="/press.html">Press</a> · <a href="/prints.html">Prints</a></p>
+  </nav>
+</details>
+
 
 <header id="hero">
   <p class="hero-eyebrow">Records · Registros</p>
@@ -2276,7 +2311,8 @@ dialog.zoom .zoom-stage img{display:block;flex:none;margin:auto;max-width:none;m
       <button type="button" class="zoom-glyph" id="zoomNext" aria-label="Next image">›</button>
       <button type="button" class="zoom-glyph" id="zoomOut" aria-label="Zoom out">−</button>
       <button type="button" class="zoom-glyph" id="zoomIn" aria-label="Zoom in">+</button>
-      <button type="button" id="zoomFit" title="Whole image (key 0)">Fit</button>
+      <button type="button" id="zoomFit" title="Whole image (key 0)">Reset</button>
+      <button type="button" id="zoomFull">Fullscreen</button>
       <button type="button" id="zoomWidth" title="Fit to width (key 2)">Width</button>
       <button type="button" id="zoomActual" title="Actual size (key 1)">100%</button>
       <button type="button" id="zoomClose" class="zoom-btn-close">Close</button>
@@ -2400,7 +2436,7 @@ navLinks.querySelectorAll('a').forEach(link => {
   var index = 0;
   var opener = null;
   var scale = 1;
-  var MIN = 0.1, MAX = 4;
+  var MIN = 0.1, MAX = 8;
 
   function natural() { return { w: img.naturalWidth || 1, h: img.naturalHeight || 1 }; }
   function apply(s, fx, fy) {
@@ -2484,6 +2520,11 @@ navLinks.querySelectorAll('a').forEach(link => {
   document.getElementById('zoomIn').addEventListener('click', function () { zoomBy(1.35); });
   document.getElementById('zoomOut').addEventListener('click', function () { zoomBy(1 / 1.35); });
   document.getElementById('zoomFit').addEventListener('click', fit);
+  var zoomFull = document.getElementById('zoomFull');
+  if (zoomFull) zoomFull.addEventListener('click', function () {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (zoom.requestFullscreen) zoom.requestFullscreen();
+  });
   document.getElementById('zoomWidth').addEventListener('click', fitWidth);
   document.getElementById('zoomActual').addEventListener('click', actual);
   btnPrev.addEventListener('click', function () { if (index > 0) show(index - 1); });
@@ -2537,5 +2578,6 @@ navLinks.querySelectorAll('a').forEach(link => {
 })();
 </script>
 <script src="/assets/site-nav.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-MX">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>La Villa — Drawing · Vicente Gabriel Flores</title>
@@ -21,14 +22,14 @@
 <meta property="og:title" content="La Villa — Drawing · Vicente Gabriel Flores">
 <meta property="og:description" content="La Villa, la nave generacional de The Manifest, a pluma y pincel en oro sobre negro, con una franja a escala junto a la fragata de 1730. El color del casco y el nombre de la estrella son decisiones de diseño, y no pertenecen al canon.">
 <meta property="og:url" content="https://vicentegabrielflores.com/es-MX/art/la-villa-exterior-art.html">
-<meta property="og:image" content="https://vicentegabrielflores.com/assets/art/la-villa-exterior-art-vicente-gabriel-flores-1600.jpg">
-<meta property="og:image:alt" content="Dibujo a pluma y pincel en oro sobre negro de La Villa, la nave generacional de The Manifest: un enorme pueblo en forma de tambor para cinco mil personas, frenando hacia una brillante estrella doble, con sus cables tendidos hacia atrás y un resplandor en remolinos al frente, y una franja a escala que la compara con la fragata de 1730, por Vicente Gabriel Flores.">
+<meta property="og:image" content="https://vicentegabrielflores.com/assets/og/villa.jpg">
+<meta property="og:image:alt" content="La Villa. Vicente Gabriel Flores, © 2026">
 <meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@pasadornovel">
 <meta name="twitter:title" content="La Villa — Drawing · Vicente Gabriel Flores">
 <meta name="twitter:description" content="La Villa, la nave generacional de The Manifest, a pluma y pincel en oro sobre negro, con una franja a escala junto a la fragata de 1730. El color del casco y el nombre de la estrella son decisiones de diseño, y no pertenecen al canon.">
-<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/art/la-villa-exterior-art-vicente-gabriel-flores-1600.jpg">
+<meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/villa.jpg">
 <meta name="twitter:image:alt" content="Dibujo a pluma y pincel en oro sobre negro de La Villa, la nave generacional de The Manifest: un enorme pueblo en forma de tambor para cinco mil personas, frenando hacia una brillante estrella doble, con sus cables tendidos hacia atrás y un resplandor en remolinos al frente, y una franja a escala que la compara con la fragata de 1730, por Vicente Gabriel Flores.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,7 +80,7 @@
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#e0b45c;--sep:#1e1208}
+:root{--bg:#080604;--parchment:#f2ede2;--parchment-dim:#e6d9c4;--gold:#f0d48a;--sep:#1e1208}
 body{background:var(--bg);color:var(--parchment);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.8}
 main{padding:6.5rem 0 3rem}
 .work-frame{margin:0 auto}
@@ -88,20 +89,22 @@ main{padding:6.5rem 0 3rem}
 .work-body{max-width:40rem;margin:1.5rem auto 0;padding:0 1.5rem;text-align:center}
 .work-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-style:italic;font-size:clamp(2rem,4vw,2.8rem);line-height:1.15}
 .work-caption{font-family:'EB Garamond',Georgia,serif;font-size:1.12rem;line-height:1.6;margin-top:.8rem}
-.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:.85rem}
+.work-meta,.work-related{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:#f0d48a;margin-top:.85rem}
 .rights-note{font-family:'EB Garamond',Georgia,serif;font-size:1.05rem;line-height:1.45;text-transform:none;letter-spacing:.01em}
 .work-related a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
 .intro{margin-top:1rem;color:var(--parchment-dim)}
 footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:center;color:var(--parchment-dim);font-size:.95rem}
 footer a{color:inherit}
 </style>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
-<body data-viewer-hint="Pellizque o use la rueda del mouse para acercar. Presione Esc para cerrar." data-viewer-close="Cerrar">
+<body data-zoom-in="Acercar" data-zoom-out="Alejar" data-zoom-reset="Reiniciar" data-zoom-full="Pantalla completa" data-poem-label="Poema" data-viewer-hint="Pellizque o use la rueda del mouse para acercar. Presione Esc para cerrar." data-viewer-close="Cerrar">
 <nav id="navbar" aria-label="Principal">
-  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22">PASADOR</a>
+  <a href="/" class="nav-title"><img src="/assets/portrait-menu.webp" alt="" width="22" height="22"><span class="nav-brand"><span class="nav-name">Vicente Gabriel Flores</span><span class="nav-series">A King’s Promise</span></span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir el menú" data-label-open="Abrir el menú" data-label-close="Cerrar el menú">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="Vista"><button type="button" data-set-view="gallery" aria-pressed="false">Galería</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivista</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Escritos</button>
@@ -146,17 +149,34 @@ footer a{color:inherit}
         <li><a href="/texas-to-the-stars.html">Texas to the Stars</a></li>
         <li><a href="/artifacts.html">Artifacts</a></li>
         <li><a href="/familia.html">La Familia</a></li>
-      </ul>
+      
+        <li><a href="/es-MX/map.html">Mapa</a></li></ul>
     </li>
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-author">El autor</button>
       <ul class="nav-sub" id="nav-author">
         <li><a href="/author.html">El autor</a></li>
         <li><a href="/rights.html">Derechos</a></li>
-      </ul>
+      
+        <li><a href="/es-MX/press.html">Prensa</a></li>
+        <li><a href="/es-MX/prints.html">Impresiones</a></li></ul>
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Índice del lienzo</summary>
+  <nav aria-label="Índice del lienzo">
+    <h2>Obra escrita</h2>
+    <p><a href="/poems.html">Poemas</a> · <a href="/stories/index.html">Cuentos</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Arte</h2>
+    <p><a href="/es-MX/art.html">Arte</a> · <a href="/es-MX/art/jinghan.html">Jinghan</a> · <a href="/es-MX/art/lawrence.html">Lawrence</a> · <a href="/es-MX/art/leo.html">Leo</a> · <a href="/es-MX/art/ulises.html">Ulises</a> · <a href="/es-MX/art/lucio.html">Lucio</a> · <a href="/es-MX/art/abuela.html">Abuela</a> · <a href="/es-MX/art/earthline.html">EarthLine</a></p>
+    <h2>Lo que hay en el aire</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>El archivo</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Autor</a> · <a href="/rights.html">Derechos y licencias</a> · <a href="/es-MX/map.html">Mapa</a> · <a href="/es-MX/press.html">Prensa</a> · <a href="/es-MX/prints.html">Impresiones</a></p>
+  </nav>
+</details>
+
 <main>
   <article class="work" id="la-villa-exterior-art">
     <figure class="work-frame contained">
@@ -174,12 +194,13 @@ footer a{color:inherit}
       <p class="work-related"><a href="/the-manifest.html#engineering-sheets">Engineering sheets / Planos de ingeniería</a></p>
         <p class="work-related"><a href="/es-MX/art.html#two-ships">Dos naves</a> · <a href="/rights.html">Derechos y licencias</a></p>
     </div>
-  </article>
+</article>
 </main>
 <footer>
   <span>© 2026 Vicente Gabriel Flores. <a href="/rights.html">Derechos y licencias</a> · <a href="mailto:cronista@vicentegabrielflores.com">cronista@vicentegabrielflores.com</a></span>
 </footer>
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>
