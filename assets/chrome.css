@@ -52,7 +52,8 @@ html[data-view="gallery"] .tl-m > span:not([class]){
   text-align:left;
 }
 @media (max-width:480px){
-  .canvas-drawer{top:7.4rem}
+  .canvas-drawer{top:3.6rem;left:0.5rem}
+  .canvas-drawer summary{font-size:0.66rem;padding:0.3rem 0.5rem}
 }
 body a{
   color:#f0d48a;

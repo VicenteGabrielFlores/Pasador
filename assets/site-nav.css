@@ -211,7 +211,7 @@
    on a short screen so the text is not pinned underneath it. */
 @media (max-width:480px){
   #navbar{flex-wrap:wrap;row-gap:0.45rem}
-  #navbar .view-toggle{order:3;margin:0 auto}
+  #navbar .view-toggle{margin:0 0 0 auto}
 }
 
 @media (max-width:900px), (max-height:520px) and (orientation:landscape){

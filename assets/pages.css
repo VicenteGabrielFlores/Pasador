@@ -24,5 +24,10 @@
 .record-page footer{max-width:52rem;margin:0 auto;padding:1rem 1.25rem 2.5rem;color:#e6d9c4;border-top:1px solid rgba(229,193,88,0.28)}
 .map-svg text.label{font-size:14px;font-weight:700;fill:#f0d48a}
 @media (max-width:480px){
+  .map-svg text.label{font-size:32px}
+  .map-svg circle[r="7"]{r:12px}
+  .map-svg text{font-size:28px}
+}
+@media (max-width:480px){
   .record-page main{padding-top:11rem}
 }
