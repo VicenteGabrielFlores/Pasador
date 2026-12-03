@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vicente Gabriel Flores — Poems, Stories, Plays &amp; Novels</title>
@@ -9,7 +10,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://vicentegabrielflores.com/">
 <script>
-try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.classList.add("is-unlocked")}catch(e){}
+try{if(localStorage.getItem("vgf_unlocked")==="true")document.documentElement.classList.add("is-unlocked")}catch(e){}
 </script>
 <link rel="preload" as="image" href="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-1584.jpg?v=sig1">
 <link rel="stylesheet" href="/assets/author-credit.css">
@@ -352,6 +353,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/doors.css">
 <noscript><style>html{overflow:auto} .doors{display:none}</style></noscript>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body class="home">
 
@@ -360,6 +362,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -420,13 +423,27 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
     <li class="nav-group"><button type="button" class="nav-direct" id="lockBolt">Lock Bolt</button></li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a></p>
+  </nav>
+</details>
+
 
 <div class="doors" id="doors" role="region" aria-label="PASADOR">
   <div class="door door-left" id="doorLeft">
-    <div class="staple" aria-hidden="true"></div>
+    <div class="staple staple-left" aria-hidden="true"></div>
   </div>
   <div class="door door-right" id="doorRight">
-    <div class="housing" aria-hidden="true"></div>
+    <div class="staple staple-right" aria-hidden="true"></div>
       <button type="button" class="bolt" id="bolt" aria-describedby="boltHelp">
       <span class="etch">1706 · 1731 · 1836 · 1858 · 1913 · 2026 · ∞</span>
       <span id="boltHelp" class="visually-hidden">Slide the bolt right to open the doors. A tap also opens them.</span>
@@ -438,15 +455,19 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
     <p class="door-word">PASADOR</p>
     <p class="door-sub">A King’s Promise · Vicente Gabriel Flores</p>
   </div>
-  <a class="bypass" id="enterDirect" href="#start-here">Enter directly</a>
+  <a class="bypass" id="enterDirect" href="#start-here">Enter Archive Directly</a>
 </div>
 
 <main>
 <section class="stage" aria-label="Jinghan">
   <div class="jinghan-frame">
-    <img src="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-1584.jpg?v=sig1" width="1584" height="672" alt="Jinghan, gold-leaf painting by Vicente Gabriel Flores. Gold brushwork, a double ring, a flowing stream, stars, and a handwritten signature on black.">
+    <picture>
+      <source type="image/avif" srcset="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-1584.avif?v=sig1">
+      <source type="image/webp" srcset="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-800.webp?v=sig1 800w, /assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-1584.webp?v=sig1 1584w" sizes="100vw">
+      <img src="/assets/art/jinghan-gold-leaf-painting-vicente-gabriel-flores-1584.jpg?v=sig1" width="1584" height="672" alt="Jinghan, gold-leaf painting by Vicente Gabriel Flores. Gold brushwork, a double ring, a flowing stream, stars, and a handwritten signature on black.">
+    </picture>
     <svg viewBox="0 0 1584 672" role="group" aria-label="Rooms">
-      <a class="hit-link" href="/whats-in-the-air.html" data-region="air" aria-label="The Air">
+      <a class="hit-link" href="/whats-in-the-air.html" data-region="poems" aria-label="The stream and the stars. What’s in the Air and the poems.">
         <path class="hit ribbon" d="M20 530 C 180 590, 360 560, 640 490 C 920 410, 1120 340, 1560 250"/>
         <path class="hit" d="M47 461 L149 516 L276 553 L374 568 L527 554 L681 488 L618 499 L624 486 L537 531 L460 551 L365 553 L245 531 L192 522 Z"/>
         <path class="hit" d="M1457 224 L1420 227 L1336 249 L1315 215 L1234 261 L1193 317 L1118 352 L1101 371 L1248 346 L1385 280 L1453 238 Z"/>
@@ -460,19 +481,19 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
         <circle class="hit" cx="419" cy="464" r="16"/>
         <circle class="hit" cx="578" cy="476" r="12"/>
       </a>
-      <a class="hit-link" href="/historia.html" data-region="cronicas" aria-label="Las Crónicas">
+      <a class="hit-link" href="/historia.html" data-region="record" aria-label="The double ring. Las Crónicas and Artifacts.">
         <circle class="hit ring" cx="802" cy="330" r="279"/>
       </a>
-      <a class="hit-link" href="/poems.html" data-region="writing" aria-label="Writing">
+      <a class="hit-link" href="/la-toma.html" data-region="plays" aria-label="The upper-left gold. La Toma, The Modern Play, Belmont Road.">
         <path class="hit" d="M760 220 L736 214 L703 223 L602 276 L574 279 L444 272 L422 279 L410 291 L469 314 L600 323 L655 299 Z"/>
       </a>
-      <a class="hit-link" href="/art.html" data-region="art" aria-label="Art">
+      <a class="hit-link" href="/the-manifest.html" data-region="manifest" aria-label="The upper-right gold. The Manifest.">
         <path class="hit" d="M833 298 L992 331 L1072 335 L1136 316 L1233 269 L1205 261 L1040 291 L963 279 L1022 216 L1026 203 L981 210 L848 276 Z"/>
       </a>
-      <a class="hit-link" href="/poems.html" data-region="writing" aria-label="Writing">
+      <a class="hit-link" href="/the-harness-makers-son.html" data-region="novels" aria-label="The lower gold-leaf spine. The Harness-Maker’s Son, PASADOR, CONCORDIA.">
         <path class="hit" d="M1091 358 L998 380 L946 378 L734 404 L787 297 L783 272 L657 397 L464 386 L415 400 L555 444 L749 458 L983 425 L1078 380 Z"/>
       </a>
-      <a class="hit-link" href="/author.html" data-region="author" aria-label="Author">
+      <a class="hit-link" href="/art.html" data-region="studio" aria-label="The signature. Art and La Familia.">
         <ellipse class="hit" cx="1462" cy="596" rx="86" ry="44"/>
       </a>
     </svg>
@@ -524,7 +545,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
   </header>
   <article class="work">
     <h3><a href="/historia.html">Las Crónicas</a></h3>
-    <p class="era">1730–2026 · ten chronicles · 88,500 words</p>
+    <p class="era archivist-only">1730–2026 · ten chronicles · 88,500 words</p>
     <p>The historical record of one family, from the harness-maker’s son in Tenerife to the grandson writing in Austin. Citation, parish register, and family chart.</p>
     <p class="more"><a href="/historia.html">Read the chronicles</a> · <a href="/san-antonio-1731.html">San Antonio, 1731</a> · <a href="/alamo.html">The Alamo</a> · <a href="/el-paso.html">El Paso and Juárez</a> · <a href="/familia.html">La Familia</a></p>
   </article>
@@ -543,13 +564,13 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
   <div id="catalog-novels">
     <article class="work">
       <h3><a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a></h3>
-      <p class="era">Book One · 1706–1731 · about 34,000 words</p>
+      <p class="era archivist-only">Book One · 1706–1731 · about 34,000 words</p>
       <p>The book underneath the others. In 1706 a mountain comes down on the harbor of Garachico. In 1731, at the fork of two rivers in Texas, the villa of San Fernando is founded. San Antonio de Béxar dates from 1718. Told as a novel in dramatic-script form, with the Spanish left untranslated.</p>
       <p class="more"><a href="/the-harness-makers-son.html">Read Book One</a> · <a href="/historia.html">Verify the history</a></p>
     </article>
     <article class="work">
       <h3><a href="/pasador.html">PASADOR</a></h3>
-      <p class="era">1731–1836 Béxar, the Alamo, and Gonzales, through 1913 Juárez and El Paso · 57,826 words</p>
+      <p class="era archivist-only">1731–1836 Béxar, the Alamo, and Gonzales, through 1913 Juárez and El Paso · 57,826 words</p>
       <p>A Tejano family saga told as five plays in the bilingual register of the border. It opens on the night of November 15, 1913, when José Jesús Flores Stephenson presses a folded paper into his ten-year-old son Carlos’s hand and gives him one word: <em>Sigue.</em> The five plays are The Canary, The Revolution, The River, The Mine, and The Mayor.</p>
       <p class="more"><a href="/pasador.html">Read PASADOR</a> · <a href="/la-toma.html">La Toma</a> · <a href="/historia.html">Verify the history</a></p>
     </article>
@@ -564,7 +585,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
   <div id="catalog-plays">
     <article class="work">
       <h3><a href="/la-toma.html">La Toma</a></h3>
-      <p class="era">Play · 14–15 November 1913 · five acts · about 26,000 words</p>
+      <p class="era archivist-only">Play · 14–15 November 1913 · five acts · about 26,000 words</p>
       <p>One night. The night Pancho Villa took Ciudad Juárez and the alcalde walked his ten-year-old son across the International Bridge into El Paso.</p>
       <p class="more"><a href="/la-toma.html">Read La Toma</a></p>
     </article>
@@ -596,7 +617,7 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
   <div id="catalog-manifest">
     <article class="work">
       <h3><a href="/the-manifest.html">The Manifest: A Novel of A King’s Promise</a></h3>
-      <p class="era">The far horizon · about 55,000 words · manuscript complete</p>
+      <p class="era archivist-only">The far horizon · about 55,000 words · manuscript complete</p>
       <p>The same Tejano family aboard a generation ship, braking toward the first living world. Six centuries after the harness-maker’s son, Ana Curbelo Flores must testify on whether they have the right to land at all.</p>
       <p class="more"><a href="/the-manifest.html">Read the exhibit</a></p>
     </article>
@@ -755,5 +776,6 @@ try{if(localStorage.getItem("doorUnlocked")==="1")document.documentElement.class
 <footer class="footer-note">Vicente Gabriel Flores · A King’s Promise · 2026 · <a href="https://x.com/pasadornovel">@pasadornovel</a><br>© 2026 Vicente Gabriel Flores. All rights reserved.</footer>
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/doors.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

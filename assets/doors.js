@@ -1,6 +1,6 @@
 (function () {
   var root = document.documentElement;
-  var KEY = "doorUnlocked";
+  var KEY = "vgf_unlocked";
   var bolt = document.getElementById("bolt");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var boltMs = reduce ? 0 : 350;
@@ -14,7 +14,7 @@
 
   function persist(open) {
     try {
-      if (open) localStorage.setItem(KEY, "1");
+      if (open) localStorage.setItem(KEY, "true");
       else localStorage.removeItem(KEY);
     } catch (err) {}
   }
@@ -97,35 +97,41 @@
   if (lock) lock.addEventListener("click", lockDoors);
 
   var regions = {
-    writing: {
-      kicker: "Writing",
-      title: "Writing",
-      copy: "Poems, stories, plays, and novels.",
-      links: [["Poems", "/poems.html"], ["Stories", "/stories/index.html"], ["PASADOR", "/pasador.html"]]
+    record: {
+      kicker: "Las Crónicas",
+      title: "Las Crónicas and the papers",
+      copy: "The historical record of one family, from the harness-maker’s son in Tenerife to the grandson writing in Austin.",
+      links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"]]
     },
-    art: {
-      kicker: "Art",
-      title: "Art",
-      copy: "The gallery.",
-      links: [["Art", "/art.html"]]
+    novels: {
+      kicker: "The novels",
+      title: "The prose novels",
+      copy: "The book underneath the others.",
+      links: [["The Harness-Maker’s Son", "/the-harness-makers-son.html"], ["PASADOR", "/pasador.html"], ["CONCORDIA", "/concordia.html"]]
     },
-    air: {
+    plays: {
+      kicker: "The plays",
+      title: "The dramatic cycle",
+      copy: "A Tejano family saga told as five plays in the bilingual register of the border.",
+      links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["Belmont Road", "/belmont-road.html"]]
+    },
+    manifest: {
+      kicker: "The Manifest",
+      title: "The Manifest",
+      copy: "The same Tejano family aboard a generation ship, braking toward the first living world.",
+      links: [["The Manifest", "/the-manifest.html"]]
+    },
+    poems: {
       kicker: "The Air",
-      title: "The Air",
-      copy: "What’s in the Air.",
+      title: "What’s in the Air and the poems",
+      copy: "Living poems, written while the moment is still warm.",
       links: [["What’s in the Air", "/whats-in-the-air.html"], ["The Poems", "/poems.html"]]
     },
-    cronicas: {
-      kicker: "Las Crónicas",
-      title: "Las Crónicas",
-      copy: "The verified family chronicles.",
-      links: [["Las Crónicas", "/historia.html"], ["Artifacts", "/artifacts.html"], ["La Familia", "/familia.html"]]
-    },
-    author: {
-      kicker: "Author",
-      title: "Author",
-      copy: "Biography and rights.",
-      links: [["Author", "/author.html"], ["Rights", "/rights.html"]]
+    studio: {
+      kicker: "Art",
+      title: "Art and La Familia",
+      copy: "The gallery. Jinghan, the gold-leaf painting on this page.",
+      links: [["Art", "/art.html"], ["La Familia", "/familia.html"]]
     }
   };
 
@@ -141,8 +147,9 @@
   function showCard(key) {
     var data = regions[key];
     if (!card || !data) return;
-    var links = data.links.map(function (pair) {
-      return '<a href="' + pair[1] + '">' + pair[0] + "</a>";
+    var links = data.links.map(function (pair, index) {
+      var cls = index === 0 ? ' class="portal"' : "";
+      return "<a" + cls + ' href="' + pair[1] + '">' + pair[0] + "</a>";
     }).join('<span class="sep">·</span>');
     card.innerHTML = '<p class="card-kicker">' + data.kicker + '</p><p class="card-title">' + data.title + '</p><p class="card-copy">' + data.copy + '</p><p class="card-links">' + links + "</p>";
     card.classList.add("is-on");
@@ -158,7 +165,8 @@
     }
     link.addEventListener("pointerenter", light);
     link.addEventListener("focus", light);
-    link.addEventListener("click", function () {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
       light();
     });
   });

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Las Crónicas · The Chronicles of PASADOR · Vicente Gabriel Flores</title>
@@ -91,6 +92,16 @@ sup.src{font-size:.72em;line-height:0;margin-left:.12em}
 </style>
 
 <link rel="stylesheet" href="/assets/site-nav.css">
+<link rel="stylesheet" href="/assets/chrome.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ArchiveComponent",
+  "name": "Las Cr\u00f3nicas",
+  "url": "https://vicentegabrielflores.com/historia.html",
+  "creator": {"@id": "https://vicentegabrielflores.com/#author"}
+}
+</script>
 </head>
 <body>
 
@@ -99,6 +110,7 @@ sup.src{font-size:.72em;line-height:0;margin-left:.12em}
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -149,7 +161,21 @@ sup.src{font-size:.72em;line-height:0;margin-left:.12em}
       </ul>
     </li>
   </ul>
-</nav><div id="page-scroll"><section id="hero"><p class="hero-eyebrow">A Documentary Companion · Vicente Gabriel Flores</p><h1 class="hero-title">Las Crónicas<br><em>The Chronicles</em></h1><p class="hero-sub">The historical record beneath <em>PASADOR</em>, and a doorway into the wider world of <em>A King’s Promise</em> — novels, plays, poetry, and science fiction.</p><p class="hero-meta"><span>·</span> 296 years <span>·</span> ten parts <span>·</span> 88,500 words <span>·</span></p>
+</nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a></p>
+  </nav>
+</details>
+<div id="page-scroll"><section id="hero"><p class="hero-eyebrow">A Documentary Companion · Vicente Gabriel Flores</p><h1 class="hero-title">Las Crónicas<br><em>The Chronicles</em></h1><p class="hero-sub">The historical record beneath <em>PASADOR</em>, and a doorway into the wider world of <em>A King’s Promise</em> — novels, plays, poetry, and science fiction.</p><p class="hero-meta"><span>·</span> 296 years <span>·</span> ten parts <span>·</span> 88,500 words <span>·</span></p>
 </section><section class="record-meta" id="record">
   <h2>The record</h2>
   <p>First published 16 May 2026. Last updated 24 November 2026.</p>
@@ -487,5 +513,6 @@ onHash();
 </script>
 
 <script src="/assets/site-nav.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

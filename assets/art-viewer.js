@@ -107,6 +107,9 @@
       side.hidden = true;
       return;
     }
+    article.querySelectorAll(".companion-poem").forEach(function (node) {
+      poemEl.appendChild(node.cloneNode(true));
+    });
     article.querySelectorAll(".work-caption").forEach(function (node) {
       var p = document.createElement("p");
       p.lang = node.lang || "";

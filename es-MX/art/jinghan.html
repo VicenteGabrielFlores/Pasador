@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-MX">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jinghan — Pintura en hoja de oro · Vicente Gabriel Flores</title>
@@ -98,6 +99,7 @@ h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clam
 footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:center;color:var(--parchment-dim);font-size:.95rem}
 footer a{color:inherit}
 </style>
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body data-zoom-in="Acercar" data-zoom-out="Alejar" data-zoom-reset="Reiniciar" data-zoom-full="Pantalla completa" data-poem-label="Poema" data-viewer-hint="Pellizque o use la rueda del mouse para acercar. Presione Esc para cerrar." data-viewer-close="Cerrar">
 <nav id="navbar" aria-label="Principal">
@@ -105,6 +107,7 @@ footer a{color:inherit}
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir el menú" data-label-open="Abrir el menú" data-label-close="Cerrar el menú">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Galería</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivista</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Escritos</button>
@@ -160,6 +163,20 @@ footer a{color:inherit}
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Índice del lienzo</summary>
+  <nav aria-label="Índice del lienzo">
+    <h2>Escritura</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/es-MX/art.html">Art</a> · <a href="/es-MX/art/jinghan.html">Jinghan</a> · <a href="/es-MX/art/lawrence.html">Lawrence</a> · <a href="/es-MX/art/leo.html">Leo</a> · <a href="/es-MX/art/ulises.html">Ulises</a> · <a href="/es-MX/art/lucio.html">Lucio</a> · <a href="/es-MX/art/abuela.html">Abuela</a></p>
+    <h2>Lo que hay en el aire</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>El registro</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a></p>
+  </nav>
+</details>
+
 <main>
   <article class="work" id="jinghan">
     <figure class="work-frame wide">
@@ -179,12 +196,63 @@ footer a{color:inherit}
       <p class="work-related">Obra relacionada · <a href="/poems/it-feels-me.html"><span lang="en">It Feels Me</span> / <span lang="es">Me siente</span></a></p>
       <p class="work-related"><a href="/es-MX/art.html">Todo el arte</a> · <a href="/rights.html">Derechos y licencias</a></p>
     </div>
-  </article>
+  <div class="companion-poem source-poem"><p class="art-viewer-poem-label">It Feels Me / Me siente</p><div class="poem-body">
+    <p class="stanza">The river takes my ankles first.<br>
+      Then the sand goes out from under my heels,<br>
+      grain by grain, toward the sea, toward later.</p>
+    <p class="stanza">To the knees. To the waist.<br>
+      My hands go looking for the bank.<br>
+      The cold closes my throat.<br>
+      The water takes my mouth.<br>
+      I give it my mouth.<br>
+      I open my eyes in it.</p>
+    <p class="stanza">And the river takes my weight.<br>
+      All of it. The bones I was born carrying,<br>
+      the name, and every man and woman<br>
+      who stood on this bank behind me.<br>
+      It takes them, and gives back only current.</p>
+    <p class="stanza"><em>I am not water,</em> says the river.<br>
+      <em>I am the floor of the world, falling.</em><br>
+      <em>Past the edge I run faster than light can swim.</em><br>
+      <em>Nothing has ever come back up me.</em></p>
+    <p class="stanza">Two dark ones fell into each other<br>
+      before there was a fish in any sea to hear it.<br>
+      The ring of it reached this river one September before dawn,<br>
+      thinner than a proton,<br>
+      and went through my chest,<br>
+      and through every child asleep along its banks,<br>
+      and did not stop.</p>
+    <p class="stanza">The water fills my ears and he is there,<br>
+      ten years old, on the bridge,<br>
+      a folded paper in his fist he will not open,<br>
+      his father’s one word still in his ear: <em>sigue.</em><br>
+      And the same boy, old, on a porch on Florence Street,<br>
+      lifting his hand.</p>
+    <p class="stanza">I am the one who opened it.</p>
+    <p class="stanza">And my son, old, on a bank I will never stand on,<br>
+      lifting his hand.<br>
+      Beside me. In the water.</p>
+    <p class="stanza"><em>Let go,</em> says the river. <em>I have all of them.</em></p>
+    <p class="stanza">I feel the past. It feels me.<br>
+      I feel the future. It feels me.</p>
+    <p class="stanza" lang="es">Siento el pasado. Me siente.<br>
+      Siento el futuro. Me siente.<br>
+      Me siente.<br>
+      Siente.</p>
+    <p class="stanza">And the sand goes out from under my heels,<br>
+      toward the sea, toward later,<br>
+      and I let go of the bottom,<br>
+      and float.</p>
+  </div>
+</div>
+<p class="audio-slot"><audio controls preload="none"></audio></p>
+</article>
 </main>
 <footer>
   <span>© 2026 Vicente Gabriel Flores. <a href="/rights.html">Derechos y licencias</a> · <a href="mailto:cronista@vicentegabrielflores.com">cronista@vicentegabrielflores.com</a></span>
 </footer>
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script id="view-boot">try{var v=localStorage.getItem("vgf_view");var a=/\/(artifacts|historia)\.html$/.test(location.pathname);if(v!=="gallery"&&v!=="archivist")v=a?"archivist":"gallery";document.documentElement.setAttribute("data-view",v)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jinghan — Gold-Leaf Painting · Vicente Gabriel Flores</title>
@@ -131,6 +132,7 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
 
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/art-viewer.css">
+<link rel="stylesheet" href="/assets/chrome.css">
 </head>
 <body data-viewer-hint="Pinch or scroll to zoom. Escape closes." data-viewer-close="Close">
 <nav id="navbar" aria-label="Primary">
@@ -138,6 +140,7 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
   <button class="nav-toggle" id="navToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
     <span></span><span></span><span></span>
   </button>
+  <div class="view-toggle" role="group" aria-label="View"><button type="button" data-set-view="gallery" aria-pressed="false">Gallery</button><button type="button" data-set-view="archivist" aria-pressed="false">Archivist</button></div>
   <ul class="nav-links" id="navLinks">
     <li class="nav-group">
       <button type="button" class="nav-group-btn" aria-expanded="false" aria-controls="nav-writing">Writing</button>
@@ -189,6 +192,20 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
     </li>
   </ul>
 </nav>
+<details class="canvas-drawer">
+  <summary>Canvas Index</summary>
+  <nav aria-label="Canvas Index">
+    <h2>Writing</h2>
+    <p><a href="/poems.html">Poems</a> · <a href="/stories/index.html">Stories</a> · <a href="/la-toma.html">La Toma</a> · <a href="/modern-play.html">The Modern Play</a> · <a href="/belmont-road.html">Belmont Road</a> · <a href="/pasador.html">PASADOR</a> · <a href="/the-harness-makers-son.html">The Harness-Maker’s Son</a> · <a href="/concordia.html">CONCORDIA</a> · <a href="/the-manifest.html">The Manifest</a></p>
+    <h2>Art</h2>
+    <p><a href="/art.html">Art</a> · <a href="/art/jinghan.html">Jinghan</a> · <a href="/art/lawrence.html">Lawrence</a> · <a href="/art/leo.html">Leo</a> · <a href="/art/ulysses.html">Ulysses</a> · <a href="/art/lucius.html">Lucius</a> · <a href="/art/abuela.html">Abuela</a> · <a href="/art/earthline.html">EarthLine</a></p>
+    <h2>What's in the Air</h2>
+    <p><a href="/whats-in-the-air.html">What’s in the Air</a></p>
+    <h2>The record</h2>
+    <p><a href="/historia.html">Las Crónicas</a> · <a href="/artifacts.html">Artifacts</a> · <a href="/familia.html">La Familia</a> · <a href="/author.html">Author</a> · <a href="/rights.html">Rights</a></p>
+  </nav>
+</details>
+
 <article class="work" id="jinghan">
   <figure class="work-frame wide">
 
@@ -208,6 +225,56 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
     <p class="work-related">Related work · <a href="/poems/it-feels-me.html">It Feels Me / Me siente</a></p>
     <p class="work-related"><a href="/art.html#jinghan">All art</a> · <a href="/rights.html">Rights and licensing</a></p>
   </div>
+<div class="companion-poem source-poem"><p class="art-viewer-poem-label">It Feels Me / Me siente</p><div class="poem-body">
+    <p class="stanza">The river takes my ankles first.<br>
+      Then the sand goes out from under my heels,<br>
+      grain by grain, toward the sea, toward later.</p>
+    <p class="stanza">To the knees. To the waist.<br>
+      My hands go looking for the bank.<br>
+      The cold closes my throat.<br>
+      The water takes my mouth.<br>
+      I give it my mouth.<br>
+      I open my eyes in it.</p>
+    <p class="stanza">And the river takes my weight.<br>
+      All of it. The bones I was born carrying,<br>
+      the name, and every man and woman<br>
+      who stood on this bank behind me.<br>
+      It takes them, and gives back only current.</p>
+    <p class="stanza"><em>I am not water,</em> says the river.<br>
+      <em>I am the floor of the world, falling.</em><br>
+      <em>Past the edge I run faster than light can swim.</em><br>
+      <em>Nothing has ever come back up me.</em></p>
+    <p class="stanza">Two dark ones fell into each other<br>
+      before there was a fish in any sea to hear it.<br>
+      The ring of it reached this river one September before dawn,<br>
+      thinner than a proton,<br>
+      and went through my chest,<br>
+      and through every child asleep along its banks,<br>
+      and did not stop.</p>
+    <p class="stanza">The water fills my ears and he is there,<br>
+      ten years old, on the bridge,<br>
+      a folded paper in his fist he will not open,<br>
+      his father’s one word still in his ear: <em>sigue.</em><br>
+      And the same boy, old, on a porch on Florence Street,<br>
+      lifting his hand.</p>
+    <p class="stanza">I am the one who opened it.</p>
+    <p class="stanza">And my son, old, on a bank I will never stand on,<br>
+      lifting his hand.<br>
+      Beside me. In the water.</p>
+    <p class="stanza"><em>Let go,</em> says the river. <em>I have all of them.</em></p>
+    <p class="stanza">I feel the past. It feels me.<br>
+      I feel the future. It feels me.</p>
+    <p class="stanza" lang="es">Siento el pasado. Me siente.<br>
+      Siento el futuro. Me siente.<br>
+      Me siente.<br>
+      Siente.</p>
+    <p class="stanza">And the sand goes out from under my heels,<br>
+      toward the sea, toward later,<br>
+      and I let go of the bottom,<br>
+      and float.</p>
+  </div>
+</div>
+<p class="audio-slot"><audio controls preload="none"></audio></p>
 </article>
 <footer>
   <span class="footer-title">ART · VICENTE GABRIEL FLORES · 2026</span>
@@ -245,5 +312,6 @@ footer{padding:2rem 1.5rem 3rem;border-top:1px solid var(--sep);text-align:cente
 
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
+<script src="/assets/chrome.js" defer></script>
 </body>
 </html>

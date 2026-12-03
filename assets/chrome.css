@@ -1,0 +1,123 @@
+/* Gallery / Archivist and the Canvas Index. Hidden notes stay in the DOM. */
+.view-toggle{
+  display:inline-flex;
+  border:1px solid rgba(229,193,88,0.55);
+  border-radius:999px;
+  overflow:hidden;
+  flex:none;
+}
+.view-toggle button{
+  font-family:"Cinzel",serif;
+  font-size:0.72rem;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:#f2ede2;
+  background:transparent;
+  border:0;
+  padding:0.35rem 0.65rem;
+  cursor:pointer;
+  min-height:2rem;
+}
+.view-toggle button[aria-pressed="true"]{
+  background:#e5c158;
+  color:#070709;
+}
+.view-toggle button:focus-visible{outline:2px solid #f2ede2;outline-offset:2px}
+
+html[data-view="gallery"] .archivist-only,
+html[data-view="gallery"] details.method{
+  position:absolute !important;
+  width:1px !important;
+  height:1px !important;
+  padding:0 !important;
+  margin:-1px !important;
+  overflow:hidden !important;
+  clip:rect(0,0,0,0) !important;
+  white-space:nowrap !important;
+  border:0 !important;
+}
+html[data-view="gallery"] .tl-m > span:not([class]){
+  position:absolute !important;
+  width:1px !important;
+  height:1px !important;
+  overflow:hidden !important;
+  clip:rect(0,0,0,0) !important;
+}
+
+.canvas-drawer{
+  position:fixed;
+  top:4.5rem;
+  left:0.45rem;
+  z-index:450;
+  text-align:left;
+}
+body a{
+  color:#f0d48a;
+}
+.hero-title,
+.hero-eyebrow,
+.hero-subtitle,
+.hero-sub{
+  opacity:1 !important;
+  animation:none !important;
+}
+.canvas-drawer summary{
+  list-style:none;
+  cursor:pointer;
+  font-family:"Cinzel",serif;
+  font-size:0.72rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:#070709;
+  background:#e5c158;
+  padding:0.4rem 0.65rem;
+  border-radius:2px;
+}
+.canvas-drawer summary::-webkit-details-marker{display:none}
+.canvas-drawer summary:focus-visible{outline:2px solid #f2ede2;outline-offset:2px}
+.canvas-drawer nav{
+  display:none;
+  position:absolute;
+  top:calc(100% + 0.35rem);
+  left:0;
+  width:min(22rem, calc(100vw - 1rem));
+  max-height:min(70vh, 34rem);
+  overflow:auto;
+  padding:0.85rem 1rem 1rem;
+  background:#070709;
+  color:#f2ede2;
+  border:1px solid #e5c158;
+}
+.canvas-drawer[open] nav{display:block}
+.canvas-drawer a{
+  color:#f2ede2;
+  text-decoration:none;
+  border-bottom:1px solid rgba(229,193,88,0.4);
+}
+.canvas-drawer p{
+  font-family:"EB Garamond",Georgia,serif;
+  font-size:1.02rem;
+  line-height:1.55;
+  margin:0.35rem 0 0.8rem;
+}
+.canvas-drawer h2{
+  font-family:"Cinzel",serif;
+  font-size:0.78rem;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:#e5c158;
+  font-weight:500;
+  margin:0.8rem 0 0;
+}
+
+.audio-slot:not(:has(audio[src])){display:none}
+.companion-poem{
+  margin-top:0.8rem;
+  font-family:"EB Garamond",Georgia,serif;
+  font-size:1.05rem;
+  line-height:1.55;
+  text-transform:none;
+  letter-spacing:0;
+  color:#f2ede2;
+}
+.companion-poem p{margin:0 0 0.7rem}
