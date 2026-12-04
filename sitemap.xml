@@ -4,7 +4,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -82,7 +82,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/pasador.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -116,7 +116,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -178,6 +178,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/fire-below-light-above-vicente-gabriel-flores-1600.jpg</image:loc>
       <image:title>Fire Below, Light Above</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>A King’s Promise</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -358,7 +363,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/historia.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -400,7 +405,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/artifacts.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -771,13 +776,29 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/art/earthline.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
 
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
       <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine · earth version</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vicentegabrielflores.com/art/a-kings-promise.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>A King’s Promise</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -845,7 +866,12 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>La promesa de un rey</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
@@ -894,10 +920,24 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/earthline.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
       <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine · versión terrestre</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/a-kings-promise.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>La promesa de un rey</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -927,7 +967,12 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg</image:loc>
+      <image:title>La promesa de un rey</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
   </url>
 
 <url>
@@ -976,10 +1021,24 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/earthline.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg</image:loc>
       <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>EarthLine · versión terrestre</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/a-kings-promise.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>La promesa de un rey</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -1082,16 +1141,16 @@
 
 <url>
   <loc>https://vicentegabrielflores.com/prints.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-04</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-ES/prints.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-04</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-MX/prints.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-04</lastmod>
 </url>
 </urlset>
