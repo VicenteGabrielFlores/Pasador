@@ -1,0 +1,74 @@
+/* A King's Promise: rounded frame and a slow, quiet drift (CSS only).
+   The picture stays still for anyone who asks the system for reduced motion.
+   Hover, keyboard focus, or the "Pause motion" box holds the painting still
+   (WCAG 2.2.2). No sound, no script. */
+#a-kings-promise .art-zoom{
+  position:relative;
+  border-radius:16px;
+  overflow:hidden;
+  isolation:isolate;
+  -webkit-mask-image:-webkit-radial-gradient(white,black);
+  box-shadow:
+    0 0 0 1px rgba(224,180,92,0.30),
+    0 18px 46px rgba(0,0,0,0.60),
+    0 0 42px rgba(224,180,92,0.10);
+}
+#a-kings-promise .art-zoom:focus-visible{outline-offset:4px;border-radius:16px}
+#a-kings-promise .art-zoom picture{
+  display:block;
+  position:relative;
+  transform-origin:56% 62%;
+}
+/* Warm light at the candle on the tea table and under the chandelier. */
+#a-kings-promise .art-zoom picture::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 53.7% 74.6%, rgba(255,196,112,0.50) 0, rgba(255,172,84,0.16) 3.2%, rgba(255,160,70,0) 8.5%),
+    radial-gradient(ellipse 18% 16% at 47.6% 24%, rgba(255,214,150,0.20) 0, rgba(255,200,120,0) 100%);
+  mix-blend-mode:screen;
+  opacity:0;
+}
+.kp-motion-ctl{
+  display:flex;
+  justify-content:flex-end;
+  margin:0.55rem 0 0;
+  font-family:'Cinzel',serif;
+  font-size:0.58rem;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:#d4c6aa;
+}
+.kp-motion-ctl label{display:inline-flex;align-items:center;gap:0.45rem;cursor:pointer}
+.kp-motion-ctl input{accent-color:#e0b45c;width:0.85rem;height:0.85rem;margin:0}
+@media (prefers-reduced-motion:no-preference){
+  #a-kings-promise .art-zoom picture{animation:kp-drift 26s ease-in-out infinite alternate;will-change:transform}
+  #a-kings-promise .art-zoom picture::after{opacity:0.5;animation:kp-candle 7.3s ease-in-out infinite}
+  #a-kings-promise .art-zoom:hover picture,
+  #a-kings-promise .art-zoom:hover picture::after,
+  #a-kings-promise .art-zoom:focus-visible picture,
+  #a-kings-promise .art-zoom:focus-visible picture::after,
+  #a-kings-promise:has(.kp-still:checked) .art-zoom picture,
+  #a-kings-promise:has(.kp-still:checked) .art-zoom picture::after{animation-play-state:paused}
+}
+@media (prefers-reduced-motion:reduce){
+  #a-kings-promise .art-zoom picture,
+  #a-kings-promise .art-zoom picture::after{animation:none!important;transform:none!important}
+  #a-kings-promise .art-zoom picture::after{opacity:0}
+  .kp-motion-ctl{display:none}
+}
+@keyframes kp-drift{
+  from{transform:scale(1) translate3d(0,0,0)}
+  to{transform:scale(1.04) translate3d(-0.6%,-0.4%,0)}
+}
+/* Slow, irregular breathing of the light; never a flash. */
+@keyframes kp-candle{
+  0%{opacity:0.42} 17%{opacity:0.56} 29%{opacity:0.47} 46%{opacity:0.60}
+  63%{opacity:0.45} 81%{opacity:0.57} 100%{opacity:0.42}
+}
+@media print{
+  #a-kings-promise .art-zoom picture,#a-kings-promise .art-zoom picture::after{animation:none}
+  .kp-motion-ctl{display:none}
+}
