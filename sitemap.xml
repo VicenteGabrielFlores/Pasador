@@ -116,7 +116,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -183,6 +183,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>A King’s Promise</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
+      <image:title>A King’s Promise — Celestial</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -798,12 +803,17 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/art/a-kings-promise.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-1280.jpg?v=pm1</image:loc>
       <image:title>A King’s Promise</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
+      <image:title>A King’s Promise — Celestial</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -871,10 +881,15 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>La promesa de un rey</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
+      <image:title>La promesa de un rey — Celeste</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -944,10 +959,15 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/a-kings-promise.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-1280.jpg?v=pm1</image:loc>
       <image:title>La promesa de un rey</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
+      <image:title>La promesa de un rey — Celeste</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -977,10 +997,15 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>La promesa de un rey</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
+      <image:title>La promesa de un rey — Celeste</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -1050,10 +1075,15 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/a-kings-promise.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-1280.jpg?v=pm1</image:loc>
       <image:title>La promesa de un rey</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
+      <image:title>La promesa de un rey — Celeste</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
