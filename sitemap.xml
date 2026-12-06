@@ -116,7 +116,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -740,13 +740,18 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art/abuela.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
 
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
       <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>Abuela — Terrestrial (El Paso)</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -776,7 +781,7 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/art/earthline.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
 
@@ -866,7 +871,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -891,10 +896,15 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/abuela.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
       <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>Abuela — Terrestre (El Paso)</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -920,7 +930,7 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/earthline.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
       <image:title>EarthLine</image:title>
@@ -967,7 +977,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -992,10 +1002,15 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/abuela.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
       <image:title>Abuela</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:title>Abuela — Terrestre (El Paso)</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -1021,7 +1036,7 @@
   </url>
   <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/earthline.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
       <image:title>EarthLine</image:title>
