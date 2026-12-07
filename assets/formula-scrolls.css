@@ -1,0 +1,36 @@
+/* Formula Scrolls: layout for the five vertical scrolls and their poems. Colors come from each page's own tokens. */
+.fs-head{max-width:44rem;margin:0 auto;padding:0 1.5rem;text-align:center}
+.fs-kicker{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold,#f0d48a);margin:0 0 .7rem}
+.fs-howto{color:var(--parchment-dim,#e6d9c4);font-style:italic;font-size:1rem}
+.fs-spread{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:2.5rem 3.5rem;max-width:1000px;margin:2.2rem auto 0;padding:0 1.5rem;align-items:start}
+.fs-scroll.work-frame.contained{max-width:340px;padding:0;margin:0}
+.fs-scroll img{display:block;width:100%;height:auto;border:1px solid rgba(240,212,138,.16)}
+.fs-scroll .under-credit{margin-top:.6rem}
+.fs-credit{font-family:'EB Garamond',Georgia,serif;font-size:.98rem;line-height:1.5;color:var(--parchment-dim,#e6d9c4);margin:.5rem 0 0}
+.fs-credit span{font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold,#f0d48a);display:block;margin-bottom:.15rem}
+.fs-poem{max-width:36rem}
+.fs-poem .col-label{font-family:'Cinzel',serif;font-size:.66rem;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--gold,#f0d48a);margin:0 0 1.3rem}
+.fs-poem .poem-body{font-family:'EB Garamond',Georgia,serif;font-size:1.12rem;line-height:1.7;color:var(--parchment,#f2ede2)}
+.fs-poem .pl{display:block;padding-left:1.5em;text-indent:-1.5em;margin:0 0 .3em}
+.fs-poem .fs-byline{margin:1.8rem 0 0;text-align:left}
+.fs-pager{font-family:'Cinzel',serif;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold,#f0d48a);margin-top:.85rem}
+.fs-pager a{color:var(--gold,#f0d48a);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
+.fs-pager [aria-current]{color:var(--parchment,#f2ede2)}
+.fs-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2rem 1.25rem;max-width:1100px;margin:2.2rem auto 0;padding:0 1.5rem;align-items:start}
+.exhibit .fs-grid{padding:0;margin-top:1.6rem}
+.fs-card{border:0;padding:0;text-align:left}
+.fs-card-img{display:block}
+.fs-card-img img{display:block;width:100%;height:auto;border:1px solid rgba(240,212,138,.16)}
+.fs-card .work-title{font-size:1.25rem;line-height:1.2;margin:.8rem 0 0;text-align:left}
+.fs-card .work-title a{color:var(--parchment,#f2ede2);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.45)}
+.fs-card .work-caption{font-size:.98rem;line-height:1.5;margin-top:.5rem;text-align:left}
+.fs-card .work-meta{margin-top:.6rem;font-size:.72rem;line-height:1.5}
+.fs-card .rights-note{font-size:.95rem}
+.fs-all{text-align:center;margin-top:1.6rem}
+.fs-all a{color:var(--gold,#f0d48a);text-decoration:none;border-bottom:1px solid rgba(224,180,92,.35)}
+@media(max-width:980px){.fs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:768px){
+  .fs-spread{grid-template-columns:1fr;gap:2rem}
+  .fs-scroll.work-frame.contained{margin:0 auto}
+}
+@media(max-width:560px){.fs-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 1rem}}
