@@ -113,7 +113,18 @@ class AuthorPortrait(unittest.TestCase):
             "https://www.amazon.com/author/vicentegabrielflores",
         ]
         jobs = ["Writer", "Poet", "Playwright", "Visual Artist"]
-        description = "Tejano writer and visual artist based in Austin, Texas."
+        description = (
+            "Vicente Gabriel Flores (pen name of Gabriel Salcedo) is a sixth-generation Tejano writer "
+            "born in El Paso and based in Austin, and a descendant of the Flores and Stephenson families "
+            "of Ciudad Juárez and El Paso. He is a great-great-great-grandson of Hugh Stephenson and "
+            "Juana María Ascárate de Stephenson; in 1994 the El Paso County Historical Society inducted "
+            "Juana María into its Hall of Honor. His published books are LA TOMA and A King's Promise: "
+            "Book One — The Modern Play. His novels PASADOR, CONCORDIA, and The Manifest are seeking "
+            "publication, and his documentary chronicle Las Crónicas traces one Tejano family across "
+            "296 years, two oceans, and five flags. He holds a BA in Japanese and Chinese from the "
+            "University of Hawaii at Mānoa and an MBA from Rutgers, and spent over a decade in capital "
+            "markets across Japan, China, and Hong Kong before returning to Texas."
+        )
 
         def named(path):
             return [node for node in persons(path) if node.get("name") == "Vicente Gabriel Flores"]
