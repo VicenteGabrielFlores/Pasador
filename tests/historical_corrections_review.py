@@ -3,7 +3,7 @@
 
 These assertions lock the strings that were changed and the strings that
 must stay: chapel attribution, Juana's birth year, derived ages, Benancia's
-1838 birth year, children's surnames, the Hall of Honor nominator claim,
+1838 birth year, children's surnames, the Hall of Honor induction line,
 and auction-dependent dates.
 """
 
@@ -122,10 +122,23 @@ class HeldText(unittest.TestCase):
         self.assertIn("1863 — 1951", FAMILIA)
         self.assertIn("María Manuela <em>Gómez Velarde</em>", FAMILIA)
 
-    def test_nominator_and_auction_wording_unchanged(self):
-        nominator = "who nominated and successfully inscribed these ancestors into the El Paso County Historical Society"
-        self.assertIn(nominator, FAMILIA)
-        self.assertIn(nominator, (ROOT / "index.html").read_text(encoding="utf-8"))
+    def test_hall_of_honor_line_and_auction_wording(self):
+        induction = (
+            "Vicente Gabriel Flores is a great-great-great-grandson of Hugh Stephenson "
+            "and Juana María Ascárate de Stephenson. Juana María was inducted into the "
+            "El Paso County Historical Society's Hall of Honor in 1994."
+        )
+        index = (ROOT / "index.html").read_text(encoding="utf-8")
+        historia = HISTORIA
+        self.assertIn(induction, FAMILIA)
+        self.assertIn(induction.replace("'", "’"), index)
+        self.assertIn("From the family chart of Alfredo C. Flores.", FAMILIA)
+        self.assertIn("From the family chart of Alfredo C. Flores.", index)
+        self.assertNotIn("who nominated and successfully inscribed", FAMILIA)
+        self.assertNotIn("who nominated and successfully inscribed", index)
+        self.assertNotIn("who nominated and successfully inscribed", historia)
+        self.assertNotIn("The Hall of Honor nominator", historia)
+        self.assertNotIn("Las Nominaciones al Salón del Honor", historia)
         self.assertIn(
             "on a date in the late summer or early autumn the chronicler has not yet retrieved",
             HISTORIA,
