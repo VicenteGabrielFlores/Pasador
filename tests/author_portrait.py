@@ -113,18 +113,8 @@ class AuthorPortrait(unittest.TestCase):
             "https://www.amazon.com/author/vicentegabrielflores",
         ]
         jobs = ["Writer", "Poet", "Playwright", "Visual Artist"]
-        description = (
-            "Vicente Gabriel Flores (pen name of Gabriel Salcedo) is a sixth-generation Tejano writer "
-            "born in El Paso and based in Austin, and a descendant of the Flores and Stephenson families "
-            "of Ciudad Juárez and El Paso. He is a great-great-great-grandson of Hugh Stephenson and "
-            "Juana María Ascárate de Stephenson; in 1994 the El Paso County Historical Society inducted "
-            "Juana María into its Hall of Honor. His published books are LA TOMA and A King's Promise: "
-            "Book One — The Modern Play. His novels PASADOR, CONCORDIA, and The Manifest are seeking "
-            "publication, and his documentary chronicle Las Crónicas traces one Tejano family across "
-            "296 years, two oceans, and five flags. He holds a BA in Japanese and Chinese from the "
-            "University of Hawaii at Mānoa and an MBA from Rutgers, and spent over a decade in capital "
-            "markets across Japan, China, and Hong Kong before returning to Texas."
-        )
+        description = "Vicente Gabriel Flores, the pen name of Gabriel Salcedo, is a Tejano writer born in El Paso and based in Austin. His family's Texas story begins on March 9, 1731. That day his ancestors Vicente Álvarez Travieso of Tenerife and María Ana Curbelo of Lanzarote arrived with the Canary Island families who founded the Villa de San Fernando de Béxar, today's San Antonio. In El Paso, he is the great-great-great-grandson of Hugh Stephenson and Juana María Ascárate de Stephenson; in 1994 the El Paso County Historical Society inducted Juana María into its Hall of Honor. He holds a BA in Japanese and Chinese from the University of Hawaiʻi at Mānoa, studied a year at Doshisha University in Kyoto, and earned an MBA from Rutgers. He spent more than a decade in asset management and capital markets in Japan, Hong Kong, and Hawaiʻi. LA TOMA and A King's Promise: Book One — The Modern Play are published. PASADOR, CONCORDIA, and The Manifest are seeking publication. The Harness-Maker's Son is in progress. He paints the same history: A King's Promise and EarthLine are on the Art pages of his website. His documentary companion, Las Crónicas, follows one Tejano family from the 1730 crossing: 296 years, two oceans, and five flags."
+
 
         def named(path):
             return [node for node in persons(path) if node.get("name") == "Vicente Gabriel Flores"]
