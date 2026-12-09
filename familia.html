@@ -1,4 +1,3 @@
-<!-- DRAFT · familia.html (EN) · copy of the live English page (repo-ro f47c9db) with the drafted changes applied: (1) 4 x San Antonio de Bejar (accented e) -> San Antonio de Bexar (accented e); (2) Juana card rewritten from TSHA and Mayfield (Hugh built the 1854 chapel for her; no deer, no cause of death); (3) Vicente de la Trinidad card "great-grandparents" -> "grandparents"; (4) chart card "Carmen Flores". NOT live. The new descent section, JSON-LD and photo figures are NOT merged into this copy; see drafts/descent-section-en.html and drafts/familia-jsonld-en.json. -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -182,17 +181,930 @@ footer .footer-copyright a { color: inherit; text-decoration: none; border-botto
 </style>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "La Familia",
-  "url": "https://vicentegabrielflores.com/familia.html",
-  "author": {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "CollectionPage",
+   "@id": "https://vicentegabrielflores.com/familia.html#page",
+   "url": "https://vicentegabrielflores.com/familia.html",
+   "name": "La Familia — The Documentary Spine of PASADOR",
+   "inLanguage": "en",
+   "author": {
     "@id": "https://vicentegabrielflores.com/#author"
+   },
+   "isPartOf": {
+    "@id": "https://vicentegabrielflores.com/#website"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#hugh-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    }
+   ],
+   "mentions": [
+    {
+     "@id": "https://vicentegabrielflores.com/#author"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso"
+    }
+   ],
+   "citation": [
+    "https://www.tshaonline.org/handbook/entries/stephenson-hugh",
+    "https://www.tshaonline.org/handbook/entries/stephenson-juana-maria-ascarate",
+    "https://scholarworks.utep.edu/finding_aid/76/",
+    "https://nortedigital.mx/alcaldes-hicieron-historia/",
+    "https://www.tshaonline.org/handbook/entries/alvarez-travieso-vicente",
+    "https://www.tshaonline.org/handbook/entries/flores-de-abrego-jose-gaspar-maria"
+   ]
   },
-  "inLanguage": [
-    "en",
-    "es"
-  ]
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#hugh-stephenson",
+   "name": "Hugh Stephenson",
+   "birthDate": "1798-07-18",
+   "deathDate": "1870-10-11",
+   "description": "Pioneer El Paso settler and trader; founder of Concordia. Great-great-great-grandfather of Vicente Gabriel Flores.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+   },
+   "sameAs": [
+    "https://www.tshaonline.org/handbook/entries/stephenson-hugh"
+   ],
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1828-stephenson-ascarate"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate",
+   "name": "Juana María Ascárate de Stephenson",
+   "alternateName": [
+    "Juana María Ascárate",
+    "Juana María Ascárate Stephenson",
+    "Juana María Azcárate de Stephenson",
+    "Juana M. Azcárate de Stephenson",
+    "Juana Azcarate"
+   ],
+   "birthDate": "1809-02-08",
+   "deathDate": "1856-02-06",
+   "description": "Early El Paso resident and founder, with Hugh Stephenson, of Concordia Ranch; the chapel of San José de Concordia el Alto was established on their ranch in 1854. Great-great-great-grandmother of Vicente Gabriel Flores.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#hugh-stephenson"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+   },
+   "sameAs": [
+    "https://www.tshaonline.org/handbook/entries/stephenson-juana-maria-ascarate"
+   ],
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1808-ascarate-romero"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#padron-1816-paso-del-norte"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#padron-1827-paso-del-norte"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1828-stephenson-ascarate"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson",
+   "name": "Margarita Stephenson Ascárate",
+   "alternateName": "Margarita Stephenson de Flores",
+   "description": "Daughter of Hugh Stephenson and Juana María Ascárate; married José María Flores on 19 June 1858. Great-great-grandmother of Vicente Gabriel Flores.",
+   "parent": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#hugh-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    }
+   ],
+   "children": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+    }
+   ],
+   "subjectOf": [
+    {
+     "@type": "CreativeWork",
+     "name": "Guide to MS341 Stephenson-Flores Family Papers",
+     "url": "https://scholarworks.utep.edu/finding_aid/76/"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1858-flores-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#margarita-death"
+    }
+   ],
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores",
+   "name": "José María Flores",
+   "birthDate": "1832",
+   "deathDate": "1916",
+   "description": "Husband of Margarita Stephenson Ascárate (married 19 June 1858); great-great-grandfather of Vicente Gabriel Flores.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+   },
+   "subjectOf": [
+    {
+     "@type": "CreativeWork",
+     "name": "Guide to MS341 Stephenson-Flores Family Papers",
+     "url": "https://scholarworks.utep.edu/finding_aid/76/"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1858-flores-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#death-notice-jose-maria-flores-1916"
+    }
+   ],
+   "parent": {
+    "@id": "https://vicentegabrielflores.com/familia.html#nicolas-flores"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores",
+   "name": "José J. Flores",
+   "alternateName": [
+    "José Jesús Flores",
+    "José Jesús Flores Stephenson"
+   ],
+   "birthDate": "1861-12-24",
+   "deathDate": "1939-09-12",
+   "jobTitle": "Presidente municipal of Ciudad Juárez (1913)",
+   "description": "First popularly elected presidente municipal of Ciudad Juárez (1913). Great-grandfather of Vicente Gabriel Flores.",
+   "parent": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores"
+    }
+   ],
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+   },
+   "subjectOf": [
+    {
+     "@type": "CreativeWork",
+     "name": "Guide to MS341 Stephenson-Flores Family Papers",
+     "url": "https://scholarworks.utep.edu/finding_aid/76/"
+    },
+    {
+     "@type": "NewsArticle",
+     "headline": "Alcaldes que hicieron historia",
+     "url": "https://nortedigital.mx/alcaldes-hicieron-historia/",
+     "datePublished": "2015-12-28",
+     "publisher": {
+      "@type": "Organization",
+      "name": "Norte Digital"
+     }
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#obituary-jose-j-flores-1939"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#flores-samaniego-marriage"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#jose-jesus-death"
+    }
+   ],
+   "image": [
+    {
+     "@type": "ImageObject",
+     "@id": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-ciudad-juarez-portrait.jpg#image",
+     "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-ciudad-juarez-portrait.jpg",
+     "width": 1200,
+     "height": 1600,
+     "caption": "Studio portrait of José J. (José Jesús) Flores, presidente municipal of Ciudad Juárez, 1913: a man with short light hair combed back and a heavy mustache, in a high white collar, striped tie and dark pinstripe suit. Undated; identified by the author from the family collection.",
+     "creditText": "Flores family collection",
+     "copyrightNotice": "© Vicente Gabriel Flores",
+     "creator": {
+      "@type": "Organization",
+      "name": "Flores family collection"
+     },
+     "acquireLicensePage": "https://vicentegabrielflores.com/rights.html",
+     "about": {
+      "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-josefa-samaniego-wedding-el-paso.jpg#image",
+     "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-josefa-samaniego-wedding-el-paso.jpg",
+     "width": 1200,
+     "height": 1600,
+     "name": "José Jesús Flores and Josefa Samaniego, married 1888 — studio wedding portrait, El Paso",
+     "caption": "Studio wedding portrait of José Jesús Flores and Josefa Samaniego, photographed in its dark green and gilt wooden frame: the bride in a white gown, veil and floral headdress, the groom in a long dark coat and white gloves, before a painted arch and heavy curtain; the mount is marked “EL PASO, TEX.” at lower right. Undated; identification is family narrative.",
+     "description": "Studio wedding portrait of José Jesús Flores and Josefa Samaniego (married 1888), photographed in its frame. Print damage at lower left was digitally softened (tone and colour eased toward the surrounding material; nothing was redrawn). Undated; identification is family narrative.",
+     "creditText": "Flores family collection",
+     "copyrightNotice": "© Vicente Gabriel Flores",
+     "creator": {
+      "@type": "Organization",
+      "name": "Flores family collection"
+     },
+     "acquireLicensePage": "https://vicentegabrielflores.com/rights.html",
+     "about": [
+      {
+       "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+      },
+      {
+       "@id": "https://vicentegabrielflores.com/familia.html#josefa-samaniego"
+      }
+     ],
+     "isPartOf": {
+      "@id": "https://vicentegabrielflores.com/artifacts.html#jose-jesus-wedding-portrait"
+     }
+    }
+   ],
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#josefa-samaniego"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#josefa-samaniego",
+   "name": "Josefa Samaniego Siqueiros",
+   "alternateName": "Josefa Samaniego",
+   "description": "Wife of José J. Flores (married 1888); born 22 September 1863 according to the family album (not a civil record); great-grandmother of Vicente Gabriel Flores.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+   },
+   "birthDate": "1863-09-22",
+   "image": [
+    {
+     "@type": "ImageObject",
+     "@id": "https://vicentegabrielflores.com/assets/artifacts/josefa-samaniego-siqueiros-young-portrait.jpg#image",
+     "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/josefa-samaniego-siqueiros-young-portrait.jpg",
+     "width": 1626,
+     "height": 2590,
+     "name": "Josefa Samaniego Siqueiros as a young woman",
+     "caption": "Portrait of Josefa Samaniego Siqueiros as a young woman, born 22 September 1863: seated, in a long dark dress with a wide white collar and a dark bow at the neck, a pale band in her dark hair, her hands resting in her lap. Undated photograph from the family album, restored.",
+     "creditText": "Flores family collection",
+     "copyrightNotice": "© Vicente Gabriel Flores",
+     "creator": {
+      "@type": "Organization",
+      "name": "Flores family collection"
+     },
+     "acquireLicensePage": "https://vicentegabrielflores.com/rights.html",
+     "about": {
+      "@id": "https://vicentegabrielflores.com/familia.html#josefa-samaniego"
+     }
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-josefa-samaniego-wedding-el-paso.jpg#image"
+    }
+   ],
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#flores-samaniego-marriage"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores",
+   "name": "Carlos F. Flores",
+   "alternateName": "Carlos Francisco Flores",
+   "birthDate": "1903-10-10",
+   "description": "Son of José J. Flores and Josefa Samaniego Siqueiros; born 10 October 1903 (1942 draft registration; family album); grandfather of Vicente Gabriel Flores.",
+   "parent": {
+    "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#carmen-flores"
+   },
+   "image": [
+    {
+     "@type": "ImageObject",
+     "@id": "https://vicentegabrielflores.com/assets/artifacts/carlos-francisco-flores-baby-portrait-1903.jpg#image",
+     "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/carlos-francisco-flores-baby-portrait-1903.jpg",
+     "width": 1984,
+     "height": 2192,
+     "name": "Carlos Francisco Flores as a baby",
+     "caption": "Baby portrait of Carlos Francisco Flores, born 10 October 1903 in Ciudad Juárez, grandfather of the author: a baby with short dark hair, in a white dress with lace-trimmed neckline and sleeves, sitting barefoot in a woven wicker chair against a painted backdrop. Undated photograph from the family album, restored.",
+     "creditText": "Flores family collection",
+     "copyrightNotice": "© Vicente Gabriel Flores",
+     "creator": {
+      "@type": "Organization",
+      "name": "Flores family collection"
+     },
+     "acquireLicensePage": "https://vicentegabrielflores.com/rights.html",
+     "about": {
+      "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+     }
+    },
+    {
+     "@type": "ImageObject",
+     "@id": "https://vicentegabrielflores.com/assets/artifacts/carlos-francisco-flores-maria-manuela-gomez-velarde.jpg#image",
+     "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/carlos-francisco-flores-maria-manuela-gomez-velarde.jpg",
+     "width": 649,
+     "height": 1610,
+     "name": "Carlos Francisco Flores and María Manuela Gómez Velarde",
+     "caption": "An older man in a dark suit, light shirt and dark tie stands beside an older woman in a pale patterned short-sleeved dress who holds a small bouquet of red flowers, outdoors in front of foliage. Undated color photograph from the family album, restored.",
+     "creditText": "Flores family collection",
+     "copyrightNotice": "© Vicente Gabriel Flores",
+     "creator": {
+      "@type": "Organization",
+      "name": "Flores family collection"
+     },
+     "acquireLicensePage": "https://vicentegabrielflores.com/rights.html",
+     "about": [
+      {
+       "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+      },
+      {
+       "@id": "https://vicentegabrielflores.com/familia.html#maria-manuela-gomez-velarde"
+      }
+     ]
+    }
+   ],
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#maria-manuela-gomez-velarde"
+   },
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#census-1950-flores-el-paso"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#carlos-flores"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#carmen-flores",
+   "name": "Carmen Flores",
+   "description": "Mother of Vicente Gabriel Flores.",
+   "parent": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#maria-manuela-gomez-velarde"
+    }
+   ],
+   "children": {
+    "@id": "https://vicentegabrielflores.com/#author"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso",
+   "name": "Vicente Álvarez Travieso",
+   "birthDate": "1705",
+   "deathDate": "1779",
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Tenerife, Canary Islands"
+   },
+   "description": "Born on Tenerife in 1705; one of the Canary Islander founders of San Antonio de Béxar (1731). Seventh-great-grandfather of Vicente Gabriel Flores.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#maria-ana-curbelo"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#francisca-alvarez-travieso"
+   },
+   "sameAs": [
+    "https://www.tshaonline.org/handbook/entries/alvarez-travieso-vicente"
+   ],
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#roll-1730-cuautitlan"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#travieso-curbelo-marriage"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#maria-ana-curbelo",
+   "name": "María Ana Curbelo",
+   "alternateName": [
+    "Ana María Ramírez Curbelo",
+    "María Ana Perdomo y Umpienes Curbelo"
+   ],
+   "deathDate": "1785",
+   "description": "Wife of Vicente Álvarez Travieso (married at Cuautitlán, Mexico, 15 October 1730); one of the Canary Islander founders of San Antonio. Seventh-great-grandmother of Vicente Gabriel Flores.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#francisca-alvarez-travieso"
+   },
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#roll-1730-cuautitlan"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#travieso-curbelo-marriage"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#francisca-alvarez-travieso",
+   "name": "Francisca Álvarez Travieso",
+   "alternateName": "Francisca Xaviera Álvarez Travieso",
+   "deathDate": "1761",
+   "description": "Daughter of Vicente Álvarez Travieso and María Ana Curbelo; married Francisco Flores de Ábrego y Valdés in 1752.",
+   "parent": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#maria-ana-curbelo"
+    }
+   ],
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#francisco-flores-de-abrego-y-valdes"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#vicente-de-la-trinidad-flores"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#francisco-flores-de-abrego-y-valdes",
+   "name": "Francisco Flores de Ábrego y Valdés",
+   "birthDate": "1723",
+   "deathDate": "1791",
+   "description": "Husband of Francisca Álvarez Travieso.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#francisca-alvarez-travieso"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#vicente-de-la-trinidad-flores"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#vicente-de-la-trinidad-flores",
+   "name": "Vicente de la Trinidad Flores de Ábrego y Valdez",
+   "birthDate": "1757",
+   "deathDate": "1812",
+   "description": "Son of Francisca Álvarez Travieso and Francisco Flores de Ábrego y Valdés; born in San Fernando in 1757.",
+   "parent": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#francisca-alvarez-travieso"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#francisco-flores-de-abrego-y-valdes"
+    }
+   ],
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#gaspar-flores-de-abrego"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#gaspar-flores-de-abrego",
+   "name": "José Gaspar María Flores de Ábrego",
+   "alternateName": "Gaspar Flores de Ábrego",
+   "birthDate": "1781-01-05",
+   "deathDate": "1836-09-06",
+   "description": "Alcalde of San Antonio; married María Luisa Pérez on 6 December 1801. Fourth-great-grandfather of Vicente Gabriel Flores.",
+   "parent": {
+    "@id": "https://vicentegabrielflores.com/familia.html#vicente-de-la-trinidad-flores"
+   },
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#maria-luisa-perez"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#nicolas-flores"
+   },
+   "sameAs": [
+    "https://www.tshaonline.org/handbook/entries/flores-de-abrego-jose-gaspar-maria"
+   ],
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#gaspar-perez-petition"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#maria-luisa-perez",
+   "name": "María Luisa Pérez",
+   "alternateName": "María Luisa Peres",
+   "deathDate": "1813",
+   "description": "Wife of José Gaspar María Flores de Ábrego.",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#gaspar-flores-de-abrego"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#nicolas-flores"
+   },
+   "subjectOf": [
+    {
+     "@id": "https://vicentegabrielflores.com/artifacts.html#gaspar-perez-petition"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#nicolas-flores",
+   "name": "José Nicolás Flores",
+   "alternateName": "Nicolás Flores",
+   "birthDate": "1804",
+   "description": "Son of José Gaspar María Flores de Ábrego and María Luisa Pérez; father of José María Flores. Third-great-grandfather of Vicente Gabriel Flores.",
+   "parent": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#gaspar-flores-de-abrego"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#maria-luisa-perez"
+    }
+   ],
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/familia.html#maria-manuela-gomez-velarde",
+   "name": "María Manuela Gómez Velarde",
+   "spouse": {
+    "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+   },
+   "children": {
+    "@id": "https://vicentegabrielflores.com/familia.html#carmen-flores"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://vicentegabrielflores.com/#author",
+   "name": "Vicente Gabriel Flores",
+   "url": "https://vicentegabrielflores.com/author.html",
+   "parent": {
+    "@id": "https://vicentegabrielflores.com/familia.html#carmen-flores"
+   },
+   "relatedTo": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#hugh-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores"
+    }
+   ],
+   "alternateName": "Gabriel Salcedo",
+   "description": "Author; great-grandson of José J. Flores and great-great-great-grandson of Hugh Stephenson and Juana María Ascárate de Stephenson; seventh-great-grandson of Vicente Álvarez Travieso."
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#roll-1730-cuautitlan",
+   "url": "https://vicentegabrielflores.com/artifacts.html#roll-1730-cuautitlan",
+   "name": "Cuautitlán roll of the Canary Islander families, 1730 (Austin 1905, Appendix II)",
+   "genre": "Secondary source (printed translation)",
+   "dateCreated": "1730-11",
+   "creditText": "Mattie Alice Austin, Quarterly of the Texas State Historical Association 8:4 (1905)",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#maria-ana-curbelo"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1808-ascarate-romero",
+   "url": "https://vicentegabrielflores.com/artifacts.html#marriage-1808-ascarate-romero",
+   "name": "1808 marriage of Juan Bautista Ascárate and María Eugenia Romero (Magdaleno transcription)",
+   "genre": "Secondary source (transcription)",
+   "dateCreated": "1808-04-27",
+   "creditText": "Aaron Magdaleno with Sylvia Fernández-Magdaleno",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#padron-1816-paso-del-norte",
+   "url": "https://vicentegabrielflores.com/artifacts.html#padron-1816-paso-del-norte",
+   "name": "1816 padrón of Paso del Norte: the Ascárate household (Magdaleno compilation)",
+   "genre": "Secondary source (compilation)",
+   "dateCreated": "1816-06-29",
+   "creditText": "Aaron Magdaleno",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#padron-1827-paso-del-norte",
+   "url": "https://vicentegabrielflores.com/artifacts.html#padron-1827-paso-del-norte",
+   "name": "1827 padrón of Paso del Norte: the Ascárate household (Gonzalez 2014, p. 64 n. 140)",
+   "genre": "Secondary source (scholar's report)",
+   "dateCreated": "1827-05-24",
+   "creditText": "Nancy Gonzalez, UTEP dissertation, 2014",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1828-stephenson-ascarate",
+   "url": "https://vicentegabrielflores.com/artifacts.html#marriage-1828-stephenson-ascarate",
+   "name": "1828 marriage of Hugh Stephenson and Juana Ascárate (Magdaleno transcription)",
+   "genre": "Secondary source (transcription)",
+   "dateCreated": "1828",
+   "creditText": "Aaron Magdaleno with Sylvia Fernández-Magdaleno",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#hugh-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#juana-maria-ascarate"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#marriage-1858-flores-stephenson",
+   "url": "https://vicentegabrielflores.com/artifacts.html#marriage-1858-flores-stephenson",
+   "name": "1858 marriage of José María Flores and Margarita Stephenson (UTEP MS 341 and Gonzalez 2014)",
+   "genre": "Secondary source (catalog and scholar's citation)",
+   "dateCreated": "1858-06-19",
+   "creditText": "C. L. Sonnichsen Special Collections Department, The University of Texas at El Paso Library; Nancy Gonzalez (2014)",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#death-notice-jose-maria-flores-1916",
+   "url": "https://vicentegabrielflores.com/artifacts.html#death-notice-jose-maria-flores-1916",
+   "name": "Death notice of José María Flores, El Paso Morning Times, 25 September 1916",
+   "genre": "Primary source (newspaper)",
+   "dateCreated": "1916-09-25",
+   "creditText": "University of Texas at El Paso, via The Portal to Texas History, UNT Libraries",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-maria-flores"
+    }
+   ],
+   "associatedMedia": {
+    "@type": "ImageObject",
+    "@id": "https://vicentegabrielflores.com/assets/artifacts/jose-maria-flores-death-notice-1916-el-paso-morning-times.jpg#image",
+    "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/jose-maria-flores-death-notice-1916-el-paso-morning-times.jpg",
+    "name": "Death notice of José María Flores, El Paso Morning Times, 25 September 1916",
+    "caption": "The notice, cropped from the page.",
+    "description": "Newspaper notice headed “Muere un ciudadano” in a Spanish-language column of the El Paso Morning Times, 25 September 1916, announcing the death of José M. Flores, an old resident of Ciudad Juárez, cropped to this notice.",
+    "creditText": "University of Texas at El Paso, via The Portal to Texas History, UNT Libraries"
+   }
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#obituary-jose-j-flores-1939",
+   "url": "https://vicentegabrielflores.com/artifacts.html#obituary-jose-j-flores-1939",
+   "name": "Obituary of José J. Flores, El Paso Times, 13 September 1939",
+   "genre": "Primary source (newspaper, transcription only)",
+   "dateCreated": "1939-09-13",
+   "creditText": "El Paso Times; El Paso County Historical Society",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#census-1950-flores-el-paso",
+   "url": "https://vicentegabrielflores.com/artifacts.html#census-1950-flores-el-paso",
+   "name": "1950 U.S. Census, El Paso, Texas, sheet 4: Flores household",
+   "genre": "Primary source (census, transcription only)",
+   "dateCreated": "1950-04-01",
+   "creditText": "U.S. Census Bureau; National Archives and Records Administration",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#flores-samaniego-marriage",
+   "url": "https://vicentegabrielflores.com/artifacts.html#flores-samaniego-marriage",
+   "name": "1888 marriage of José J. Flores and Josefa Samaniego (Carrizal parish register)",
+   "genre": "Primary source (parish register)",
+   "dateCreated": "1888-10-03",
+   "creditText": "Parish register, San Fernando, El Carrizal; image via FamilySearch, shared by the author",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#josefa-samaniego"
+    }
+   ],
+   "associatedMedia": {
+    "@type": "ImageObject",
+    "@id": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-josefa-samaniego-marriage-1888-carrizal.jpg#image",
+    "contentUrl": "https://vicentegabrielflores.com/assets/artifacts/jose-j-flores-josefa-samaniego-marriage-1888-carrizal.jpg",
+    "name": "1888 marriage of José J. Flores and Josefa Samaniego (Carrizal parish register)",
+    "caption": "The 3 October 1888 entry, cropped to this marriage.",
+    "description": "The 3 October 1888 marriage entry of José J. Flores and Josefa Samaniego in the San Fernando register at El Carrizal, cropped to this entry.",
+    "creditText": "Parish register, San Fernando, El Carrizal; image via FamilySearch, shared by the author"
+   }
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#travieso-curbelo-marriage",
+   "url": "https://vicentegabrielflores.com/artifacts.html#travieso-curbelo-marriage",
+   "name": "1730 Cuautitlán marriage register: Vicente Álvarez Travieso and María Ana Curbelo",
+   "genre": "Primary source (parish register)",
+   "dateCreated": "1730-10-15",
+   "creditText": "Parish register, San Buenaventura, Cuautitlán",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#vicente-alvarez-travieso"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#maria-ana-curbelo"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#gaspar-perez-petition",
+   "url": "https://vicentegabrielflores.com/artifacts.html#gaspar-perez-petition",
+   "name": "1801 matrimonial petition of Gaspar Flores and María Luisa Pérez",
+   "genre": "Primary source (archival petition)",
+   "dateCreated": "1801-12-06",
+   "creditText": "San Fernando, Béxar, 1801",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#gaspar-flores-de-abrego"
+    },
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#maria-luisa-perez"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#margarita-death",
+   "url": "https://vicentegabrielflores.com/artifacts.html#margarita-death",
+   "name": "1914 Texas death certificate no. 12214: Margarita Stephenson de Flores",
+   "genre": "Primary source (death certificate)",
+   "dateCreated": "1914",
+   "creditText": "Texas Bureau of Vital Statistics, via FamilySearch",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#margarita-stephenson"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#jose-jesus-death",
+   "url": "https://vicentegabrielflores.com/artifacts.html#jose-jesus-death",
+   "name": "1939 Texas death certificate, reg. 936: José J. Flores",
+   "genre": "Primary source (death certificate)",
+   "dateCreated": "1939-09-12",
+   "creditText": "Texas Bureau of Vital Statistics",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#jose-j-flores"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://vicentegabrielflores.com/artifacts.html#carlos-flores",
+   "url": "https://vicentegabrielflores.com/artifacts.html#carlos-flores",
+   "name": "1942 draft registration card of Carlos F. Flores",
+   "genre": "Primary source (draft registration card)",
+   "dateCreated": "1942-02-16",
+   "creditText": "U.S. Selective Service System",
+   "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://vicentegabrielflores.com/artifacts.html"
+   },
+   "about": [
+    {
+     "@id": "https://vicentegabrielflores.com/familia.html#carlos-f-flores"
+    }
+   ]
+  }
+ ]
 }
 </script>
   <link rel="alternate" type="application/atom+xml" title="What's in the Air" href="https://vicentegabrielflores.com/whats-in-the-air.xml">
@@ -246,6 +1158,49 @@ sup.src a{color:var(--gold);text-decoration:none}
 <meta property="og:image:alt" content="La Familia. Vicente Gabriel Flores, © 2026">
 <meta name="twitter:image" content="https://vicentegabrielflores.com/assets/og/familia.jpg">
 <meta name="twitter:image:alt" content="La Familia. Vicente Gabriel Flores, © 2026">
+<style>
+/* Add inside the existing <style id="record-css"> on familia.html (and the es-ES / es-MX copies). Uses only the page's own variables. */
+.descent{max-width:880px;margin:0 auto;padding:0 8% 2rem}
+.descent ol{list-style:none;counter-reset:gen;border-left:1px solid var(--gold);padding-left:2rem;margin:2.5rem 0}
+.descent li{counter-increment:gen;margin:0 0 1.6rem;scroll-margin-top:5.5rem}
+.descent li::before{content:counter(gen,upper-roman);font-family:'Cormorant Garamond',serif;font-size:.72rem;letter-spacing:.32em;color:var(--gold);display:block;margin-bottom:.2rem}
+.descent .d-name{display:block;font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--cream)}
+.descent .d-name em{font-style:italic;color:var(--gold-bright)}
+.descent .d-what{display:block;margin-top:.2rem;color:var(--cream-muted);font-size:1.02rem}
+.descent .d-src{display:block;font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:.3rem}
+.descent .d-src a{color:var(--gold)}
+.descent .d-src.family{color:var(--cream-faint)}
+.descent .d-records{font-family:'EB Garamond',Georgia,serif;font-size:.92rem;letter-spacing:.01em;text-transform:none;color:var(--cream-muted)}
+.descent .d-records a{color:var(--gold)}
+
+/* Photo beside José J. Flores in the descent list. Black-and-gold: thin gold hairline, no frame art. */
+.descent .d-photo{margin:1rem 0 .4rem;max-width:420px}
+.descent .d-photo img{display:block;width:100%;height:auto;border:1px solid var(--hairline)}
+.descent .d-photo .cap{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--cream-muted);font-size:1rem;line-height:1.45;margin-top:.6rem}
+.descent .d-photo .cap strong{font-style:normal;color:var(--gold-bright);font-weight:500}
+.descent .d-photo .d-photo-credit{display:block;font-style:normal;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:.3rem}
+@media (min-width: 900px){
+  .descent li{display:flow-root}
+  .descent .d-photo{float:right;clear:right;width:260px;margin:0 0 1rem 2rem}
+}
+@media (max-width: 899px){
+  .descent li{display:flex;flex-direction:column}
+  .descent li::before{order:-1}
+  .descent .d-photo{order:5}
+}
+
+
+.descent .d-photo > a{display:block}
+.descent .d-photo .d-photo-link{display:inline-block;margin-top:.35rem;font-family:'Cormorant Garamond',serif;font-style:normal;font-size:.8rem;letter-spacing:.12em;color:var(--gold)}
+.descent .canary{margin:2.5rem 0 0;padding-left:2rem;border-left:1px solid var(--gold)}
+.descent .canary-title{font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--cream);margin:0 0 .4rem}
+.descent .canary-desc{color:var(--cream-muted);font-size:1rem;margin:0 0 1rem}
+.descent .canary ol{counter-reset:can;border-left:0;padding-left:0;margin:1rem 0 0}
+.descent .canary li{counter-increment:can}
+.descent .canary li::before{content:"C" counter(can);letter-spacing:.2em}
+.descent .canary-join{color:var(--cream-muted);font-style:italic;margin:.5rem 0 0}
+
+</style>
 </head>
 <body>
 
@@ -507,6 +1462,111 @@ sup.src a{color:var(--gold);text-decoration:none}
 <span class="divider"></span>
 
 <!-- GENERACIONES -->
+
+<section class="descent" id="descent">
+  <div class="section-header">
+    <div class="section-eyebrow">I½ · La Línea al Cronista</div>
+    <h2 class="section-title">From <em>Concordia</em> and the <em>Alcaldía</em> to the Author</h2>
+    <p class="section-desc">Vicente Gabriel Flores (Gabriel Salcedo) is a great-grandson of José J. Flores, the first popularly elected presidente municipal of Ciudad Juárez, in 1913, and a great-great-great-grandson of Hugh Stephenson and Juana María Ascárate de Stephenson. He is also a seventh-great-grandson of Vicente Álvarez Travieso of Tenerife, one of the Canary Islander founders of San Antonio in 1731 (see <a href="#canary-line">the Canary Islands line</a>, below). Each step below says where it comes from: a public record, or the family's own account.</p>
+  </div>
+  <ol>
+    <li id="hugh-stephenson">
+      <span class="d-name">Hugh <em>Stephenson</em> &amp; Juana María <em>Ascárate de Stephenson</em></span>
+      <span class="d-what">Married at El Paso del Norte in 1828. They founded Concordia, and in 1854 the chapel of San José de Concordia el Alto was established on their ranch. Among their seven children was Margarita.</span>
+      <span class="d-src">Record · Handbook of Texas: <a href="https://www.tshaonline.org/handbook/entries/stephenson-hugh">“Stephenson, Hugh”</a> · <a href="https://www.tshaonline.org/handbook/entries/stephenson-juana-maria-ascarate">“Stephenson, Juana María Ascárate”</a> · Juana María's birth, 8 February 1809: Mayfield, <em>Password</em> 40:1 (1995), and the El Paso County Historical Society</span>
+          <span class="d-src d-records">Records on file · <a href="/artifacts.html#marriage-1828-stephenson-ascarate">the 1828 marriage entry</a> (secondary) · <a href="/artifacts.html#marriage-1808-ascarate-romero">Juana’s parents’ 1808 marriage</a> (secondary) · <a href="/artifacts.html#padron-1816-paso-del-norte">the 1816 padrón</a> (secondary) · <a href="/artifacts.html#padron-1827-paso-del-norte">the 1827 padrón</a> (secondary)</span>
+    </li>
+    <li id="margarita-stephenson">
+      <span class="d-name" id="jose-maria-flores">Margarita <em>Stephenson Ascárate</em> &amp; José María <em>Flores</em></span>
+      <span class="d-what">Daughter of Hugh Stephenson and Juana María Ascárate. On 19 June 1858 she married José María Flores; José Jesús was among their six children.</span>
+      <span class="d-src">Record · <a href="https://scholarworks.utep.edu/finding_aid/76/">UTEP, Guide to MS341 Stephenson-Flores Family Papers</a> (2009) · <a href="/artifacts.html#ms-341">Artifacts</a> · <a href="/artifacts.html#margarita-death">her 1914 death certificate</a> names her parents, Hugo Stephenson and Juana Azcarate · Held in research files, not online: José María Flores’s obituary, <em>El Paso Morning Times</em>, 25 September 1916</span>
+          <span class="d-src d-records">Records on file · <a href="/artifacts.html#marriage-1858-flores-stephenson">the 1858 marriage</a> (secondary) · <a href="/artifacts.html#margarita-death">her 1914 death certificate</a> (primary) · <a href="/artifacts.html#death-notice-jose-maria-flores-1916">José María’s 1916 death notice</a> (primary)</span>
+    </li>
+    <li id="jose-j-flores">
+      <span class="d-name">José J. <em>Flores</em> &amp; Josefa <em>Samaniego Siqueiros</em></span>
+      <span class="d-what">José Jesús Flores became the first elected mayor of Ciudad Juárez after the Madero Revolution. In 1913 the city chose its presidente municipal by popular vote for the first time, and the first so elected was José J. Flores. Carlos F. was among the six children of José J. and Josefa.</span>
+      <span class="d-src">Record · <a href="https://scholarworks.utep.edu/finding_aid/76/">UTEP MS341</a> · <a href="https://nortedigital.mx/alcaldes-hicieron-historia/">Norte Digital, 28 December 2015</a>, after Armando B. Chávez, <em>Sesenta años de Gobierno Municipal</em> · <a href="/artifacts.html#flores-samaniego-marriage">the 1888 marriage register</a>, which names his parents, José Ma. Flores and Margarita Stephenson · <a href="/artifacts.html#jose-jesus-death">his 1939 death certificate</a>, which names the same parents · His obituary: <em>El Paso Times</em>, 13 September 1939, in the El Paso County Historical Society Members Area obituary collection (finding aid: <a href="https://elpasohistory.com/details/obituaries/flores-jose-j">“Flores, Jose J.”</a>) · Family album: Josefa Samaniego’s birth, 22 September 1863 (not a civil record)</span>
+
+        <figure class="d-photo" id="jose-j-flores-portrait">
+          <a href="/artifacts.html#jose-jesus-portrait">
+            <img src="/assets/artifacts/jose-j-flores-ciudad-juarez-portrait.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Studio portrait of José J. (José Jesús) Flores, presidente municipal of Ciudad Juárez, 1913: a man with short light hair combed back and a heavy mustache, in a high white collar, striped tie and dark pinstripe suit. Undated; identified by the author from the family collection.">
+          </a>
+          <figcaption class="cap"><strong>José J. (José Jesús) Flores</strong>, presidente municipal of Ciudad Juárez, 1913. Undated studio portrait, family collection. The author identified the sitter on 22 November 2026. <a class="d-photo-link" href="/artifacts.html#jose-jesus-portrait">See the portrait in Artifacts →</a><span class="d-photo-credit">Flores family collection. © Vicente Gabriel Flores</span></figcaption>
+        </figure>
+        <figure class="d-photo" id="josefa-samaniego-young-portrait">
+          <img src="/assets/artifacts/josefa-samaniego-siqueiros-young-portrait.jpg" width="1626" height="2590" loading="lazy" decoding="async" alt="Portrait of Josefa Samaniego Siqueiros as a young woman, born 22 September 1863: seated, in a long dark dress with a wide white collar and a dark bow at the neck, a pale band in her dark hair, her hands resting in her lap. Undated photograph from the family album, restored.">
+          <figcaption class="cap"><strong>Josefa Samaniego Siqueiros</strong> as a young woman. Family album; born 22 September 1863.<span class="d-photo-credit">Flores family collection. © Vicente Gabriel Flores</span></figcaption>
+        </figure>
+        <figure class="d-photo" id="jose-j-josefa-wedding-photo">
+          <a href="/artifacts.html#jose-jesus-wedding-portrait">
+            <img src="/assets/artifacts/jose-j-flores-josefa-samaniego-wedding-el-paso.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Studio wedding portrait of José Jesús Flores and Josefa Samaniego, photographed in its dark green and gilt wooden frame: the bride in a white gown, veil and floral headdress, the groom in a long dark coat and white gloves, before a painted arch and heavy curtain; the mount is marked “EL PASO, TEX.” at lower right. Undated; identification is family narrative.">
+          </a>
+          <figcaption class="cap"><strong>José Jesús Flores and Josefa Samaniego</strong>, married 1888. Undated studio portrait, photographed in its frame; digitally softened print damage at lower left. <a class="d-photo-link" href="/artifacts.html#jose-jesus-wedding-portrait">See the portrait in Artifacts →</a><span class="d-photo-credit">Flores family collection. © Vicente Gabriel Flores</span></figcaption>
+        </figure>
+          <span class="d-src d-records">Records on file · <a href="/artifacts.html#flores-samaniego-marriage">the 1888 marriage register</a> (primary) · <a href="/artifacts.html#jose-jesus-death">his 1939 death certificate</a> (primary) · <a href="/artifacts.html#obituary-jose-j-flores-1939">his 1939 obituary</a> (primary)</span>
+    </li>
+    <li id="carlos-f-flores">
+<!-- IMAGE SLOTS · 8 Dec 2026 (round 6): Carlos baby, Josefa young portrait and Carlos with María Manuela are ACTIVE. NOT included: the José J. and Josefa 1888 wedding portrait (jose-j-flores-josefa-samaniego-wedding-cleaned.jpg): Art is still softening it; it swaps in later. -->
+        <figure class="d-photo" id="carlos-f-flores-baby">
+          <img src="/assets/artifacts/carlos-francisco-flores-baby-portrait-1903.jpg" width="1984" height="2192" loading="lazy" decoding="async" alt="Baby portrait of Carlos Francisco Flores, born 10 October 1903 in Ciudad Juárez, grandfather of the author: a baby with short dark hair, in a white dress with lace-trimmed neckline and sleeves, sitting barefoot in a woven wicker chair against a painted backdrop. Undated photograph from the family album, restored.">
+          <figcaption class="cap"><strong>Carlos Francisco Flores</strong> as a baby. Family album; born 10 October 1903. <a class="d-photo-link" href="/artifacts.html#carlos-flores-baby-portrait">See the earlier copy in Artifacts →</a><span class="d-photo-credit">Flores family collection. © Vicente Gabriel Flores</span></figcaption>
+        </figure>
+        <figure class="d-photo" id="carlos-maria-manuela-photo">
+          <img src="/assets/artifacts/carlos-francisco-flores-maria-manuela-gomez-velarde.jpg" width="649" height="1610" loading="lazy" decoding="async" alt="An older man in a dark suit, light shirt and dark tie stands beside an older woman in a pale patterned short-sleeved dress who holds a small bouquet of red flowers, outdoors in front of foliage. Undated color photograph from the family album, restored.">
+          <figcaption class="cap"><strong>Carlos Francisco Flores and María Manuela Gómez Velarde</strong><span class="d-photo-credit">Flores family collection. © Vicente Gabriel Flores</span></figcaption>
+        </figure>
+      <span class="d-name">Carlos F. <em>Flores</em></span>
+      <span class="d-what">The fourth son, born in Ciudad Juárez on 10 October 1903; the author's grandfather.</span>
+      <span class="d-src">Record · UTEP MS341 names him a son of José J. and Josefa (the guide spells her name “Josefina”) · <a href="/artifacts.html#carlos-flores">his 1942 draft card</a> (birth date, 10 October 1903; the family album gives the same date) · Family account: grandfather of the author</span>
+          <span class="d-src d-records">Records on file · <a href="/artifacts.html#carlos-flores">his 1942 draft card</a> (primary) · <a href="/artifacts.html#census-1950-flores-el-paso">the 1950 census household</a> (primary)</span>
+    </li>
+    <li id="carmen-flores">
+      <span class="d-name">Carmen <em>Flores</em></span>
+      <span class="d-what">Daughter of Carlos F. Flores; the author's mother.</span>
+      <span class="d-src family">Family account</span>
+    </li>
+    <li id="vicente-gabriel-flores">
+      <span class="d-name">Vicente Gabriel <em>Flores</em></span>
+      <span class="d-what">The chronicler. Author of <a href="/la-toma.html">LA TOMA</a> and <a href="/pasador.html">PASADOR</a>.</span>
+      <span class="d-src family">Family account</span>
+    </li>
+  </ol>
+  <div class="canary" id="canary-line">
+    <h3 class="canary-title">The Canary Islands line</h3>
+    <p class="canary-desc">From Tenerife to San Antonio de Béxar. This line joins the one above at José María Flores and Margarita Stephenson Ascárate (<a href="#margarita-stephenson">step II</a>). It runs from the oldest generation down. The arrival of 9 March 1731 is told in <a href="/san-antonio-1731.html#arrival-1731">The Islanders Against the Friars</a> and on the <a href="#arrival-1731">timeline above</a>.</p>
+    <ol>
+      <li id="vicente-alvarez-travieso">
+        <span class="d-name">Vicente <em>Álvarez Travieso</em> &amp; María Ana <em>Curbelo</em></span>
+        <span class="d-what">Vicente, born on Tenerife in 1705, and María Ana, of Lanzarote, married at Cuautitlán, Mexico, on 15 October 1730, on the road north, and reached San Fernando de Béxar with the Canary Islander families on 9 March 1731. Vicente was the seventh family on the roll and became alguacil mayor for life. The author's seventh-great-grandfather and seventh-great-grandmother.</span>
+        <span class="d-src">Record · <a href="https://www.tshaonline.org/handbook/entries/alvarez-travieso-vicente">Handbook of Texas: “Álvarez Travieso, Vicente”</a> · <a href="/artifacts.html#travieso-curbelo-marriage">the 1730 Cuautitlán marriage register</a> · <a href="/san-antonio-1731.html#arrival-1731">the arrival of 1731</a></span>
+          <span class="d-src d-records">Records on file · <a href="/artifacts.html#travieso-curbelo-marriage">the 1730 marriage register</a> (primary) · <a href="/artifacts.html#roll-1730-cuautitlan">the 1730 Cuautitlán roll</a> (secondary)</span>
+    </li>
+      <li id="francisca-alvarez-travieso">
+        <span class="d-name">Francisca <em>Álvarez Travieso</em> &amp; Francisco <em>Flores de Ábrego y Valdés</em></span>
+        <span class="d-what">Daughter of Vicente and María Ana. She married Francisco Flores de Ábrego y Valdés in 1752, and the Travieso and Flores names joined for the first time.</span>
+        <span class="d-src">Secondary source · Bexar Genealogy / Canary Islands Descendants Association (CIDA) descendant report, Travieso no. 4 · No baptism record seen: this is the weakest link in the line</span>
+      </li>
+      <li id="vicente-de-la-trinidad-flores">
+        <span class="d-name">Vicente de la Trinidad <em>Flores de Ábrego y Valdez</em></span>
+        <span class="d-what">Born in San Fernando in 1757; son of Francisca and Francisco.</span>
+        <span class="d-src">Secondary source · CIDA descendant reports (Travieso no. 27)</span>
+      </li>
+      <li id="gaspar-flores-de-abrego">
+        <span class="d-name">José Gaspar María <em>Flores de Ábrego</em> &amp; María Luisa <em>Pérez</em></span>
+        <span class="d-what">Born 5 January 1781; married María Luisa Pérez on 6 December 1801. Four times alcalde of San Antonio by public record.</span>
+        <span class="d-src">Record · <a href="/artifacts.html#gaspar-perez-petition">the 1801 matrimonial petition</a> · <a href="https://www.tshaonline.org/handbook/entries/flores-de-abrego-jose-gaspar-maria">Handbook of Texas: “Flores de Ábrego, José Gaspar María”</a> · CIDA descendant reports</span>
+          <span class="d-src d-records">Records on file · <a href="/artifacts.html#gaspar-perez-petition">the 1801 petition</a> (primary)</span>
+    </li>
+      <li id="nicolas-flores">
+        <span class="d-name">José Nicolás <em>Flores</em></span>
+        <span class="d-what">Born in San Fernando in 1804, son of Gaspar and María Luisa; father of José María Flores, who joins the Concordia line at step II.</span>
+        <span class="d-src">Secondary source · CIDA descendant reports (Travieso no. 192) · the Handbook entry on Gaspar names his son Nicolás</span>
+      </li>
+    </ol>
+    <p class="canary-join">Joins at <a href="#margarita-stephenson">José María Flores and Margarita Stephenson Ascárate (step II)</a>.</p>
+  </div>
+</section>
+
 <section id="generaciones">
   <div class="section-header">
     <div class="section-eyebrow">II · Las Generaciones</div>
