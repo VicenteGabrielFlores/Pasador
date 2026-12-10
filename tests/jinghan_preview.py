@@ -66,7 +66,7 @@ class Familia(unittest.TestCase):
         self.assertIn("Mission of Guadalupe", FAMILIA)
         self.assertIn("Second Convergence · Flores &amp; Stephenson · 19 June 1858", FAMILIA)
         self.assertIn("Their children.", FAMILIA)
-        self.assertIn("Manuel, Carlos, Ramón, Antonio, Alfredo, Carmen, Albert", FAMILIA)
+        self.assertIn("Manuel (died as a baby), Carlos, Ramón, Antonio (Antonio Ernesto Flores, 1933–2024), Alfredo (Alfredo Cruz Flores, 1936–2021), Carmen Flores (Gabriel's mother), Albert", FAMILIA)
         self.assertIn("Eleven", FAMILIA)
         self.assertNotIn("Sixth generation", FAMILIA)
         self.assertNotIn("Twelve <em>Generations</em>", FAMILIA)
