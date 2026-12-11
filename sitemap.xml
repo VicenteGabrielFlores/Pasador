@@ -181,6 +181,11 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>The Seam in the Rock</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>A King’s Promise</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
@@ -1147,6 +1152,18 @@
     </image:image>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/art/the-seam-in-the-rock.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>The Seam in the Rock</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/art/formula-scrolls.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -1328,6 +1345,16 @@
     <lastmod>2026-12-03</lastmod>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/the-seam-in-the-rock.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>La costura en la roca</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/es-ES/art/rollos-de-formulas.html</loc>
     <lastmod>2026-12-06</lastmod>
     <image:image>
@@ -1497,6 +1524,16 @@
     <loc>https://vicentegabrielflores.com/es-MX/art/fire-below-light-above.html</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/the-seam-in-the-rock.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>La costura en la roca</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/rollos-de-formulas.html</loc>
     <lastmod>2026-12-06</lastmod>
