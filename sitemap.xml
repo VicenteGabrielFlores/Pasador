@@ -181,6 +181,11 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>The Seam in the Rock</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>A King’s Promise</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
@@ -1147,6 +1152,18 @@
     </image:image>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/art/the-seam-in-the-rock.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>The Seam in the Rock</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/art/formula-scrolls.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -1328,6 +1345,16 @@
     <lastmod>2026-12-03</lastmod>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/the-seam-in-the-rock.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>La costura en la roca</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/es-ES/art/rollos-de-formulas.html</loc>
     <lastmod>2026-12-06</lastmod>
     <image:image>
@@ -1498,6 +1525,16 @@
     <lastmod>2026-12-03</lastmod>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/the-seam-in-the-rock.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
+      <image:title>La costura en la roca</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/es-MX/art/rollos-de-formulas.html</loc>
     <lastmod>2026-12-06</lastmod>
     <image:image>
@@ -1641,4 +1678,255 @@
   <loc>https://vicentegabrielflores.com/es-MX/prints.html</loc>
   <lastmod>2026-12-04</lastmod>
 </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-h1-the-long-road.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-long-road-across-the-sea-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>The Long Road Across the Sea</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/el-camino-largo-por-el-mar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-camino-largo-por-el-mar-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El camino largo por el mar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/el-camino-largo-por-el-mar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-camino-largo-por-el-mar-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El camino largo por el mar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-h2-the-short-sea.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-short-sea-and-the-long-wait-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>The Short Sea and the Long Wait</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/el-mar-corto-y-la-espera-larga.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-mar-corto-y-la-espera-larga-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El mar corto y la espera larga</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/el-mar-corto-y-la-espera-larga.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-mar-corto-y-la-espera-larga-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El mar corto y la espera larga</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-h3-the-climb.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-climb-from-the-coast-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>The Climb from the Coast</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/la-subida-desde-la-costa.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-subida-desde-la-costa-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>La subida desde la costa</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/la-subida-desde-la-costa.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-subida-desde-la-costa-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>La subida desde la costa</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-h4-road-to-bexar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-road-north-to-bexar-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>The Road North to Béxar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/el-camino-al-norte-hasta-bexar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-camino-al-norte-hasta-bexar-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El camino al norte, hasta Béxar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/el-camino-al-norte-hasta-bexar.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-camino-al-norte-hasta-bexar-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El camino al norte, hasta Béxar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-01-the-old-country.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-old-country-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>The Old Country</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/el-viejo-pais.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-viejo-pais-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El viejo país</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/el-viejo-pais.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-viejo-pais-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:title>El viejo país</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/course-map-i-the-islanders-road.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/course-map-i-the-islanders-road-vicente-gabriel-flores-2400.jpg?v=vy1</image:loc>
+      <image:title>Course Map I: The Islanders’ Road</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/carta-de-rumbo-i-el-camino-de-los-islenos.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/carta-de-rumbo-i-el-camino-de-los-islenos-es-mx-vicente-gabriel-flores-2400.jpg?v=vy1</image:loc>
+      <image:title>Carta de rumbo I: El camino de los isleños</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/carta-de-rumbo-i-el-camino-de-los-islenos.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/carta-de-rumbo-i-el-camino-de-los-islenos-es-es-vicente-gabriel-flores-2400.jpg?v=vy1</image:loc>
+      <image:title>Carta de rumbo I: El camino de los isleños</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/course-map-ii-earth-to-mars.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/course-map-ii-earth-to-mars-vicente-gabriel-flores-2400.jpg?v=vy1</image:loc>
+      <image:title>Course Map II: Earth to Mars</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/carta-de-rumbo-ii-tierra-a-marte.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/carta-de-rumbo-ii-tierra-a-marte-es-mx-vicente-gabriel-flores-2400.jpg?v=vy1</image:loc>
+      <image:title>Carta de rumbo II: De la Tierra a Marte</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/carta-de-rumbo-ii-tierra-a-marte.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/carta-de-rumbo-ii-tierra-a-marte-es-es-vicente-gabriel-flores-2400.jpg?v=vy1</image:loc>
+      <image:title>Carta de rumbo II: De la Tierra a Marte</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 </urlset>
