@@ -1054,6 +1054,16 @@
     </image:image>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/art/lady-of-concordia-the-dance.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lady-of-concordia-the-dance-vicente-gabriel-flores-2000.jpg?v=lc1</image:loc>
+      <image:title>Lady of Concordia, the Dance</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
     <loc>https://vicentegabrielflores.com/art/ulysses.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -1292,6 +1302,16 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/la-dama-de-concordia-el-baile.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lady-of-concordia-the-dance-vicente-gabriel-flores-2000.jpg?v=lc1</image:loc>
+      <image:title>La Dama de Concordia, el baile</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/ulises.html</loc>
@@ -1472,6 +1492,16 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/la-dama-de-concordia-el-baile.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lady-of-concordia-the-dance-vicente-gabriel-flores-2000.jpg?v=lc1</image:loc>
+      <image:title>La Dama de Concordia, el baile</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/ulises.html</loc>
