@@ -116,7 +116,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -153,6 +153,16 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-1600.jpg?v=tc1</image:loc>
+      <image:title>The Crossing, 1730</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-1600.jpg?v=pp1</image:loc>
+      <image:title>The Perpetual Passage</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -1250,7 +1260,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1259,6 +1269,16 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
       <image:title>La promesa de un rey — Celeste</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-1600.jpg?v=tc1</image:loc>
+      <image:title>La travesía, 1730</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-1600.jpg?v=pp1</image:loc>
+      <image:title>El paso perpetuo</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -1440,7 +1460,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1449,6 +1469,16 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
       <image:title>La promesa de un rey — Celeste</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-1600.jpg?v=tc1</image:loc>
+      <image:title>La travesía, 1730</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-1600.jpg?v=pp1</image:loc>
+      <image:title>El paso perpetuo</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
