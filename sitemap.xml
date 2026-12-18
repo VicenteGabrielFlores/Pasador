@@ -4,7 +4,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -43,6 +43,26 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lady-of-concordia-the-dance-vicente-gabriel-flores-800.webp?v=lc1</image:loc>
+      <image:title>Lady of Concordia, the Dance by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-800.webp?v=tc1</image:loc>
+      <image:title>The Crossing, 1730 by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-800.webp?v=pp1</image:loc>
+      <image:title>The Perpetual Passage by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-800.webp?v=a4</image:loc>
+      <image:title>A King’s Promise — Celestial by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/canary-ship-sketch-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>Santísima Trinidad y Nuestra Señora del Rosario by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
@@ -65,6 +85,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/fire-below-light-above-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>Fire Below, Light Above by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
+      <image:title>The Seam in the Rock by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
