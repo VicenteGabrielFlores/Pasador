@@ -59,6 +59,10 @@
         var blurb = text(link.blurb);
         var shown = visible(title, blurb);
         anchor.href = hrefOf(link.href);
+        if (/^https?:\/\//.test(anchor.href)) {
+          anchor.target = "_blank";
+          anchor.rel = "noopener";
+        }
         anchor.textContent = shown.link;
         item.appendChild(anchor);
         if (shown.note) {
