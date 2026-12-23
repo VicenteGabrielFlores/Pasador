@@ -4,7 +4,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -18,7 +18,7 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-800.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-800.png?v=pm2</image:loc>
       <image:title>Leo by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -28,7 +28,7 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-800.webp?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-800.webp?v=luc1</image:loc>
       <image:title>Lucius by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -38,8 +38,28 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-640.webp?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-640.webp?v=el2</image:loc>
       <image:title>EarthLine by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lady-of-concordia-the-dance-vicente-gabriel-flores-800.webp?v=lc1</image:loc>
+      <image:title>Lady of Concordia, the Dance by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-800.webp?v=tc1</image:loc>
+      <image:title>The Crossing, 1730 by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-800.webp?v=pp1</image:loc>
+      <image:title>The Perpetual Passage by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-800.webp?v=a4</image:loc>
+      <image:title>A King’s Promise — Celestial by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -65,6 +85,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/fire-below-light-above-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
       <image:title>Fire Below, Light Above by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-800.jpg?v=pm1</image:loc>
+      <image:title>The Seam in the Rock by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -97,7 +122,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/author.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -109,14 +134,14 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/poems.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -131,17 +156,17 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-1024.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-1024.png?v=pm2</image:loc>
       <image:title>Leo</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-painting-vicente-gabriel-flores.png</image:loc>
       <image:title>Abuela</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=luc1</image:loc>
       <image:title>Lucius</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -151,8 +176,23 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-1600.jpg?v=tc1</image:loc>
+      <image:title>The Crossing, 1730</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-1600.jpg?v=pp1</image:loc>
+      <image:title>The Perpetual Passage</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/crucible-vicente-gabriel-flores-1600.jpg?v=cr1</image:loc>
+      <image:title>Crucible</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -304,7 +344,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/poems/the-oldest-hunger.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -344,7 +384,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/the-manifest.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/manifest-ship-sketch-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
       <image:title>La Villa, sheet 1 of 2</image:title>
@@ -474,7 +514,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/artifacts.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -568,7 +608,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/artifacts.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -662,7 +702,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/artifacts.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -770,9 +810,16 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/whats-in-the-air.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://vicentegabrielflores.com/whats-in-the-air-2026-12-21.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
   <url>
@@ -1000,7 +1047,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art/lawrence.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
 
@@ -1018,7 +1065,7 @@
     <priority>0.7</priority>
 
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-1024.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/leo-drawing-vicente-gabriel-flores-1024.png?v=pm2</image:loc>
       <image:title>Leo</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1031,12 +1078,12 @@
     <priority>0.7</priority>
 
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-painting-vicente-gabriel-flores.png</image:loc>
       <image:title>Abuela</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-1600.jpg</image:loc>
       <image:title>Abuela — Terrestrial (El Paso)</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1048,7 +1095,7 @@
     <priority>0.7</priority>
 
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=luc1</image:loc>
       <image:title>Lucius</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1082,12 +1129,12 @@
     <priority>0.7</priority>
 
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine · earth version</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1250,7 +1297,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1259,6 +1306,21 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
       <image:title>La promesa de un rey — Celeste</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-1600.jpg?v=tc1</image:loc>
+      <image:title>La travesía, 1730</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-1600.jpg?v=pp1</image:loc>
+      <image:title>El paso perpetuo</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/crucible-vicente-gabriel-flores-1600.jpg?v=cr1</image:loc>
+      <image:title>Crisol</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -1270,7 +1332,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/lawrence.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
 
 <url>
@@ -1282,12 +1344,12 @@
     <loc>https://vicentegabrielflores.com/es-ES/art/abuela.html</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-painting-vicente-gabriel-flores.png</image:loc>
       <image:title>Abuela</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-1600.jpg</image:loc>
       <image:title>Abuela — Terrestre (El Paso)</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1297,7 +1359,7 @@
     <loc>https://vicentegabrielflores.com/es-ES/art/lucio.html</loc>
     <lastmod>2026-12-03</lastmod>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=luc1</image:loc>
       <image:title>Lucio</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1326,12 +1388,12 @@
     <loc>https://vicentegabrielflores.com/es-ES/art/earthline.html</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine · versión terrestre</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1440,7 +1502,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1449,6 +1511,21 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-celestial-vicente-gabriel-flores-2000.jpg?v=a3</image:loc>
       <image:title>La promesa de un rey — Celeste</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-crossing-1730-vicente-gabriel-flores-1600.jpg?v=tc1</image:loc>
+      <image:title>La travesía, 1730</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-perpetual-passage-vicente-gabriel-flores-1600.jpg?v=pp1</image:loc>
+      <image:title>El paso perpetuo</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/crucible-vicente-gabriel-flores-1600.jpg?v=cr1</image:loc>
+      <image:title>Crisol</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
@@ -1460,7 +1537,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/lawrence.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
 
 <url>
@@ -1472,12 +1549,12 @@
     <loc>https://vicentegabrielflores.com/es-MX/art/abuela.html</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/poems/abuela-rose.png</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-painting-vicente-gabriel-flores.png</image:loc>
       <image:title>Abuela</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-864.jpg</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-1600.jpg</image:loc>
       <image:title>Abuela — Terrestre (El Paso)</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1487,7 +1564,7 @@
     <loc>https://vicentegabrielflores.com/es-MX/art/lucio.html</loc>
     <lastmod>2026-12-03</lastmod>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=luc1</image:loc>
       <image:title>Lucio</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1516,12 +1593,12 @@
     <loc>https://vicentegabrielflores.com/es-MX/art/earthline.html</loc>
     <lastmod>2026-12-05</lastmod>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg?v=pm1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/earthline-earth-vicente-gabriel-flores-864.jpg?v=el2</image:loc>
       <image:title>EarthLine · versión terrestre</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1673,32 +1750,32 @@
 
 <url>
   <loc>https://vicentegabrielflores.com/map.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-21</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-ES/map.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-21</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-MX/map.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-21</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/press.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-21</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-ES/press.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-21</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-MX/press.html</loc>
-  <lastmod>2026-12-03</lastmod>
+  <lastmod>2026-12-21</lastmod>
 </url>
 
 <url>
@@ -1717,7 +1794,7 @@
 </url>
 <url>
     <loc>https://vicentegabrielflores.com/art/voyage-leg-h1-the-long-road.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1729,7 +1806,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/el-camino-largo-por-el-mar.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1741,7 +1818,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/el-camino-largo-por-el-mar.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1753,7 +1830,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art/voyage-leg-h2-the-short-sea.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1765,7 +1842,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/el-mar-corto-y-la-espera-larga.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1777,7 +1854,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/el-mar-corto-y-la-espera-larga.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1789,7 +1866,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art/voyage-leg-h3-the-climb.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1801,7 +1878,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/la-subida-desde-la-costa.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1813,7 +1890,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/la-subida-desde-la-costa.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1825,7 +1902,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art/voyage-leg-h4-road-to-bexar.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1837,7 +1914,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/el-camino-al-norte-hasta-bexar.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1849,7 +1926,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/el-camino-al-norte-hasta-bexar.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
@@ -1861,11 +1938,11 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art/voyage-leg-01-the-old-country.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/the-old-country-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-old-country-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
       <image:title>The Old Country</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1873,11 +1950,11 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art/el-viejo-pais.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/el-viejo-pais-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-viejo-pais-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
       <image:title>El viejo país</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
@@ -1885,12 +1962,120 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/el-viejo-pais.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://vicentegabrielflores.com/assets/art/el-viejo-pais-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy1</image:loc>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-viejo-pais-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
       <image:title>El viejo país</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-02-the-spear-of-light.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-spear-of-light-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>The Spear of Light</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/la-lanza-de-luz.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-lanza-de-luz-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>La lanza de luz</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/la-lanza-de-luz.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-lanza-de-luz-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>La lanza de luz</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-03-the-fire-we-cannot-carry.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-fire-we-cannot-carry-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>The Fire We Cannot Carry</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/el-fuego-que-no-se-puede-cargar.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-fuego-que-no-se-puede-cargar-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>El fuego que no se puede cargar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/el-fuego-que-no-se-puede-cargar.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/el-fuego-que-no-se-puede-cargar-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>El fuego que no se puede cargar</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/art/voyage-leg-04-the-thin-dark-between-the-stars.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-thin-dark-between-the-stars-formula-scroll-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>The Thin Dark Between the Stars</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/la-oscuridad-tenue-entre-las-estrellas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-oscuridad-tenue-entre-las-estrellas-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>La oscuridad tenue entre las estrellas</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/la-oscuridad-tenue-entre-las-estrellas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/la-oscuridad-tenue-entre-las-estrellas-rollo-de-formulas-vicente-gabriel-flores-1200.jpg?v=vy2</image:loc>
+      <image:title>La oscuridad tenue entre las estrellas</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>

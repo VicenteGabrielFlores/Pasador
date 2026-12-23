@@ -500,6 +500,20 @@ html.is-unlocked:not(.is-opening) .bolt-hint{transition:none}
   justify-self:center;
   width:min(100%,42rem);
 }
+/* Paintings sit in their own frames, square, 4:3, and 16:9,
+   so a wide picture is not letterboxed inside the portrait tile. */
+.art-grid.art-paintings{
+  grid-template-columns:1fr;
+  align-items:start;
+}
+.art-paintings .art-square .art-thumb{aspect-ratio:1/1}
+.art-paintings .art-4x3 .art-thumb{aspect-ratio:4/3}
+.art-paintings .art-16x9 .art-thumb{aspect-ratio:16/9}
+.art-paintings .art-3x4 .art-thumb{aspect-ratio:3/4}
+.art-paintings .art-map .art-thumb{aspect-ratio:1800/1022}
+@media (min-width:640px){
+  .art-grid.art-paintings{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 .footer-note a{color:var(--leaf)}
 
 @media (max-width:767px){
