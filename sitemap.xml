@@ -514,7 +514,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/artifacts.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -603,12 +603,15 @@
     </image:image>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/artifacts/mision-san-jose-portada-principal-habs.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/artifacts/hinojosa-signed-letter-2026-12-24.png</image:loc>
     </image:image>
   </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/artifacts.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -697,12 +700,15 @@
     </image:image>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/artifacts/mision-san-jose-portada-principal-habs.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/artifacts/hinojosa-signed-letter-2026-12-24.png</image:loc>
     </image:image>
   </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/artifacts.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -791,6 +797,9 @@
     </image:image>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/artifacts/mision-san-jose-portada-principal-habs.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/artifacts/hinojosa-signed-letter-2026-12-24.png</image:loc>
     </image:image>
   </url>
 
