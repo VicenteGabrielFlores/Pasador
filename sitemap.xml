@@ -141,7 +141,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -223,6 +223,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
       <image:title>The Seam in the Rock</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/harbour-lava-and-boats-vicente-gabriel-flores-1600.jpg?v=g07</image:loc>
+      <image:title>Harbour, Lava and Boats</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -514,7 +519,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/artifacts.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -611,7 +616,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/artifacts.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -708,7 +713,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/artifacts.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1235,6 +1240,17 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/harbour-lava-and-boats.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/harbour-lava-and-boats-vicente-gabriel-flores-1600.jpg?v=g07</image:loc>
+      <image:title>Harbour, Lava and Boats</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/art/formula-scrolls.html</loc>
@@ -1306,7 +1322,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1451,6 +1467,15 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/harbour-lava-and-boats.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/harbour-lava-and-boats-vicente-gabriel-flores-1600.jpg?v=g07</image:loc>
+      <image:title>Puerto, lava y barcos</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/rollos-de-formulas.html</loc>
@@ -1511,7 +1536,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1653,6 +1678,15 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/the-seam-in-the-rock-vicente-gabriel-flores-1600.jpg?v=pm1</image:loc>
       <image:title>La costura en la roca</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/harbour-lava-and-boats.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/harbour-lava-and-boats-vicente-gabriel-flores-1600.jpg?v=g07</image:loc>
+      <image:title>Puerto, lava y barcos</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
