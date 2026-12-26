@@ -255,6 +255,39 @@
 .portrait-grid > .span-2{grid-column:1 / -1}
 .portrait-grid .work-frame.contained{max-width:none;padding:0}
 .portrait-grid .work-frame img{display:block;width:100%;height:auto}
+.baptism-spread{
+  display:grid;
+  grid-template-columns:minmax(0,420px) minmax(0,1fr);
+  gap:2.2rem 2.4rem;
+  align-items:start;
+}
+.baptism-spread .work-frame.contained{max-width:none;padding:0}
+.baptism-spread .work-body{
+  max-width:none;
+  margin:0;
+  padding:0;
+  text-align:left;
+}
+.baptism-poem{
+  margin-top:1.15rem;
+  font-family:'EB Garamond',Georgia,serif;
+  font-size:1.08rem;
+  line-height:1.55;
+  letter-spacing:0;
+  text-transform:none;
+  color:var(--parchment,#f2ede2);
+  text-align:left;
+}
+.baptism-poem .pl{
+  display:block;
+  padding-left:1.4em;
+  text-indent:-1.4em;
+}
+.baptism-poem .rights-note{
+  margin-top:1.15rem;
+  text-align:left;
+}
+.baptism-spread .work-related{text-align:left}
 .canvas-index{
   max-width:46rem;
   margin:0 auto;
@@ -301,4 +334,6 @@
 @media (max-width:768px){
   .portrait-grid{grid-template-columns:1fr}
   .portrait-grid > .span-2{grid-column:auto}
+  .baptism-spread{grid-template-columns:1fr;gap:1.6rem}
+  .baptism-spread .work-frame.contained{max-width:420px;margin:0 auto}
 }
