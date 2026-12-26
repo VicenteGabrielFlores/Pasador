@@ -425,21 +425,63 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/san-antonio-1731.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/san-antonio-1731.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/san-antonio-1731.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/alamo.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/alamo.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/alamo.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/el-paso.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/el-paso.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/el-paso.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
