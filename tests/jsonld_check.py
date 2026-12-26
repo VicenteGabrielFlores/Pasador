@@ -19,6 +19,7 @@ PLAYS = [
     "belmont-road.html",
     "davos.html",
     "from-ship-to-ship-01-laetare.html",
+    "from-ship-to-ship-02-the-north-road.html",
 ]
 AIR = sorted(ROOT.glob("whats-in-the-air-20??-??-??.html"))
 FLAGGED = [
@@ -99,11 +100,13 @@ class JsonLd(unittest.TestCase):
         self.assertEqual(play["datePublished"], "2026")
         laetare = next(n for n in nodes(ROOT / "from-ship-to-ship-01-laetare.html") if "Play" in types(n))
         self.assertEqual(laetare["datePublished"], "2026-11-19")
+        north = next(n for n in nodes(ROOT / "from-ship-to-ship-02-the-north-road.html") if "Play" in types(n))
+        self.assertEqual(north["datePublished"], "2026-12-20")
 
     def test_author_images_carry_license(self):
         pages = [ROOT / name for name in FLAGGED]
         pages += AIR
-        pages += [ROOT / "from-ship-to-ship.html", ROOT / "from-ship-to-ship-01-laetare.html"]
+        pages += [ROOT / "from-ship-to-ship.html", ROOT / "from-ship-to-ship-01-laetare.html", ROOT / "from-ship-to-ship-02-the-north-road.html"]
         for path in pages:
             images = [n for n in nodes(path) if "ImageObject" in types(n)]
             self.assertTrue(images, path.name)

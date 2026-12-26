@@ -251,6 +251,23 @@
             },
             {
               "title": {
+                "en": "Play II — The North Road",
+                "es-ES": "Obra II — El camino del norte",
+                "es-MX": "Obra II — El camino del norte"
+              },
+              "href": {
+                "en": "/from-ship-to-ship-02-the-north-road.html",
+                "es-ES": "/from-ship-to-ship-02-the-north-road.html",
+                "es-MX": "/from-ship-to-ship-02-the-north-road.html"
+              },
+              "blurb": {
+                "en": "Play II, The North Road. Tenerife, the north road from Garachico to Santa Cruz, March 20 and 21, 1730.",
+                "es-ES": "Obra II, El camino del norte. Tenerife, el camino del norte de Garachico a Santa Cruz, 20 y 21 de marzo de 1730.",
+                "es-MX": "Obra II, El camino del norte. Tenerife, el camino del norte de Garachico a Santa Cruz, 20 y 21 de marzo de 1730."
+              }
+            },
+            {
+              "title": {
                 "en": "The Buried Port",
                 "es-ES": "El puerto enterrado",
                 "es-MX": "El puerto enterrado"
@@ -517,6 +534,23 @@
                 "en": "Joined the 1730 Canary Islander migration and married at Cuautitlán that autumn.",
                 "es-ES": "Se unió a la migración canaria de 1730 y se casó en Cuautitlán aquel otoño.",
                 "es-MX": "Se unió a la migración canaria de 1730 y se casó en Cuautitlán aquel otoño."
+              }
+            },
+            {
+              "title": {
+                "en": "Play II — The North Road",
+                "es-ES": "Obra II — El camino del norte",
+                "es-MX": "Obra II — El camino del norte"
+              },
+              "href": {
+                "en": "/from-ship-to-ship-02-the-north-road.html",
+                "es-ES": "/from-ship-to-ship-02-the-north-road.html",
+                "es-MX": "/from-ship-to-ship-02-the-north-road.html"
+              },
+              "blurb": {
+                "en": "The north road from Garachico to the Caleta at Santa Cruz, March 20 and 21, 1730.",
+                "es-ES": "El camino del norte de Garachico a la Caleta de Santa Cruz, 20 y 21 de marzo de 1730.",
+                "es-MX": "El camino del norte de Garachico a la Caleta de Santa Cruz, 20 y 21 de marzo de 1730."
               }
             }
           ]
