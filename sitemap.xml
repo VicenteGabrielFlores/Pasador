@@ -141,7 +141,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -418,7 +418,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/historia.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -449,6 +449,59 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/dragonfly.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-01.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 1 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-02.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 2 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-03.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 3 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-04.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 4 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-05.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 5 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-06.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 6 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-07.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 7 of 8</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/dragonfly/pass-08.jpg</image:loc>
+      <image:title>NASA Dragonfly mission keepsake boarding pass, 8 of 8</image:title>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/dragonfly.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/dragonfly.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 <url>
@@ -1322,7 +1375,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1536,7 +1589,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1808,17 +1861,17 @@
 
 <url>
   <loc>https://vicentegabrielflores.com/press.html</loc>
-  <lastmod>2026-12-21</lastmod>
+  <lastmod>2026-12-26</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-ES/press.html</loc>
-  <lastmod>2026-12-21</lastmod>
+  <lastmod>2026-12-26</lastmod>
 </url>
 
 <url>
   <loc>https://vicentegabrielflores.com/es-MX/press.html</loc>
-  <lastmod>2026-12-21</lastmod>
+  <lastmod>2026-12-26</lastmod>
 </url>
 
 <url>
