@@ -357,6 +357,12 @@ html.is-unlocked:not(.is-opening) .bolt-hint{transition:none}
   text-transform:uppercase;
   color:var(--leaf);
 }
+.period{
+  margin:0.15rem 0 0.45rem;
+  color:var(--type-soft);
+  font-size:1.02rem;
+  line-height:1.5;
+}
 .work p{margin:0.35rem 0;color:var(--type)}
 .work .more{font-family:"Cinzel",serif;font-size:0.84rem;letter-spacing:0.08em;text-transform:uppercase}
 .band{padding:3rem 1.3rem;max-width:980px;margin:0 auto;border-top:1px solid rgba(229,193,88,0.28)}
