@@ -288,6 +288,15 @@
   margin-top:1.15rem;
   text-align:left;
 }
+.baptism-cite a{
+  color:var(--gold,#f0d48a);
+  text-decoration:none;
+  border-bottom:1px solid rgba(240,212,138,0.45);
+}
+.baptism-poem .baptism-cite{
+  margin-top:0.55rem;
+  margin-bottom:0.7rem;
+}
 .baptism-spread .work-related{text-align:left}
 .canvas-index{
   max-width:46rem;
