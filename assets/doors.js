@@ -115,13 +115,13 @@
       kicker: "The plays",
       title: "The dramatic cycle",
       copy: "",
-      links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["Belmont Road", "/belmont-road.html"]]
+      links: [["La Toma", "/la-toma.html"], ["The Modern Play", "/modern-play.html"], ["The Quiet Line", "/the-quiet-line.html"], ["The Quarrel of Fire", "/the-quarrel-of-fire.html"], ["Belmont Road", "/belmont-road.html"]]
     },
     manifest: {
       kicker: "The Manifest",
       title: "The Manifest",
-      copy: "The same Tejano family aboard a generation ship, braking toward the first living world.",
-      links: [["The Manifest", "/the-manifest.html"]]
+      copy: "Book Four of A King’s Promise. The same Tejano family aboard a generation ship, braking toward the first living world.",
+      links: [["The Manifest", "/the-manifest.html"], ["The Quiet Line", "/the-quiet-line.html"], ["The Quarrel of Fire", "/the-quarrel-of-fire.html"]]
     },
     poems: {
       kicker: "The Air",

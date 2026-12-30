@@ -34,6 +34,7 @@ h1{
   color:var(--type);
 }
 .era{font-family:"Cinzel",serif;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--leaf);margin:0 0 1.4rem}
+.period{margin:0 0 1.2rem;color:var(--type-soft);font-size:1.05rem;line-height:1.55}
 .author-byline a{color:var(--leaf)}
 p{margin:0 0 1rem;color:var(--type)}
 .rule{border:0;border-top:1px solid var(--line);margin:1.6rem 0}
@@ -50,7 +51,7 @@ ul{margin:0 0 1rem;padding-left:1.2rem}
 li{margin:0.35rem 0}
 a{color:var(--leaf)}
 .cross{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem}
-.cross a{margin-right:0.8rem}
+.cross a{display:inline-block;margin:0.15rem 0.8rem 0.15rem 0}
 footer{max-width:760px;margin:0 auto;padding:0 1.3rem 3rem;color:var(--type-soft);font-size:0.95rem}
 blockquote{
   margin:1.2rem 0;
