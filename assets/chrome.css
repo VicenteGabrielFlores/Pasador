@@ -53,6 +53,7 @@ html{scroll-padding-top:5.75rem}
   z-index:450;
   text-align:left;
   max-width:calc(100vw - 1.5rem);
+  overflow:visible;
 }
 body a{
   color:#f0d48a;
@@ -77,7 +78,9 @@ body a{
   padding:0.4rem 0.65rem;
   border-radius:2px;
   white-space:nowrap;
-  max-width:100%;
+  max-width:none;
+  width:max-content;
+  overflow:visible;
   box-sizing:border-box;
 }
 @media (min-width:1280px){
@@ -101,6 +104,11 @@ body a{
   .canvas-drawer{top:3.85rem}
 }
 @media (max-width:480px){
+  .canvas-drawer{
+    top:3.55rem;
+    left:max(0.75rem, env(safe-area-inset-left, 0px));
+    max-width:calc(100vw - 1.5rem);
+  }
   .canvas-drawer summary{font-size:0.66rem;padding:0.3rem 0.5rem}
 }
 @media (max-width:370px){

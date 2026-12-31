@@ -901,6 +901,11 @@ footer a{color:inherit}
   main{padding-top:7.35rem}
   #crisol,.work[id],.exhibit[id]{scroll-margin-top:8.25rem}
 }
+@media (max-width:480px){
+  #navbar{min-height:6.55rem;background:rgba(8,6,4,0.98)}
+  main{padding-top:7.6rem}
+  #crisol,.work[id],.exhibit[id],#crisol img,.work[id] img{scroll-margin-top:8.75rem}
+}
 @media (min-width:481px) and (max-width:1279px){
   main{padding-top:8.1rem}
   #crisol,.work[id],.exhibit[id]{scroll-margin-top:8.1rem}
@@ -1719,5 +1724,17 @@ footer a{color:inherit}
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
 <script src="/assets/chrome.js" defer></script>
+<script>
+window.addEventListener("load", function () {
+  if (!location.hash) return;
+  var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (!target) return;
+  function land() { target.scrollIntoView(); }
+  land();
+  var img = target.querySelector("img");
+  if (img && !img.complete) img.addEventListener("load", land);
+  setTimeout(land, 400);
+});
+</script>
 </body>
 </html>

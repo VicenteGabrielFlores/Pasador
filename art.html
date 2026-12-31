@@ -69,7 +69,7 @@ body::before{
   opacity:0.35;
   z-index:999;
 }
-nav{
+#navbar{
   position:fixed;
   top:0;left:0;right:0;
   z-index:100;
@@ -80,7 +80,7 @@ nav{
   background:linear-gradient(to bottom,rgba(8,6,4,0.95) 0%,rgba(8,6,4,0) 100%);
   transition:background 0.4s;
 }
-nav.scrolled{background:rgba(8,6,4,0.97);border-bottom:1px solid rgba(196,151,61,0.12)}
+#navbar.scrolled{background:rgba(8,6,4,0.97);border-bottom:1px solid rgba(196,151,61,0.12)}
 .nav-title{
   font-family:'Cinzel',serif;
   font-size:0.9rem;
@@ -288,7 +288,7 @@ footer{
   }
 }
 @media(max-width:768px){
-  nav{padding:1.2rem 1.5rem}
+  #navbar{padding:1.2rem 1.5rem}
   .nav-toggle{display:flex}
   .nav-links{
     position:absolute;
@@ -2747,6 +2747,11 @@ footer{
 @media (max-width:900px){
   #crucible,.work[id],.exhibit[id]{scroll-margin-top:8.25rem}
 }
+@media (max-width:480px){
+  #navbar{min-height:6.55rem;background:rgba(8,6,4,0.98)}
+  #hero{padding-top:7.6rem}
+  #crucible,.work[id],.exhibit[id],#crucible img,.work[id] img{scroll-margin-top:8.75rem}
+}
 @media (min-width:481px) and (max-width:1279px){
   #hero{padding-top:8.1rem}
   #crucible,.work[id],.exhibit[id]{scroll-margin-top:8.1rem}
@@ -3603,5 +3608,17 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 <script src="/assets/site-nav.js" defer></script>
 <script src="/assets/art-viewer.js" defer></script>
 <script src="/assets/chrome.js" defer></script>
+<script>
+window.addEventListener("load", function () {
+  if (!location.hash) return;
+  var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (!target) return;
+  function land() { target.scrollIntoView(); }
+  land();
+  var img = target.querySelector("img");
+  if (img && !img.complete) img.addEventListener("load", land);
+  setTimeout(land, 400);
+});
+</script>
 </body>
 </html>
