@@ -116,6 +116,13 @@
       p.textContent = node.textContent.trim();
       captionEl.appendChild(p);
     });
+    var rights = article.querySelector(".rights-note, .under-credit");
+    if (rights && rights.textContent.trim()) {
+      var note = document.createElement("p");
+      note.className = "art-viewer-rights";
+      note.textContent = rights.textContent.trim();
+      captionEl.appendChild(note);
+    }
     var poems = article.querySelectorAll('.work-related a[href*="/poems/"]');
     var poemText = article.querySelector(".companion-poem .poem-body, .companion-poem .face-line");
     if (poems.length) {
