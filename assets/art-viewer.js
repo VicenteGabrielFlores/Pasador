@@ -107,13 +107,10 @@
       side.hidden = true;
       return;
     }
-    article.querySelectorAll(".companion-poem").forEach(function (node) {
-      var copy = node.cloneNode(true); copy.removeAttribute("aria-hidden"); copy.querySelectorAll("h1").forEach(function (h) { var p = document.createElement("p"); p.className = h.className; p.lang = h.lang; p.innerHTML = h.innerHTML; h.replaceWith(p); }); poemEl.appendChild(copy);
-    });
-    article.querySelectorAll(".work-caption").forEach(function (node) {
+    article.querySelectorAll(".work-related").forEach(function (node) {
+      if (!/poems\/|whats-in-the-air|hispanicla\.com/.test(node.innerHTML)) return;
       var p = document.createElement("p");
-      p.lang = node.lang || "";
-      p.textContent = node.textContent.trim();
+      p.innerHTML = node.innerHTML;
       captionEl.appendChild(p);
     });
     var rights = article.querySelector(".rights-note, .under-credit");
@@ -122,25 +119,6 @@
       note.className = "art-viewer-rights";
       note.textContent = rights.textContent.trim();
       captionEl.appendChild(note);
-    }
-    var poems = article.querySelectorAll('.work-related a[href*="/poems/"]');
-    var poemText = article.querySelector(".companion-poem .poem-body, .companion-poem .face-line");
-    if (poems.length) {
-      if (poemText) {
-        var label = document.createElement("p");
-        label.className = "art-viewer-poem-label";
-        label.textContent = poemLabel;
-        poemEl.appendChild(label);
-      }
-      poems.forEach(function (source) {
-        var link = document.createElement("a");
-        link.href = source.getAttribute("href");
-        link.lang = source.lang || "";
-        link.textContent = source.textContent.trim();
-        var row = document.createElement("p");
-        row.appendChild(link);
-        poemEl.appendChild(row);
-      });
     }
     side.hidden = captionEl.childNodes.length === 0 && poemEl.childNodes.length === 0;
   }
