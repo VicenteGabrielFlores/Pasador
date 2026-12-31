@@ -133,6 +133,29 @@
   </url>
 
 <url>
+    <loc>https://vicentegabrielflores.com/es-ES/author.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/author-portrait-dramatic.jpg</image:loc>
+      <image:title>Vicente Gabriel Flores, retrato del autor</image:title>
+    </image:image>
+  </url>
+
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/author.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/author-portrait-dramatic.jpg</image:loc>
+      <image:title>Vicente Gabriel Flores, retrato del autor</image:title>
+    </image:image>
+  </url>
+
+
+<url>
     <loc>https://vicentegabrielflores.com/poems.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
