@@ -107,6 +107,12 @@
       side.hidden = true;
       return;
     }
+    article.querySelectorAll(".work-caption").forEach(function (node) {
+      var p = document.createElement("p");
+      p.lang = node.lang || "";
+      p.textContent = node.textContent.trim();
+      captionEl.appendChild(p);
+    });
     article.querySelectorAll(".work-related").forEach(function (node) {
       if (!/poems\/|whats-in-the-air|hispanicla\.com/.test(node.innerHTML)) return;
       var p = document.createElement("p");
