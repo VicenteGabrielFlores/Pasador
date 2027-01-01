@@ -164,7 +164,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/art.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   
@@ -266,6 +266,11 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/harbour-lava-and-boats-vicente-gabriel-flores-1600.jpg?v=g07</image:loc>
       <image:title>Harbour, Lava and Boats</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-atlantic-crossing-and-the-canary-frigate-vicente-gabriel-flores-1600.jpg?v=g08</image:loc>
+      <image:title>The Atlantic Crossing and the Canary Frigate</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
@@ -666,7 +671,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/artifacts.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -763,7 +768,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/artifacts.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -860,7 +865,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/artifacts.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -1467,6 +1472,17 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/the-atlantic-crossing-and-the-canary-frigate.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-atlantic-crossing-and-the-canary-frigate-vicente-gabriel-flores-1600.jpg?v=g08</image:loc>
+      <image:title>The Atlantic Crossing and the Canary Frigate</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/art/formula-scrolls.html</loc>
@@ -1538,7 +1554,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -1762,6 +1778,15 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/the-atlantic-crossing-and-the-canary-frigate.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-atlantic-crossing-and-the-canary-frigate-vicente-gabriel-flores-1600.jpg?v=g08</image:loc>
+      <image:title>La travesía del Atlántico y la fragata canaria</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/rollos-de-formulas.html</loc>
@@ -1822,7 +1847,7 @@
 
 <url>
     <loc>https://vicentegabrielflores.com/es-MX/art.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/a-kings-promise-vicente-gabriel-flores-800.jpg?v=pm2</image:loc>
       <image:title>La promesa de un rey</image:title>
@@ -2043,6 +2068,15 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/harbour-lava-and-boats-vicente-gabriel-flores-1600.jpg?v=g07</image:loc>
       <image:title>Puerto, lava y barcos</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/the-atlantic-crossing-and-the-canary-frigate.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-atlantic-crossing-and-the-canary-frigate-vicente-gabriel-flores-1600.jpg?v=g08</image:loc>
+      <image:title>La travesía del Atlántico y la fragata canaria</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
