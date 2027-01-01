@@ -47,3 +47,17 @@
 .poem-subtitle + .author-byline[lang="es"]{
   /* keep the title-to-divider rhythm */
 }
+.work-poem{
+  margin-top:0.95rem;
+  font-family:'EB Garamond',Georgia,serif;
+  font-size:1.05rem;
+  line-height:1.55;
+  text-transform:none;
+  letter-spacing:0;
+  color:var(--parchment,#f2ede2);
+}
+.work-poem a{
+  color:var(--gold,#f0d48a);
+  text-decoration:none;
+  border-bottom:1px solid rgba(224,180,92,0.35);
+}

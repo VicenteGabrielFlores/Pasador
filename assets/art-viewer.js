@@ -119,6 +119,16 @@
       p.innerHTML = node.innerHTML;
       captionEl.appendChild(p);
     });
+    article.querySelectorAll(".work-poem").forEach(function (node) {
+      var p = document.createElement("p");
+      p.lang = node.lang || "";
+      p.innerHTML = node.innerHTML;
+      captionEl.appendChild(p);
+    });
+    var companion = article.querySelector(".companion-poem, .source-poem");
+    if (companion) {
+      poemEl.appendChild(companion.cloneNode(true));
+    }
     var rights = article.querySelector(".rights-note, .under-credit");
     if (rights && rights.textContent.trim()) {
       var note = document.createElement("p");
