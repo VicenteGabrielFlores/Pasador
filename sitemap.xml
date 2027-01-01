@@ -189,6 +189,16 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
     <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-stone-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>The Stone</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-rose-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>The Rose</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+    <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/lucius-digital-vicente-gabriel-flores-1008.png?v=luc1</image:loc>
       <image:title>Lucius</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
@@ -1269,6 +1279,24 @@
     </image:image>
   </url>
 <url>
+    <loc>https://vicentegabrielflores.com/art/the-stone.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-stone-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>The Stone by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/art/the-rose.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-rose-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>The Rose by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
     <loc>https://vicentegabrielflores.com/art/lucius.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -1626,6 +1654,24 @@
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/la-piedra.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-stone-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>La piedra by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-ES/art/la-rosa.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-rose-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>La rosa by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
 
 <url>
     <loc>https://vicentegabrielflores.com/es-ES/art/lucio.html</loc>
@@ -1916,6 +1962,24 @@
     <image:image>
       <image:loc>https://vicentegabrielflores.com/assets/art/abuela-terrestrial-el-paso-vicente-gabriel-flores-1600.jpg</image:loc>
       <image:title>Abuela — Terrestre (El Paso)</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/la-piedra.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-stone-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>La piedra by Vicente Gabriel Flores</image:title>
+      <image:license>https://vicentegabrielflores.com/rights.html</image:license>
+    </image:image>
+  </url>
+<url>
+    <loc>https://vicentegabrielflores.com/es-MX/art/la-rosa.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <image:image>
+      <image:loc>https://vicentegabrielflores.com/assets/art/the-rose-vicente-gabriel-flores-1280.jpg</image:loc>
+      <image:title>La rosa by Vicente Gabriel Flores</image:title>
       <image:license>https://vicentegabrielflores.com/rights.html</image:license>
     </image:image>
   </url>
