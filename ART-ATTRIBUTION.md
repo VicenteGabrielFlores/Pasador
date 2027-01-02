@@ -54,7 +54,7 @@ Keep a `<title>` that names the work, and add this metadata. It is not visible t
 
 Jinghan, Lawrence, and Leo each have a page: `/art/jinghan.html`, `/art/lawrence.html`, and `/art/leo.html`. The picture files use those titles in the filename. The older filenames stay in the repo so existing image URLs still open. Lawrence is a drawing, not a photograph. `license` and `acquireLicensePage` point at `/rights.html`, which tells people to write to cronista@vicentegabrielflores.com.
 
-On `art.html`, and on every page that shows the work, add this JSON-LD. Use the date already shown on the page. Point `image` and `contentUrl` at the artwork file. Each `img` alt text gives the title and "by Vicente Gabriel Flores", for example: `Jinghan, gold-leaf painting by Vicente Gabriel Flores`.
+On `art.html`, and on every page that shows the work, add this JSON-LD. Do not put a creation date, publication date, or added date on the artwork. Point `image` and `contentUrl` at the artwork file. Each `img` alt text gives the title and "by Vicente Gabriel Flores", for example: `Jinghan, gold-leaf painting by Vicente Gabriel Flores`.
 
 ```json
 {
@@ -63,7 +63,6 @@ On `art.html`, and on every page that shows the work, add this JSON-LD. Use the 
     {
       "@type": "VisualArtwork",
       "name": "TITLE",
-      "dateCreated": "YYYY-MM-DD",
       "url": "https://vicentegabrielflores.com/art/jinghan.html",
       "image": "https://vicentegabrielflores.com/assets/art/FILE",
       "creator": {"@id": "https://vicentegabrielflores.com/#author"},
