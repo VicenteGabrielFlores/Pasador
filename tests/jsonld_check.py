@@ -80,7 +80,11 @@ class JsonLd(unittest.TestCase):
             works = [n for n in nodes(ROOT / name) if "VisualArtwork" in types(n)]
             self.assertTrue(works, name)
             for work in works:
-                self.assertNotEqual(work.get("dateCreated"), "2026-11-13", name)
+                self.assertNotIn("dateCreated", work, name)
+                self.assertNotIn("datePublished", work, name)
+                self.assertNotIn("dateModified", work, name)
+                self.assertNotIn("uploadDate", work, name)
+                self.assertNotIn("copyrightYear", work, name)
                 self.assertIn("artform", work, work.get("name"))
                 creator = work["creator"]
                 self.assertEqual(creator.get("@type"), "Person")
