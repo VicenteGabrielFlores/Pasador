@@ -76,7 +76,7 @@ Every edition's `image` is an `ImageObject` for `og-image.jpg`. Copying the prev
 
 - `creator`: `{ "@type": "Person", "@id": "https://vicentegabrielflores.com/#author", "name": "Vicente Gabriel Flores" }`
 - `creditText`: `Vicente Gabriel Flores`
-- `copyrightNotice`: `© 2026 Vicente Gabriel Flores`
+- `copyrightNotice`: `© Vicente Gabriel Flores`
 - `license`: `https://vicentegabrielflores.com/rights.html`
 - `acquireLicensePage`: `https://vicentegabrielflores.com/rights.html`
 
