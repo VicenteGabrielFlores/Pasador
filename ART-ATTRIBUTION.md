@@ -15,9 +15,9 @@ exiftool -overwrite_original -charset utf8 \
   -XMP-tiff:Artist="Vicente Gabriel Flores" \
   -IPTC:By-line="Vicente Gabriel Flores" \
   -IPTC:CodedCharacterSet=UTF8 \
-  -EXIF:Copyright="© 2026 Vicente Gabriel Flores. All rights reserved." \
-  -XMP-dc:Rights="© 2026 Vicente Gabriel Flores. All rights reserved." \
-  -IPTC:CopyrightNotice="© 2026 Vicente Gabriel Flores. All rights reserved." \
+  -EXIF:Copyright="© Vicente Gabriel Flores. All rights reserved." \
+  -XMP-dc:Rights="© Vicente Gabriel Flores. All rights reserved." \
+  -IPTC:CopyrightNotice="© Vicente Gabriel Flores. All rights reserved." \
   -XMP-dc:Title="TITLE" \
   -IPTC:ObjectName="TITLE" \
   -EXIF:ImageDescription="TITLE" \
@@ -44,7 +44,7 @@ Keep a `<title>` that names the work, and add this metadata. It is not visible t
     <rdf:Description rdf:about="https://vicentegabrielflores.com/art/jinghan.html">
       <dc:title xmlns:dc="http://purl.org/dc/elements/1.1/">TITLE</dc:title>
       <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Vicente Gabriel Flores</dc:creator>
-      <dc:rights xmlns:dc="http://purl.org/dc/elements/1.1/">© 2026 Vicente Gabriel Flores. All rights reserved.</dc:rights>
+      <dc:rights xmlns:dc="http://purl.org/dc/elements/1.1/">© Vicente Gabriel Flores. All rights reserved.</dc:rights>
     </rdf:Description>
   </rdf:RDF>
 </metadata>
@@ -76,7 +76,7 @@ On `art.html`, and on every page that shows the work, add this JSON-LD. Use the 
       "contentUrl": "https://vicentegabrielflores.com/assets/art/FILE",
       "creator": {"@id": "https://vicentegabrielflores.com/#author"},
       "creditText": "Vicente Gabriel Flores",
-      "copyrightNotice": "© 2026 Vicente Gabriel Flores",
+      "copyrightNotice": "© Vicente Gabriel Flores",
       "license": "https://vicentegabrielflores.com/rights.html",
       "acquireLicensePage": "https://vicentegabrielflores.com/rights.html"
     }
